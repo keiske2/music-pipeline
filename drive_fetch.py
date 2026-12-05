@@ -81,6 +81,30 @@ def list_children(folder_id: str) -> list:
             if f["mimeType"] != FOLDER_MIME]
 
 
+MEDIA_FIELDS = ("files(id,name,mimeType,createdTime,size,parents,thumbnailLink,"
+                "imageMediaMetadata(time,location,width,height),videoMediaMetadata(durationMillis,width,height))")
+
+
+def list_tree(folder_id: str) -> list:
+    """폴더와 모든 하위 폴더의 파일 (사진·영상 메타데이터 포함). 각 파일에 'subfolder' 이름을 붙인다."""
+    token = access_token()
+    out, stack = [], [(folder_id, "")]
+    while stack:
+        fid, sub = stack.pop()
+        for f in _query(token, f"'{fid}' in parents and trashed = false",
+                        fields=MEDIA_FIELDS.replace("files(", "files(", 1)):
+            if f["mimeType"] == FOLDER_MIME:
+                stack.append((f["id"], f"{sub}/{f['name']}".strip("/")))
+            else:
+                f["subfolder"] = sub
+                out.append(f)
+    return out
+
+
+def media_url(file_id: str) -> str:
+    return f"{API}/{file_id}?alt=media"
+
+
 def download(file_id: str, dest: Path) -> Path:
     token = access_token()
     with requests.get(f"{API}/{file_id}", params={"alt": "media"},

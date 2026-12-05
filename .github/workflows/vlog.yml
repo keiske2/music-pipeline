@@ -1,0 +1,88 @@
+name: 여행 브이로그 만들기
+
+# analyze  : 썸네일·위치 정보로 장면 분석 자료 → vlog-sheets 브랜치
+# voicetest: 내레이션 목소리 시험 → vlog-sheets 브랜치
+# build    : 계획(travel/vlog/*.json)대로 편집 → 유튜브 업로드
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [analyze, voicetest, build]
+        default: analyze
+      folder:
+        description: "드라이브 폴더 이름 일부 (예: Iquique)"
+        required: false
+        default: "Iquique"
+      plan:
+        description: "편집 계획 파일 (build 때, 예: travel/vlog/iquique.json)"
+        required: false
+        default: ""
+      privacy:
+        type: choice
+        options: [public, unlisted, private]
+        default: public
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vlog
+  cancel-in-progress: false
+
+jobs:
+  vlog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 기본 패키지
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-dejavu-core
+          pip install -q requests numpy pillow pillow-heif faster-whisper
+      - name: 내레이션 목소리 엔진 (MeloTTS 한국어)
+        if: inputs.mode != 'analyze'
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q git+https://github.com/myshell-ai/MeloTTS.git
+          python -m unidic download
+      - name: 실행
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          FOLDER: ${{ inputs.folder }}
+          PLAN: ${{ inputs.plan }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          case "$MODE" in
+            analyze)   python vlog_edit.py analyze "$FOLDER" ;;
+            voicetest) python vlog_edit.py voicetest ;;
+            build)     python vlog_edit.py build "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
+          esac
+      - name: 분석·목소리 결과 올리기
+        if: inputs.mode != 'build'
+        run: |
+          KEEP="$RUNNER_TEMP/keep"; mkdir -p "$KEEP"
+          git fetch -q origin vlog-sheets 2>/dev/null && git archive origin/vlog-sheets | tar -x -C "$KEEP" || true
+          mkdir -p "$KEEP/vlog_sheets" && cp -r vlog_sheets/. "$KEEP/vlog_sheets/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan vlog-sheets-new
+          git rm -rqf .
+          cp -r "$KEEP/vlog_sheets" vlog_sheets
+          git add vlog_sheets && git commit -qm "vlog ${{ inputs.mode }}: ${{ inputs.folder }}"
+          git push -qf origin HEAD:vlog-sheets
+      - name: 업로드 기록 저장
+        if: inputs.mode == 'build' && always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add travel_uploaded.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "여행 브이로그 업로드 기록"
+          git pull --rebase -q && git push -q
