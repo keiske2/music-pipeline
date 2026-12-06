@@ -1,0 +1,37 @@
+name: 영상 공개 범위 바꾸기
+
+on:
+  workflow_dispatch:
+    inputs:
+      videos:
+        description: "유튜브 영상 ID 또는 링크 (여러 개는 띄어쓰기로 구분)"
+        required: true
+      privacy:
+        type: choice
+        options: [private, unlisted, public]
+        default: private
+
+jobs:
+  privacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: 공개 범위 변경
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEOS: ${{ inputs.videos }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          python - <<'PY'
+          import os
+          from youtube_upload import set_privacy
+          for v in os.environ["VIDEOS"].split():
+              vid = v.rstrip("/").rsplit("/", 1)[-1].split("=")[-1]
+              print(f"{vid} → {set_privacy(vid, os.environ['PRIVACY'])}")
+          PY
