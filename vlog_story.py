@@ -1,0 +1,341 @@
+"""
+vlog_story.py — 스토리형 여행 브이로그 (훅 인트로 + 장면 계획 + 자막 이야기 + 잔잔한 배경음악)
+======================================================================================
+계획 JSON(travel/vlog/*_story.json)에 적힌 그대로 만든다. 사람이 영상 말소리 보고서(speech.json)를 보고
+영상마다 쓸 구간(start, dur)과 화면에 띄울 말(say)을 정해 둔 계획이다.
+
+  - 인트로(훅): 하이라이트 빠른 컷 → 사진 콜라주가 천천히 회전하며 들어왔다가 오른쪽으로 하나씩 빠지며 본편 시작
+  - 비슷한 사진은 한 화면(콜라주)에 묶음. 사진은 자르거나 흐리게 하지 않음 (남는 곳은 검은색)
+  - 이야기는 목소리 없이 화면 아래 자막으로 계속
+  - 배경음악은 처음부터 끝까지 끊기지 않게 잔잔히. 영상 속 내 목소리가 나올 때만 부드럽게 조금 낮춤
+  - 바람 소리는 없애지 않고 줄임 (저역 차단 + 잡음 감소 + 말 없는 구간은 소리 낮춤)
+  - 끝: 화면이 천천히 어두워지고 음악도 천천히 사라짐
+
+사용법:
+    python vlog_story.py <폴더 이름 일부> --plan travel/vlog/x_story.json [--privacy public] [--no-upload]
+"""
+
+import argparse
+import json
+import math
+import sys
+import time
+from pathlib import Path
+
+import drive_fetch
+import youtube_upload
+from travel_edit import ENC, FPS, H, W, ass_time, probe, run
+from vlog_edit import kind, list_media
+
+ROOT = Path(__file__).parent
+WORK = ROOT / "work" / "story"
+FONTS = ["/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc", "/usr/share/fonts/truetype/noto/NotoSansCJK-Bold.ttc",
+         "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc", "/usr/share/fonts/opentype/unifont/unifont.otf"]
+
+
+def font(size: int):
+    from PIL import ImageFont
+    for f in FONTS:
+        if Path(f).exists():
+            return ImageFont.truetype(f, size)
+    return ImageFont.load_default()
+
+
+def open_image(path: Path):
+    from PIL import Image, ImageOps
+    import pillow_heif
+    pillow_heif.register_heif_opener()
+    with Image.open(path) as im:
+        return ImageOps.exif_transpose(im).convert("RGB")
+
+
+def collage(paths: list, size=(W, H), gap=16):
+    """사진 여러 장을 한 화면에. 각 사진은 원본 비율 그대로(자르지 않음), 남는 곳은 검은색."""
+    from PIL import Image, ImageOps
+    imgs = [open_image(p) for p in paths]
+    n = len(imgs)
+    cols = n if n <= 3 else math.ceil(n / 2)
+    rows = math.ceil(n / cols)
+    cw, ch = (size[0] - gap * (cols + 1)) // cols, (size[1] - gap * (rows + 1)) // rows
+    canvas = Image.new("RGB", size, "black")
+    for i, im in enumerate(imgs):
+        r, c = divmod(i, cols)
+        in_row = min(cols, n - r * cols)
+        x0 = (size[0] - (in_row * cw + (in_row - 1) * gap)) // 2   # 마지막 줄 가운데 정렬
+        fg = ImageOps.contain(im, (cw, ch), Image.LANCZOS)
+        x = x0 + c * (cw + gap) + (cw - fg.width) // 2
+        y = gap + r * (ch + gap) + (ch - fg.height) // 2 + (size[1] - (rows * ch + (rows + 1) * gap)) // 2
+        canvas.paste(fg, (x, y))
+    return canvas
+
+
+def still_part(img, out: Path, dur: float):
+    jpg = out.with_suffix(".jpg")
+    img.save(jpg, quality=95)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(jpg),
+         "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex",
+         f"[0:v]fps={FPS},format=yuv420p,setsar=1,fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35[v]",
+         "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *ENC, str(out)])
+    jpg.unlink(missing_ok=True)
+
+
+def video_part(src: Path, out: Path, start: float, dur: float, punch: bool = False, fade: float = 0.35):
+    """원본 비율 그대로(검은 여백). 소리: 저역 차단 + 잡음(바람) 줄임. punch=True면 살짝 확대되는 인트로용 컷."""
+    zoom = (f",scale=w='iw*(1+0.07*t/{dur:.2f})':h='ih*(1+0.07*t/{dur:.2f})':eval=frame,crop={W}:{H}"
+            if punch else "")
+    vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:black,"
+          f"setsar=1{zoom},fps={FPS},format=yuv420p")
+    vf += f",fade=in:d={fade},fade=out:st={dur - fade:.2f}:d={fade}[v]" if fade > 0 else "[v]"
+    has_audio = any(s["codec_type"] == "audio" for s in probe(src)["streams"])
+    if has_audio:
+        af = (f";[0:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=130,afftdn=nr=12:nf=-35,"
+              f"afade=in:d=0.25,afade=out:st={dur - 0.25:.2f}:d=0.25[a]")
+        extra, amap = [], "[a]"
+    else:
+        af, extra, amap = "", ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"], "1:a"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src), *extra,
+         "-filter_complex", vf + af, "-map", "[v]", "-map", amap, "-t", f"{dur:.2f}", *ENC, str(out)])
+
+
+def intro_collage(paths: list, out: Path, title: str, sub: str, dur: float = 4.6):
+    """콜라주가 천천히 회전하며 들어와 멈추고, 제목이 뜬 뒤 사진들이 오른쪽으로 하나씩 빠져나간다."""
+    from PIL import Image, ImageDraw, ImageOps
+    n = len(paths)
+    cols, rows = math.ceil(n / 2), 2
+    gap = 14
+    cw, ch = (W - gap * (cols + 1)) // cols, (H - gap * (rows + 1)) // rows
+    tiles = []
+    for i, p in enumerate(paths):
+        r, c = divmod(i, cols)
+        tile = Image.new("RGB", (cw, ch), "black")
+        fg = ImageOps.contain(open_image(p), (cw, ch), Image.LANCZOS)
+        tile.paste(fg, ((cw - fg.width) // 2, (ch - fg.height) // 2))
+        tiles.append((tile, gap + c * (cw + gap), gap + r * (ch + gap)))
+    f_title, f_sub = font(96), font(44)
+    frames_dir = out.parent / "intro_frames"
+    frames_dir.mkdir(parents=True, exist_ok=True)
+    total = int(dur * FPS)
+    ease = lambda x: 1 - (1 - min(max(x, 0), 1)) ** 3
+    for k in range(total):
+        t = k / FPS
+        board = Image.new("RGB", (W, H), "black")
+        for i, (tile, x, y) in enumerate(tiles):
+            leave = ease((t - 2.4 - i * 0.16) / 0.55)          # 2.4초부터 하나씩 오른쪽으로
+            board.paste(tile, (int(x + leave * (W + 200)), y))
+        a = ease(t / 1.6)                                       # 0~1.6초: 회전·축소하며 들어옴
+        ang, sc = -9 * (1 - a), 1.3 - 0.3 * a
+        frame = board.rotate(ang, resample=Image.BICUBIC).resize((int(W * sc), int(H * sc)), Image.BICUBIC)
+        fx, fy = (frame.width - W) // 2, (frame.height - H) // 2
+        frame = frame.crop((fx, fy, fx + W, fy + H)) if sc >= 1 else frame
+        d = ImageDraw.Draw(frame, "RGBA")
+        ta = ease((t - 1.0) / 0.5) * (1 - ease((t - 3.6) / 0.5))   # 제목 1.0~4.1초
+        if ta > 0:
+            d.rectangle((0, H // 2 - 120, W, H // 2 + 110), fill=(0, 0, 0, int(150 * ta)))
+            for txt, f, y in ((title, f_title, H // 2 - 70), (sub, f_sub, H // 2 + 45)):
+                w = d.textlength(txt, font=f)
+                d.text(((W - w) / 2, y - f.size / 2), txt, font=f, fill=(255, 255, 255, int(255 * ta)))
+        frame.save(frames_dir / f"{k:04d}.jpg", quality=92)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(frames_dir / "%04d.jpg"),
+         "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-map", "0:v", "-map", "1:a",
+         "-t", f"{dur:.2f}", *ENC, str(out)])
+    for f in frames_dir.glob("*.jpg"):
+        f.unlink()
+
+
+def write_ass(out: Path, lowers: list, story: list, says: list):
+    head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lower,Noto Sans CJK KR,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H8C000000,1,0,0,0,100,100,1,0,3,12,0,7,60,60,50,1
+Style: Story,Noto Sans CJK KR,46,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,150,150,56,1
+Style: Say,Noto Sans CJK KR,46,&H0096F0FF,&H0096F0FF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,150,150,56,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    c = lambda s: s.replace("{", "(").replace("}", ")").replace("\n", "\\N")
+    ev = [f"Dialogue: 1,{ass_time(a)},{ass_time(b)},Lower,,0,0,0,,{{\\fad(400,400)}}{c(t)}" for a, b, t in lowers]
+    ev += [f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Story,,0,0,0,,{{\\fad(250,250)}}{c(t)}" for a, b, t in story]
+    ev += [f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Say,,0,0,0,,{{\\fad(150,150)}}{c(t)}" for a, b, t in says]
+    out.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
+
+
+def duck_expr(spans: list, base: float, low: float, ramp: float = 0.6) -> str:
+    """말소리 구간에서 base → low 로 부드럽게 (앞뒤 ramp초 동안 서서히)."""
+    if not spans:
+        return f"{base}"
+    terms = [f"max(0,min(1,min((t-{a - ramp:.2f})/{ramp},({b + ramp:.2f}-t)/{ramp})))" for a, b in spans]
+    s = terms[0]
+    for x in terms[1:]:
+        s = f"max({s},{x})"
+    return f"{base}-({base - low})*{s}"
+
+
+def place_lines(lines: list, s0: float, s1: float, busy: list, dur: float = 4.2) -> list:
+    """이야기 자막을 장 안에 고르게 놓되, 화면에 내 말 자막이 뜨는 동안은 피한다."""
+    out, n = [], len(lines)
+    if not n:
+        return out
+    step = (s1 - s0) / n
+    for i, text in enumerate(lines):
+        a = s0 + 0.6 + i * step
+        for x, y in sorted(busy):
+            if a < y and a + dur > x:
+                a = y + 0.2
+        b = min(a + dur, s1 - 0.1)
+        if b - a > 1.5:
+            out.append((a, b, text))
+    return out
+
+
+def build(name: str, plan_path: Path, privacy: str, upload: bool):
+    plan = json.loads(plan_path.read_text(encoding="utf-8"))
+    folder, files = list_media(name)
+    by_name = {f["name"]: f for f in files}
+    WORK.mkdir(parents=True, exist_ok=True)
+    (WORK / "parts").mkdir(exist_ok=True)
+    music = drive_fetch.download(by_name[plan["music"]]["id"], WORK / "music.mp3")
+    cache = {}
+
+    def get(fname: str) -> Path:
+        if fname not in cache:
+            cache[fname] = drive_fetch.download(by_name[fname]["id"], WORK / "src" / fname)
+        return cache[fname]
+
+    def drop(fname: str):
+        p = cache.pop(fname, None)
+        if p:
+            p.unlink(missing_ok=True)
+
+    parts, t, n = [], 0.0, 0
+    speech, says, lowers, story, chapters = [], [], [], [], []
+
+    def add(path: Path, dur: float):
+        nonlocal t, n
+        parts.append(path)
+        t += dur
+        n += 1
+
+    # 1) 인트로: 하이라이트 컷 → 콜라주
+    intro = plan["intro"]
+    for h in intro["cuts"]:
+        out = WORK / "parts" / f"{n:04d}.mp4"
+        if kind(h["file"]) == "video":
+            video_part(get(h["file"]), out, h["start"], h["dur"], punch=True, fade=0.0)
+        else:
+            from PIL import Image
+            still_part(collage([get(h["file"])]), out, h["dur"])
+        add(out, h["dur"])
+    for h in intro["cuts"]:
+        drop(h["file"])
+    out = WORK / "parts" / f"{n:04d}.mp4"
+    intro_collage([get(p) for p in intro["collage"]], out, intro["title"], intro["subtitle"], intro.get("collage_sec", 4.6))
+    for p in intro["collage"]:
+        drop(p)
+    add(out, intro.get("collage_sec", 4.6))
+    intro_end = t
+
+    # 2) 장별 장면
+    for sec in plan["sections"]:
+        s0 = t
+        chapters.append((s0, sec["chapter"]))
+        busy = []
+        for it in sec["items"]:
+            out = WORK / "parts" / f"{n:04d}.mp4"
+            dur = float(it["dur"])
+            try:
+                if "photos" in it:
+                    still_part(collage([get(p) for p in it["photos"]]), out, dur)
+                    for p in it["photos"]:
+                        drop(p)
+                else:
+                    video_part(get(it["file"]), out, float(it.get("start", 0)), dur)
+                    drop(it["file"])
+                    for a, b, text in it.get("say", []):      # 영상 속 내 말 (영상 기준 시각)
+                        ga, gb = t + a - it.get("start", 0), t + b - it.get("start", 0)
+                        if gb > t and ga < t + dur:
+                            ga, gb = max(ga, t), min(gb, t + dur)
+                            speech.append((ga, gb))
+                            if text:
+                                says.append((ga, gb, text))
+                                busy.append((ga, gb))
+            except RuntimeError as e:
+                print(f"⚠️ 건너뜀 {it}: {str(e)[:200]}")
+                continue
+            label = it.get("file") or "+".join(it["photos"])
+            print(f"  [{sec['chapter'][:8]}] {dur:5.1f}s {label}")
+            add(out, dur)
+        if sec.get("caption"):
+            lowers.append((s0 + 0.4, min(t, s0 + 5.5), sec["caption"]))
+        story += place_lines(sec.get("lines", []), s0, t, busy)
+    total = t
+    print(f"총 {total:.1f}초 ({total / 60:.2f}분), 조각 {len(parts)}개, 인트로 {intro_end:.1f}초")
+
+    listing = WORK / "parts.txt"
+    listing.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+    joined = WORK / "joined.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(joined)])
+    for p in parts:
+        p.unlink(missing_ok=True)
+    ass = WORK / "subs.ass"
+    write_ass(ass, lowers, story, says)
+
+    # 3) 소리: 음악은 쭉 잔잔하게, 내 말이 나올 때만 부드럽게 조금 낮춤. 현장 소리는 말할 때만 크게
+    mv, ml = float(plan.get("music_volume", 0.45)), float(plan.get("music_under_speech", 0.22))
+    sp_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
+    end_fade = float(plan.get("end_fade", 7))
+    fs = max(total - end_fade, 0)
+    graph = (f"[0:v]subtitles='{ass}',fade=out:st={fs:.2f}:d={end_fade}[v];"
+             f"[0:a]volume='if({sp_on},1.7,0.45)':eval=frame[orig];"
+             f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
+             f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,afade=out:st={fs:.2f}:d={end_fade}[m];"
+             f"[orig][m]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]")
+    final = WORK / "final.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(music), "-filter_complex", graph,
+         "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-movflags", "+faststart",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "192k", str(final)])
+    print(f"완성: {final} ({final.stat().st_size / 1e6:.0f}MB, {total:.1f}초)")
+    if not upload:
+        return None
+
+    chap = "\n".join(["00:00 인트로"] + [f"{int(x // 60):02d}:{int(x % 60):02d} {c}" for x, c in chapters])
+    meta = {"title": plan["youtube_title"][:100],
+            "description": (plan["youtube_description"].strip() + "\n\n" + chap + "\n\n"
+                            "🎧 배경음악: Suno AI로 만든 곡\n\n" + plan.get("hashtags", ""))[:5000],
+            "tags": plan.get("tags", []), "categoryId": "19"}
+    vid = youtube_upload.upload(final, meta, privacy)
+    if privacy == "public":
+        print(f"공개 범위 확인: {youtube_upload.set_privacy(vid, 'public')}")
+    res = youtube_upload.verify(vid, privacy, timeout=1800)
+    url = f"https://youtu.be/{vid}"
+    print(f"업로드 완료: {meta['title']} → {url}")
+    print(f"검수 통과: {res['privacy']}, 길이 {res['duration']}")
+    rec = ROOT / "travel_uploaded.json"
+    data = json.loads(rec.read_text(encoding="utf-8")) if rec.exists() else {}
+    data[f"{folder} (story {time.strftime('%Y-%m-%d %H:%M')})"] = url
+    rec.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    return url
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("folder")
+    ap.add_argument("--plan", type=Path, required=True)
+    ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
+    ap.add_argument("--no-upload", action="store_true")
+    a = ap.parse_args()
+    build(a.folder, a.plan, a.privacy, not a.no_upload)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except RuntimeError as e:
+        print(f"❌ {e}", file=sys.stderr)
+        sys.exit(1)
