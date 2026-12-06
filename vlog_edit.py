@@ -197,18 +197,33 @@ def cmd_voicetest():
 
 # ── 편집 ───────────────────────────────────────────────────────────────────────
 
+_whisper = None
+
+
 def speech_spans(src: Path, has_audio: bool) -> list:
-    """영상 속 사람 목소리 구간 [(시작, 끝)…] (Silero VAD)."""
+    """영상 속 실제 사람 말소리 구간 [(시작, 끝, 글)…]. 음성 인식으로 확인해 바람·잡음은 뺀다."""
+    global _whisper
     if not has_audio:
         return []
-    from faster_whisper.vad import VadOptions, get_speech_timestamps
-    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(src), "-vn", "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
-                         capture_output=True).stdout
-    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-    if not len(audio):
-        return []
-    ts = get_speech_timestamps(audio, VadOptions(min_speech_duration_ms=500, min_silence_duration_ms=600))
-    return [(t["start"] / 16000, t["end"] / 16000) for t in ts]
+    from faster_whisper import WhisperModel
+    if _whisper is None:
+        _whisper = WhisperModel("small", device="cpu", compute_type="int8")
+    wav = src.with_suffix(".16k.wav")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vn", "-ac", "1", "-ar", "16000", str(wav)])
+    try:
+        segs, _ = _whisper.transcribe(str(wav), vad_filter=True, beam_size=1,
+                                      condition_on_previous_text=False)
+        out = []
+        for g in segs:
+            text = g.text.strip()
+            if g.no_speech_prob < 0.5 and g.avg_logprob > -1.0 and len(text) >= 2:
+                if out and g.start - out[-1][1] < 0.8:   # 가까운 말은 한 구간으로
+                    out[-1] = (out[-1][0], g.end, out[-1][2] + " " + text)
+                else:
+                    out.append((g.start, g.end, text))
+        return out
+    finally:
+        wav.unlink(missing_ok=True)
 
 
 def choose_window(length: float, want: float, spans: list, start_hint: float | None) -> float:
@@ -217,16 +232,14 @@ def choose_window(length: float, want: float, spans: list, start_hint: float | N
     if start_hint is not None:
         return max(0.0, min(start_hint, length - want))
     if spans:
-        s0 = max(0.0, spans[0][0] - 1.0)
+        s0 = max(0.0, spans[0][0] - 0.7)
         return min(s0, max(0.0, length - want))
     return max(0.0, (length - want) / 2)
 
 
 def make_video_part(src: Path, out: Path, start: float, dur: float) -> None:
-    vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=20:4[bg];"
-          f"[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];"
-          f"[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={FPS},setsar=1,"
-          f"fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35[v]")
+    vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:black,"
+          f"fps={FPS},setsar=1,fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35[v]")
     has_audio = any(s["codec_type"] == "audio" for s in probe(src)["streams"])
     if has_audio:
         af = (f";[0:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=100,"
@@ -239,16 +252,22 @@ def make_video_part(src: Path, out: Path, start: float, dur: float) -> None:
 
 
 def make_photo_part(src: Path, out: Path, dur: float, i: int) -> None:
-    img = photo_frame(src, out.with_suffix(".jpg"))
-    frames = int(dur * FPS)
-    rate = 0.12 / max(frames, 1)
-    z = f"min(1+{rate:.6f}*on,1.12)" if i % 2 == 0 else f"max(1.12-{rate:.6f}*on,1)"
+    """사진은 자르거나 흐리게 하지 않고 원본 그대로 가운데에 (남는 곳은 검은색)."""
+    from PIL import Image, ImageOps
+    import pillow_heif
+    pillow_heif.register_heif_opener()
+    img = out.with_suffix(".jpg")
+    with Image.open(src) as im:
+        im = ImageOps.exif_transpose(im).convert("RGB")
+        canvas = Image.new("RGB", (W, H), "black")
+        fg = ImageOps.contain(im, (W, H), Image.LANCZOS)
+        canvas.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
+        canvas.save(img, quality=95)
     run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(img),
          "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex",
-         f"[0:v]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},"
-         f"fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35,setsar=1[v]",
+         f"[0:v]fps={FPS},format=yuv420p,setsar=1,fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35[v]",
          "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *ENC, str(out)])
-    out.with_suffix(".jpg").unlink(missing_ok=True)
+    img.unlink(missing_ok=True)
 
 
 def sentences(text: str) -> list:
@@ -284,6 +303,27 @@ def between(spans: list) -> str:
     return "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in spans) or "0"
 
 
+def file_no(name: str) -> int:
+    m = re.search(r"(\d+)", name)
+    return int(m.group(1)) if m else 0
+
+
+def plan_items(plan: dict, files: list) -> list:
+    """파일 이름 번호순으로 정렬하고 장(from~to 번호)에 나눠 담는다. skip은 뺀다."""
+    skip = set(plan.get("skip", []))
+    media = sorted((f for f in files if kind(f["name"]) in ("photo", "video") and f["name"] not in skip),
+                   key=lambda f: (file_no(f["name"]), f["name"]))
+    sections = []
+    for sec in plan["sections"]:
+        lo, hi = sec["from"], sec["to"]
+        sections.append([f for f in media if lo <= file_no(f["name"]) <= hi])
+    used = {f["name"] for grp in sections for f in grp}
+    left = [f["name"] for f in media if f["name"] not in used]
+    if left:
+        print(f"⚠️ 어느 장에도 안 들어간 파일: {left}")
+    return sections
+
+
 def cmd_build(name: str, plan_path: Path, privacy: str, upload: bool):
     plan = json.loads(plan_path.read_text(encoding="utf-8"))
     folder, files = list_media(name)
@@ -293,72 +333,115 @@ def cmd_build(name: str, plan_path: Path, privacy: str, upload: bool):
         raise RuntimeError(f"배경음악 '{music_name}'이 폴더에 없음")
     WORK.mkdir(parents=True, exist_ok=True)
     music = drive_fetch.download(by_name[music_name]["id"], WORK / "music.mp3")
-    target = float(plan.get("target_sec", 300))
+    music_len = float(probe(music)["format"]["duration"])
+    target = min(float(plan.get("target_max", 330)), max(float(plan.get("target_min", 320)), music_len - 3))
+    photo_sec = float(plan.get("photo_sec", 2.8))
+    print(f"배경음악 {music_len:.0f}초 → 목표 길이 {target:.0f}초")
+    groups = plan_items(plan, files)
 
-    # 1) 장별 내레이션
+    # 1차: 영상마다 길이·실제 말소리 구간 조사 (받고 → 조사 → 삭제)
+    info = {}
+    for grp in groups:
+        for f in grp:
+            if kind(f["name"]) != "video":
+                continue
+            src = drive_fetch.download(f["id"], WORK / "src" / f["name"])
+            try:
+                pr = probe(src)
+                length = float(pr["format"]["duration"])
+                has_audio = any(x["codec_type"] == "audio" for x in pr["streams"])
+                spans = speech_spans(src, has_audio)
+            finally:
+                src.unlink(missing_ok=True)
+            info[f["name"]] = {"length": length, "spans": spans}
+            talk = " / ".join(t for _, _, t in spans)[:80]
+            print(f"  조사 {f['name']}: {length:.0f}초, 말소리 {len(spans)}구간 {talk}")
+
+    # 2) 길이 배분: 사진은 한 장에 한 번 photo_sec초, 말소리 영상은 말이 끝날 때까지(최대 speech_max),
+    #    나머지 영상이 남은 시간을 나눠 가짐
+    speech_max = float(plan.get("speech_max", 16))
+    base_min, base_max = 3.0, float(plan.get("scene_max", 12))
+    fixed, flex = {}, []
+    for grp in groups:
+        for f in grp:
+            n = f["name"]
+            if kind(n) == "photo":
+                fixed[n] = photo_sec
+                continue
+            L = info[n]["length"] - 0.3
+            sp = info[n]["spans"]
+            if sp:
+                fixed[n] = min(L, max(4.0, sp[-1][1] - max(0.0, sp[0][0] - 0.7) + 0.8), speech_max)
+            else:
+                flex.append(n)
+    remain = target - sum(fixed.values())
+    durs = dict(fixed)
+    if flex:
+        cap = {n: min(info[n]["length"] - 0.3, base_max) for n in flex}
+        each = remain / len(flex)
+        for _ in range(8):
+            free = [n for n in flex if base_min <= each <= cap[n]] or flex
+            for n in flex:
+                durs[n] = max(base_min, min(cap[n], each))
+            diff = target - sum(durs.values())
+            if abs(diff) < 0.5:
+                break
+            room = [n for n in flex if (diff > 0 and durs[n] < cap[n]) or (diff < 0 and durs[n] > base_min)]
+            if not room:
+                break
+            each += diff / len(room)
+    if sum(durs.values()) > target + 2:   # 그래도 길면 말소리 영상을 비율대로 줄임
+        over = sum(durs.values()) - target
+        sp_names = [n for n in fixed if kind(n) == "video"]
+        tot = sum(durs[n] for n in sp_names) or 1
+        for n in sp_names:
+            durs[n] = max(4.0, durs[n] - over * durs[n] / tot)
+
+    # 3) 장별 내레이션
     narr = []
     for i, sec in enumerate(plan["sections"]):
         wav = WORK / f"narr_{i:02d}.wav"
         narr.append(tts(sec["narration"], wav) if sec.get("narration") else 0.0)
         print(f"내레이션 {i + 1}: {narr[-1]:.1f}초")
 
-    # 2) 조각 길이 배분: 각 항목의 'sec' 비율대로 target에 맞춤, 장은 내레이션보다 길게
-    want = [[it.get("sec", 6.0) for it in sec["items"]] for sec in plan["sections"]]
-    scale = target / sum(map(sum, want))
-    for i, sec in enumerate(plan["sections"]):
-        need = narr[i] + 2.0
-        got = sum(want[i]) * scale
-        k = max(scale, need / sum(want[i]))
-        want[i] = [w * k for w in want[i]]
-    total_want = sum(map(sum, want))
-    if total_want > target * 1.08:   # 내레이션 때문에 늘어난 만큼 다른 장을 조금씩 줄임
-        f = target / total_want
-        want = [[max(2.5, w * f) for w in ws] for ws in want]
-
-    # 3) 조각 만들기 (하나 받고 → 만들고 → 원본 삭제)
-    parts, t = [], 0.0
-    speech, sec_starts = [], []
-    n = 0
-    for i, sec in enumerate(plan["sections"]):
-        sec_starts.append(t)
-        for it, dur in zip(sec["items"], want[i]):
-            f = by_name.get(it["file"])
-            if not f:
-                print(f"⚠️ 없음: {it['file']}")
-                continue
+    # 4) 조각 만들기 (다시 받고 → 자르고 → 삭제)
+    parts, t, n = [], 0.0, 0
+    speech, sec_ranges = [], []
+    for i, grp in enumerate(groups):
+        s0 = t
+        sec_speech = []
+        for f in grp:
+            dur = durs[f["name"]]
             src = drive_fetch.download(f["id"], WORK / "src" / f["name"])
             out = WORK / "parts" / f"{n:04d}.mp4"
             out.parent.mkdir(parents=True, exist_ok=True)
             try:
                 if kind(f["name"]) == "video":
-                    info = probe(src)
-                    length = float(info["format"]["duration"])
-                    has_audio = any(s["codec_type"] == "audio" for s in info["streams"])
-                    spans = speech_spans(src, has_audio)
-                    dur = min(dur, length - 0.2)
+                    meta = info[f["name"]]
+                    dur = min(dur, meta["length"] - 0.2)
                     if dur < 1.5:
                         continue
-                    st = choose_window(length, dur, spans, it.get("start"))
+                    st = choose_window(meta["length"], dur, meta["spans"], None)
                     make_video_part(src, out, st, dur)
-                    for a, b in spans:   # 쓰는 구간 안의 목소리만 전체 시간축으로 옮김
+                    for a, b, _ in meta["spans"]:
                         a2, b2 = max(a, st), min(b, st + dur)
                         if b2 - a2 > 0.4:
-                            speech.append((t + a2 - st, t + b2 - st))
-                    tag = f"목소리 {len(spans)}구간" if spans else ""
+                            sec_speech.append((t + a2 - st, t + b2 - st))
                 else:
                     make_photo_part(src, out, dur, n)
-                    tag = ""
             except RuntimeError as e:
                 print(f"⚠️ 건너뜀 {f['name']}: {str(e)[:200]}")
                 continue
             finally:
                 src.unlink(missing_ok=True)
             parts.append(out)
-            print(f"  [{i + 1}] {kind(f['name']):5s} {dur:5.1f}s {f['name']} {tag}")
+            print(f"  [{i + 1}] {kind(f['name']):5s} {dur:5.1f}s {f['name']}")
             t += dur
             n += 1
+        speech += sec_speech
+        sec_ranges.append((s0, t, sec_speech))
     total = t
-    print(f"총 {total / 60:.1f}분, 조각 {len(parts)}개, 목소리 구간 {len(speech)}개")
+    print(f"총 {total / 60:.2f}분 ({total:.0f}초), 조각 {len(parts)}개, 말소리 구간 {len(speech)}개")
 
     listing = WORK / "parts.txt"
     listing.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
@@ -367,40 +450,47 @@ def cmd_build(name: str, plan_path: Path, privacy: str, upload: bool):
     for p in parts:
         p.unlink(missing_ok=True)
 
-    # 4) 내레이션 배치 + 자막
-    narr_spans, lowers, subs, chapters = [], [], [], []
-    inputs, delays = [], []
+    # 5) 내레이션 배치: 장 안에서 현장 말소리와 겹치지 않는 첫 빈자리에
+    narr_spans, lowers, subs, chapters, inputs, delays = [], [], [], [], [], []
     for i, sec in enumerate(plan["sections"]):
-        st = sec_starts[i]
-        chapters.append((st, sec.get("chapter") or sec.get("caption", "")))
+        s0, s1, sp = sec_ranges[i]
+        chapters.append((s0, sec.get("chapter", "")))
         if sec.get("caption"):
-            lowers.append((st + 0.5, st + 6.5, sec["caption"]))
-        if narr[i] > 0:
-            ns = st + float(sec.get("narr_offset", 1.0))
-            narr_spans.append((ns, ns + narr[i]))
-            inputs.append(WORK / f"narr_{i:02d}.wav")
-            delays.append(ns)
-            ss = sentences(sec["narration"])
-            total_chars = sum(len(s) for s in ss) or 1
-            c = ns
-            for s in ss:
-                d = narr[i] * len(s) / total_chars
-                subs.append((c, c + d, s))
-                c += d
+            lowers.append((s0 + 0.5, min(s1, s0 + 6.5), sec["caption"]))
+        if narr[i] <= 0:
+            continue
+        ns = s0 + 1.0
+        for a, b in sorted(sp):
+            if a >= ns + narr[i] + 0.3:
+                break
+            if b > ns - 0.3:
+                ns = b + 0.4
+        if ns + narr[i] > s1 + 1.0:   # 빈자리가 없으면 장 시작에 (현장 소리는 낮아짐)
+            ns = s0 + 1.0
+        narr_spans.append((ns, ns + narr[i]))
+        inputs.append(WORK / f"narr_{i:02d}.wav")
+        delays.append(ns)
+        ss = sentences(sec["narration"])
+        total_chars = sum(len(x) for x in ss) or 1
+        c = ns
+        for x in ss:
+            d = narr[i] * len(x) / total_chars
+            subs.append((c, c + d, x))
+            c += d
     ass = WORK / "subs.ass"
     write_ass(ass, plan["title_card"], lowers, subs)
 
-    # 5) 소리 섞기: 목소리·내레이션 때 음악을 낮추고, 현장 소리는 목소리일 때만 크게
+    # 6) 소리: 현장 말소리 → 음악 크게 낮춤, 내레이션 → 음악·현장 소리 낮춤
     sp, nr = between(speech), between(narr_spans)
     fade_st = max(total - 5, 0)
     graph = [
         f"[0:v]subtitles='{str(ass)}',fade=out:st={fade_st:.2f}:d=4[v]",
-        f"[0:a]volume='if({sp},1.6,if({nr},0.15,0.35))':eval=frame[orig]",
+        f"[0:a]volume='if({nr},0.25,if({sp},1.5,0.35))':eval=frame[orig]",
         f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
         f"volume='if({sp}+{nr},0.12,0.7)':eval=frame,afade=in:d=2,afade=out:st={fade_st:.2f}:d=5[m]",
     ]
     mix = ["[orig]", "[m]"]
-    cmd_in = ["-i", str(joined), "-stream_loop", "-1", "-i", str(music)]
+    cmd_in = ["-i", str(joined), "-i", str(music)]
     for k, (wav, d) in enumerate(zip(inputs, delays)):
         cmd_in += ["-i", str(wav)]
         ms = int(d * 1000)
@@ -412,11 +502,11 @@ def cmd_build(name: str, plan_path: Path, privacy: str, upload: bool):
          "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-movflags", "+faststart",
          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", str(final)])
-    print(f"완성: {final} ({final.stat().st_size / 1e6:.0f}MB, {total / 60:.1f}분)")
+    print(f"완성: {final} ({final.stat().st_size / 1e6:.0f}MB, {total / 60:.2f}분)")
     if not upload:
         return None
 
-    chap = "\n".join(f"{int(s // 60):02d}:{int(s % 60):02d} {c}" for s, c in chapters if c)
+    chap = "\n".join(f"{int(x // 60):02d}:{int(x % 60):02d} {c}" for x, c in chapters if c)
     meta = {
         "title": plan["youtube_title"][:100],
         "description": (plan["youtube_description"].strip() + "\n\n" + chap + "\n\n"
@@ -433,7 +523,7 @@ def cmd_build(name: str, plan_path: Path, privacy: str, upload: bool):
     print(f"검수 통과: {res['privacy']}, 길이 {res['duration']}")
     rec = ROOT / "travel_uploaded.json"
     data = json.loads(rec.read_text(encoding="utf-8")) if rec.exists() else {}
-    data[f"{folder} (vlog)"] = url
+    data[f"{folder} (vlog {time.strftime('%Y-%m-%d')})"] = url
     rec.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     return url
 
