@@ -180,6 +180,49 @@ def tts(text: str, out: Path, speed: float = 1.05) -> float:
     return float(probe(out)["format"]["duration"])
 
 
+HALLUCINATIONS = ("시청해 주셔서", "시청해주셔서", "구독", "좋아요", "MBC", "자막", "감사합니다.")
+
+
+def speech_report(name: str):
+    """모든 영상의 말소리를 넉넉한 기준으로 받아써서 시각과 함께 저장 (편집 구간을 사람이 고르기 위한 자료)."""
+    folder, files = list_media(name)
+    from faster_whisper import WhisperModel
+    model = WhisperModel("small", device="cpu", compute_type="int8")
+    out = ROOT / "vlog_sheets" / folder
+    out.mkdir(parents=True, exist_ok=True)
+    report = []
+    vids = sorted((f for f in files if kind(f["name"]) == "video"), key=lambda f: (file_no(f["name"]), f["name"]))
+    for f in vids:
+        src = drive_fetch.download(f["id"], WORK / "src" / f["name"])
+        wav = src.with_suffix(".16k.wav")
+        try:
+            length = float(probe(src)["format"]["duration"])
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-vn", "-ac", "1", "-ar", "16000", str(wav)])
+            # 초마다 소리 크기 (바람 구간 파악용)
+            pcm = np.fromfile(wav, dtype=np.int16)[22:].astype(np.float32) / 32768.0
+            loud = [round(float(20 * np.log10(np.sqrt(np.mean(pcm[i:i + 16000] ** 2)) + 1e-9)), 1)
+                    for i in range(0, len(pcm), 16000)]
+            segs, _ = model.transcribe(str(wav), language="ko", vad_filter=True,
+                                       vad_parameters={"threshold": 0.35, "min_silence_duration_ms": 500},
+                                       beam_size=1, condition_on_previous_text=False)
+            rows = []
+            for g in segs:
+                t = g.text.strip()
+                hangul = sum("가" <= ch <= "힣" for ch in t)
+                ok = hangul >= 2 and g.no_speech_prob < 0.75 and g.avg_logprob > -1.3 and not any(h in t for h in HALLUCINATIONS)
+                rows.append({"start": round(g.start, 1), "end": round(g.end, 1), "text": t, "ok": ok,
+                             "nsp": round(g.no_speech_prob, 2), "lp": round(g.avg_logprob, 2)})
+        finally:
+            src.unlink(missing_ok=True)
+            wav.unlink(missing_ok=True)
+        report.append({"name": f["name"], "length": round(length, 1), "loud": loud, "segments": rows})
+        kept = [r for r in rows if r["ok"]]
+        print(f"{f['name']}: {length:.0f}초, 말소리 {len(kept)}/{len(rows)}")
+        for r in kept:
+            print(f"    {r['start']:6.1f}-{r['end']:6.1f}  {r['text']}")
+    (out / "speech.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def cmd_voicetest():
     out = ROOT / "vlog_sheets" / "voicetest"
     out.mkdir(parents=True, exist_ok=True)
@@ -530,7 +573,7 @@ def cmd_build(name: str, plan_path: Path, privacy: str, upload: bool):
 
 def main():
     ap = argparse.ArgumentParser(description="여행 브이로그 편집")
-    ap.add_argument("mode", choices=["analyze", "voicetest", "build"])
+    ap.add_argument("mode", choices=["analyze", "voicetest", "build", "speech"])
     ap.add_argument("folder", nargs="?", default="")
     ap.add_argument("--plan", type=Path)
     ap.add_argument("--privacy", default="public", choices=["private", "unlisted", "public"])
@@ -540,6 +583,8 @@ def main():
         cmd_analyze(a.folder)
     elif a.mode == "voicetest":
         cmd_voicetest()
+    elif a.mode == "speech":
+        speech_report(a.folder)
     else:
         cmd_build(a.folder, a.plan, a.privacy, not a.no_upload)
 

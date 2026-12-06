@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [analyze, voicetest, build]
+        options: [analyze, voicetest, build, speech]
         default: analyze
       folder:
         description: "드라이브 폴더 이름 일부 (예: Iquique)"
@@ -45,7 +45,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-dejavu-core
           pip install -q requests numpy pillow pillow-heif faster-whisper
       - name: 내레이션 목소리 엔진 (MeloTTS 한국어)
-        if: inputs.mode != 'analyze'
+        if: inputs.mode == 'voicetest' || inputs.mode == 'build'
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q git+https://github.com/myshell-ai/MeloTTS.git
@@ -63,6 +63,7 @@ jobs:
           case "$MODE" in
             analyze)   python vlog_edit.py analyze "$FOLDER" ;;
             voicetest) python vlog_edit.py voicetest ;;
+            speech)    python vlog_edit.py speech "$FOLDER" ;;
             build)     python vlog_edit.py build "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
           esac
       - name: 분석·목소리 결과 올리기
