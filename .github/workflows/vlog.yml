@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [analyze, voicetest, build, speech]
+        options: [analyze, voicetest, build, speech, story]
         default: analyze
       folder:
         description: "드라이브 폴더 이름 일부 (예: Iquique)"
@@ -64,10 +64,11 @@ jobs:
             analyze)   python vlog_edit.py analyze "$FOLDER" ;;
             voicetest) python vlog_edit.py voicetest ;;
             speech)    python vlog_edit.py speech "$FOLDER" ;;
+            story)     python vlog_story.py "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
             build)     python vlog_edit.py build "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
           esac
       - name: 분석·목소리 결과 올리기
-        if: inputs.mode != 'build'
+        if: inputs.mode != 'build' && inputs.mode != 'story'
         run: |
           KEEP="$RUNNER_TEMP/keep"; mkdir -p "$KEEP"
           git fetch -q origin vlog-sheets 2>/dev/null && git archive origin/vlog-sheets | tar -x -C "$KEEP" || true
@@ -80,7 +81,7 @@ jobs:
           git add vlog_sheets && git commit -qm "vlog ${{ inputs.mode }}: ${{ inputs.folder }}"
           git push -qf origin HEAD:vlog-sheets
       - name: 업로드 기록 저장
-        if: inputs.mode == 'build' && always()
+        if: (inputs.mode == 'build' || inputs.mode == 'story') && always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,0 +1,596 @@
+{
+ "music": "이키케.mp3",
+ "music_volume": 0.4,
+ "music_under_speech": 0.2,
+ "end_fade": 7,
+ "youtube_title": "칠레 북부 사막 로드트립 | 아타카마 거인부터 이키케 모래언덕까지 | Chile Travel Vlog",
+ "youtube_description": "칠레 북부를 차로 달린 여행 기록입니다.\n안토파가스타에서 출발해 사막 도로를 지나 아타카마 거인(Cerro Unita)을 보고, 사막과 바다가 만나는 도시 이키케의 해변과 해산물 식당, 뜨거운 모래 언덕(Cerro Dragón), 그리고 태평양 해안 도로까지 담았습니다.\n\nRoad trip through northern Chile: Antofagasta → Atacama Giant (Cerro Unita) → Iquique → Cerro Dragón → Pacific coastal road.",
+ "hashtags": "#칠레여행 #칠레 #남미여행 #여행브이로그 #로드트립 #아타카마 #아타카마거인 #이키케 #Chile #Iquique #CerroDragon #GiganteDeAtacama #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "칠레",
+  "남미 여행",
+  "여행 브이로그",
+  "로드트립",
+  "아타카마",
+  "아타카마 거인",
+  "이키케",
+  "안토파가스타",
+  "세로 드라곤",
+  "chile travel",
+  "iquique",
+  "antofagasta",
+  "atacama giant",
+  "gigante de atacama",
+  "cerro dragon",
+  "chile road trip",
+  "travel vlog"
+ ],
+ "intro": {
+  "title": "칠레 북부 로드트립",
+  "subtitle": "Antofagasta → Atacama Giant → Iquique",
+  "collage_sec": 4.6,
+  "cuts": [
+   {
+    "file": "IMG_5986.MOV",
+    "start": 70,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_5993.MOV",
+    "start": 20,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6045.MOV",
+    "start": 60,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6101.jpeg",
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6035 2.MOV",
+    "start": 14,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6125.MOV",
+    "start": 150,
+    "dur": 0.8
+   }
+  ],
+  "collage": [
+   "IMG_5973.jpeg",
+   "IMG_5991.jpeg",
+   "IMG_6046.jpeg",
+   "IMG_6101.jpeg",
+   "IMG_6029.jpeg",
+   "IMG_6121.jpeg"
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "안토파가스타 출발, 사막 로드트립",
+   "caption": "안토파가스타 → 아타카마 거인 로드트립\nSierra Gorda · María Elena · Pozo Almonte",
+   "lines": [
+    "안토파가스타에서 북쪽, 이키케까지 가는 로드트립 시작!",
+    "시에라 고르다와 마리아 엘레나를 지나 포소 알몬테까지",
+    "창밖으로는 끝없는 사막과 파란 하늘뿐"
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_5973.jpeg"
+     ],
+     "dur": 3
+    },
+    {
+     "file": "IMG_5974.MOV",
+     "start": 10,
+     "dur": 5
+    },
+    {
+     "file": "IMG_5977.MOV",
+     "start": 0.3,
+     "dur": 3.5
+    },
+    {
+     "photos": [
+      "IMG_5981.jpeg",
+      "IMG_5982.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_5983.MOV",
+     "start": 15,
+     "dur": 4.5
+    },
+    {
+     "file": "IMG_5984.MOV",
+     "start": 20,
+     "dur": 4.5
+    },
+    {
+     "file": "IMG_5985.MOV",
+     "start": 30,
+     "dur": 4.5
+    },
+    {
+     "file": "IMG_5986.MOV",
+     "start": 60,
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "아타카마 거인",
+   "caption": "아타카마 거인 · Gigante de Atacama\nCerro Unita, Huara",
+   "lines": [
+    "첫 번째 목적지, 우니타 언덕의 아타카마 거인",
+    "안내판에 따르면 이키케에서 약 84km",
+    "2019년부터 국가 보호 자산으로 지정된 곳"
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_5987.jpeg"
+     ],
+     "dur": 4
+    },
+    {
+     "photos": [
+      "IMG_5991.jpeg",
+      "IMG_5992.jpeg"
+     ],
+     "dur": 4
+    },
+    {
+     "file": "IMG_5993.MOV",
+     "start": 10,
+     "dur": 9
+    },
+    {
+     "photos": [
+      "IMG_5995.jpeg",
+      "IMG_5999.jpeg",
+      "IMG_6001.jpeg"
+     ],
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "chapter": "이키케 도착, 해변",
+   "caption": "Iquique · 사막과 바다의 도시",
+   "lines": [
+    "밤늦게 도착한 이키케, 맥주 한 잔으로 마무리",
+    "다음 날, 바다를 따라 도시 구경",
+    "사막 바로 옆에 바다가 있는 신기한 도시"
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6020.jpeg",
+      "IMG_6021.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6023.MOV",
+     "start": 30,
+     "dur": 5
+    },
+    {
+     "file": "IMG_6024.MOV",
+     "start": 31.3,
+     "dur": 7.5,
+     "say": [
+      [
+       31.5,
+       35.3,
+       "그리고 여기가"
+      ],
+      [
+       35.3,
+       38.5,
+       "이키케라는 마을이야"
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6024.MOV",
+     "start": 66.5,
+     "dur": 4,
+     "say": [
+      [
+       67.2,
+       69.2,
+       "와… 파도 장난 아님"
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6024.MOV",
+     "start": 100.3,
+     "dur": 16.7,
+     "say": [
+      [
+       100.6,
+       107.5,
+       ""
+      ],
+      [
+       113.3,
+       116.7,
+       "여기 사람들이 서핑한다고 하더라고"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6025.jpeg"
+     ],
+     "dur": 3
+    },
+    {
+     "file": "IMG_6038 2.MOV",
+     "start": 2,
+     "dur": 5
+    },
+    {
+     "file": "IMG_6039 2.MOV",
+     "start": 10,
+     "dur": 5
+    }
+   ]
+  },
+  {
+   "chapter": "해산물 식당",
+   "caption": "이키케 해산물 식당",
+   "lines": [
+    "점심은 이키케의 해산물 식당",
+    "조개와 랍스터가 듬뿍 들어간 해산물 수프",
+    "현지 음식값은 생각보다 착해요"
+   ],
+   "items": [
+    {
+     "file": "IMG_6026.MOV",
+     "start": 0,
+     "dur": 4
+    },
+    {
+     "photos": [
+      "IMG_6028.jpeg",
+      "IMG_6029.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6033 2.MOV",
+     "start": 12,
+     "dur": 14,
+     "say": [
+      [
+       12.2,
+       16.1,
+       "우리나라에 해산물 수프? 없잖아"
+      ],
+      [
+       16.1,
+       19.5,
+       "근데 해산물 수프 맛이야, 그냥"
+      ],
+      [
+       19.5,
+       26,
+       ""
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6030.jpeg",
+      "IMG_6031.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6034 2.MOV",
+     "start": 10.5,
+     "dur": 4.5,
+     "say": [
+      [
+       11.9,
+       14.0,
+       "음, 맛있다"
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6035 2.MOV",
+     "start": 0,
+     "dur": 17,
+     "say": [
+      [
+       0,
+       2.8,
+       "우리나라에서 비싸죠?"
+      ],
+      [
+       4.1,
+       5.8,
+       "여기는 쌉니다"
+      ],
+      [
+       7.4,
+       13.5,
+       "일반적으로 여기 현지 음식값은 싸대요"
+      ],
+      [
+       13.5,
+       16.8,
+       "먹어볼게요"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6036.jpeg",
+      "IMG_6037.jpeg"
+     ],
+     "dur": 3.5
+    }
+   ]
+  },
+  {
+   "chapter": "모래 언덕",
+   "caption": "Cerro Dragón · 이키케의 모래 언덕",
+   "lines": [
+    "도시 뒤의 거대한 모래 언덕, 세로 드라곤",
+    "위에 오르면 이키케와 태평양이 한눈에",
+    "모래가 정말, 정말 뜨거워요"
+   ],
+   "items": [
+    {
+     "file": "IMG_6041.MOV",
+     "start": 112.8,
+     "dur": 11,
+     "say": [
+      [
+       112.8,
+       115.2,
+       ""
+      ],
+      [
+       115.2,
+       121.9,
+       "이키케가 이렇게 멋진 도시네"
+      ],
+      [
+       121.9,
+       123.9,
+       "여기서 샌드보드 탈 수 있고"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6042.jpeg"
+     ],
+     "dur": 3
+    },
+    {
+     "file": "IMG_6043 2.MOV",
+     "start": 5,
+     "dur": 4
+    },
+    {
+     "file": "IMG_6044.MOV",
+     "start": 35.8,
+     "dur": 5.6,
+     "say": [
+      [
+       36.6,
+       41.5,
+       "여기서 샌드보드를 타는 거"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6046.jpeg",
+      "IMG_6047.jpeg",
+      "IMG_6048.jpeg"
+     ],
+     "dur": 4
+    },
+    {
+     "file": "IMG_6045.MOV",
+     "start": 19.5,
+     "dur": 16.5,
+     "say": [
+      [
+       19.8,
+       21.8,
+       "너무 멋진 거 아니니"
+      ],
+      [
+       21.8,
+       28.6,
+       ""
+      ],
+      [
+       31.2,
+       35.2,
+       "이런 걸 해보고 싶었다고"
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6045.MOV",
+     "start": 101,
+     "dur": 12,
+     "say": [
+      [
+       101.3,
+       103.5,
+       "여기 살고 싶다"
+      ],
+      [
+       103.5,
+       108.4,
+       "내가 좋아하는 두 가지가 한꺼번에 있어"
+      ],
+      [
+       108.4,
+       113,
+       ""
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6049.jpeg",
+      "IMG_6056.jpeg",
+      "IMG_6073.jpeg",
+      "IMG_6074.jpeg",
+      "IMG_6080.jpeg",
+      "IMG_6101.jpeg"
+     ],
+     "dur": 4.5
+    },
+    {
+     "file": "IMG_6103.MOV",
+     "start": 33.5,
+     "dur": 7.7,
+     "say": [
+      [
+       33.7,
+       35.7,
+       "아 뜨거워"
+      ],
+      [
+       35.7,
+       40.9,
+       "일어날 수도 없다, 너무 뜨거워서"
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6105 2.MOV",
+     "start": 2.2,
+     "dur": 9.8,
+     "say": [
+      [
+       2.4,
+       7.2,
+       ""
+      ],
+      [
+       7.2,
+       11.6,
+       "발바닥 탄 줄 알았어"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6106.jpeg"
+     ],
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "chapter": "태평양 해안 도로",
+   "caption": "태평양 해안 도로 · Iquique 남쪽",
+   "lines": [
+    "태평양을 따라 남쪽으로 달리는 해안 도로",
+    "한쪽은 거친 산, 한쪽은 끝없는 바다",
+    "칠레 북부 로드트립, 함께해 주셔서 감사합니다"
+   ],
+   "items": [
+    {
+     "file": "IMG_6108.MOV",
+     "start": 20,
+     "dur": 5
+    },
+    {
+     "photos": [
+      "IMG_6109.jpeg",
+      "IMG_6110.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6111 2.MOV",
+     "start": 3,
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6113.MOV",
+     "start": 10,
+     "dur": 4.5
+    },
+    {
+     "file": "IMG_6114 2.MOV",
+     "start": 10,
+     "dur": 4.5
+    },
+    {
+     "photos": [
+      "IMG_6115.jpeg",
+      "IMG_6118.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6119.MOV",
+     "start": 15,
+     "dur": 4.5
+    },
+    {
+     "photos": [
+      "IMG_6121.jpeg"
+     ],
+     "dur": 3
+    },
+    {
+     "file": "IMG_6123.MOV",
+     "start": 10,
+     "dur": 4.5
+    },
+    {
+     "photos": [
+      "IMG_6124.jpeg"
+     ],
+     "dur": 3
+    },
+    {
+     "file": "IMG_6125.MOV",
+     "start": 150,
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6130.jpeg"
+     ],
+     "dur": 3.5
+    },
+    {
+     "file": "IMG_6131.MOV",
+     "start": 40,
+     "dur": 5
+    },
+    {
+     "file": "IMG_6132.MOV",
+     "start": 15,
+     "dur": 10.3
+    }
+   ]
+  }
+ ]
+}
