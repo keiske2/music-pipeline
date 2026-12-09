@@ -124,8 +124,8 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Lyric,Noto Sans CJK KR,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,105,1
-Style: Lang,Noto Sans CJK KR,30,&H0000D7FF,&H0000D7FF,&H00000000,&H90000000,1,0,0,0,100,100,2,0,1,3,1,2,60,60,225,1
-Style: Summary,Noto Sans CJK KR,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,12,0,9,40,40,48,1
+Style: Lang,Noto Sans CJK KR,30,&H0000D7FF,&H0000D7FF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,3,1,2,60,60,225,1
+Style: Summary,Noto Sans CJK KR,42,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,12,0,9,40,40,48,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
