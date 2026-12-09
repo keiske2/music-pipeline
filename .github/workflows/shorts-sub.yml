@@ -1,0 +1,59 @@
+name: 쇼츠 자막 (다국어 가사 + 스토리 요약)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [analyze, build]
+        default: analyze
+      folder:
+        description: "드라이브 폴더 이름 (analyze 때)"
+        required: false
+        default: "갱스터"
+      plan:
+        description: "계획 파일 (build 때, 예: shorts/plans/gangsters.json)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 패키지 설치
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-noto-core fonts-dejavu-core
+          pip install -q requests numpy pillow pillow-heif faster-whisper
+      - name: 실행
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          FOLDER: ${{ inputs.folder }}
+          PLAN: ${{ inputs.plan }}
+        run: |
+          if [ "$MODE" = "analyze" ]; then python shorts_sub.py analyze "$FOLDER"
+          else python shorts_sub.py build --plan "$PLAN"; fi
+      - name: 분석 결과 올리기
+        if: inputs.mode == 'analyze'
+        run: |
+          KEEP="$RUNNER_TEMP/keep"; mkdir -p "$KEEP"
+          git fetch -q origin vlog-sheets 2>/dev/null && git archive origin/vlog-sheets | tar -x -C "$KEEP" || true
+          mkdir -p "$KEEP/shorts_sheets" && cp -r shorts_sheets/. "$KEEP/shorts_sheets/"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan vlog-sheets-new
+          git rm -rqf .
+          cp -r "$KEEP/." .
+          git add -A && git commit -qm "shorts analyze: ${{ inputs.folder }}"
+          git push -qf origin HEAD:vlog-sheets
