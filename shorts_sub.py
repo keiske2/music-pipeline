@@ -123,9 +123,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Lyric,Noto Sans CJK KR,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,4,2,2,70,70,330,1
-Style: Lang,Noto Sans CJK KR,30,&H0000D7FF,&H0000D7FF,&H00000000,&H90000000,1,0,0,0,100,100,2,0,1,3,1,2,70,70,400,1
-Style: Summary,Noto Sans CJK KR,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,14,0,9,40,46,230,1
+Style: Lyric,Noto Sans CJK KR,50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,1,0,0,0,100,100,0,0,1,4,2,2,60,60,105,1
+Style: Lang,Noto Sans CJK KR,30,&H0000D7FF,&H0000D7FF,&H00000000,&H90000000,1,0,0,0,100,100,2,0,1,3,1,2,60,60,225,1
+Style: Summary,Noto Sans CJK KR,38,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,0,0,3,12,0,9,40,40,48,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -164,7 +164,8 @@ def build(plan_path: Path, upload: bool):
     title = plan["title"] if "#shorts" in plan["title"].lower() else f"{plan['title']} #Shorts"
     meta = {"title": title[:100],
             "description": (plan["description"].strip() + "\n\n" + plan.get("hashtags", ""))[:5000],
-            "tags": plan.get("tags", []), "categoryId": plan.get("categoryId", "10")}
+            "tags": plan.get("tags", []), "categoryId": plan.get("categoryId", "10"),
+            "synthetic": bool(plan.get("synthetic", False))}
     privacy = plan.get("privacy", "public")
     vid = youtube_upload.upload(out, meta, privacy)
     if privacy == "public":
