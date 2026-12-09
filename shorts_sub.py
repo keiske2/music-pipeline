@@ -86,15 +86,27 @@ def analyze(folder: str):
     rows = []
     for g in segs:
         piece = audio[int(g.start * 16000):int(g.end * 16000)]
-        lang, prob = "?", 0.0
+        lang, prob, cands = "?", 0.0, []
         if len(piece) > 16000 * 0.8:
             try:
-                lang, prob, _ = model.detect_language(piece)
+                lang, prob, allp = model.detect_language(piece)
+                cands = [(l, p) for l, p in allp[:3] if p >= 0.08]
             except Exception:
                 pass
+        # 후보 언어마다 그 언어로 다시 받아쓰기 (첫 받아쓰기가 다른 언어로 번역해 버리는 경우가 있어서)
+        alt = {}
+        for l, _ in cands:
+            try:
+                ss, _ = model.transcribe(piece, language=l, beam_size=5, condition_on_previous_text=False)
+                alt[l] = " ".join(x.text.strip() for x in ss)
+            except Exception as e:
+                alt[l] = f"(오류 {e})"
         rows.append({"start": round(g.start, 2), "end": round(g.end, 2), "text": g.text.strip(),
-                     "lang": lang, "lang_prob": round(float(prob), 2), "nsp": round(g.no_speech_prob, 2)})
+                     "lang": lang, "lang_prob": round(float(prob), 2), "nsp": round(g.no_speech_prob, 2),
+                     "candidates": [[l, round(float(p), 2)] for l, p in cands], "by_lang": alt})
         print(f"{g.start:6.2f}-{g.end:6.2f} [{lang} {prob:.2f}] {g.text.strip()}")
+        for l, t2 in alt.items():
+            print(f"            {l}: {t2}")
     meta = {"name": v["name"], "duration": dur, "width": vs.get("width"), "height": vs.get("height"),
             "rotation": vs.get("side_data_list", [{}])[0].get("rotation") if vs.get("side_data_list") else None,
             "segments": rows}
