@@ -10,6 +10,12 @@
 5. **관중 소리 금지.** 박수, 환호, 관중 소리, 라이브 공연 느낌은 Exclude 에 넣는다.
 6. **가사 속 지명·사실은 확인된 것만.** 장소 이름, 도로, 거리 같은 사실은 검색으로 확인한 것만 쓰고, 확인 못 한 것은 쓰지 않는다.
 7. **가사 언어는 스페인어(라틴)** 기본. 사용자가 다른 언어를 원하면 따른다.
+8. **보컬은 남녀 혼성 듀엣** 기본. 가사에 `[Male]`, `[Female]`, `[Both]` 표시.
+9. **칠레 여행에 페루/안데스 전통악기 금지.** quena(케나), charango(차랑고), zampoña·pan flute(삼포냐·팬플루트), bombo legüero 를 Style 에 쓰지 않고 Exclude 에 넣는다.
+   남부(파타고니아·마가야네스)는 어쿠스틱 기타 + 버튼 아코디언(verdulera) 중심 — 아이센·마가야네스 민속 자료 근거.
+10. **AI 냄새 줄이기:** Style 은 5~8개의 구체적인 태그만(과한 수식어 cinematic·epic·emotional 금지), `raw`, `intimate`, `breathy` 같은 보컬 질감을 적는다.
+11. **5~6분 만들기:** Suno 한 번 생성은 약 3분대에서 끝나는 경우가 많다(실제 사용자 결과 3.3분).
+    그래서 가사를 **Part 1 / Part 2(Extend 용)** 로 나눠 준다. Part 1 로 생성 → 그 곡에서 Extend → Part 2 가사 넣기 → Get Whole Song.
 
 ## 사용자에게 보여주는 형식 (복사해 붙여넣기 쉽게, 각각 코드 블록)
 1. **Style of Music** — 긍정 표현만 (넣을 것만 적는다)
@@ -19,12 +25,12 @@
 
 ## 기본 Style (지역에 맞게 악기·분위기만 바꿔 쓴다)
 ```
-acoustic Latin folk ballad, nylon-string guitar, charango, quena flute, cajón, soft bombo legüero, upright bass, warm natural male vocal in Spanish, calm intimate verses, catchy emotional chorus hook, cinematic road trip feeling, 88 bpm, organic live studio recording, real musicians, warm analog sound
+Latin acoustic folk ballad, nylon-string guitar, soft brushed drums, upright bass, male and female duet in Spanish, raw intimate vocals, singable chorus hook, 90 bpm
 ```
 
 ## 기본 Exclude (항상 넣는다)
 ```
-applause, crowd noise, audience cheering, live concert, synthesizer, autotune, vocoder, robotic vocals, electronic beat, EDM, trap, 808, reggaeton beat, drum machine, distorted guitar, choir chanting
+applause, crowd noise, audience cheering, live concert, synthesizer, autotune, vocoder, robotic vocals, electronic beat, EDM, trap, 808, reggaeton beat, drum machine, distorted guitar, choir, quena, pan flute, zampoña, charango, bombo legüero, Andean, Peruvian huayno
 ```
 
 ## 참고
