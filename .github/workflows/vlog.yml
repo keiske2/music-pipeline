@@ -8,7 +8,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [analyze, voicetest, build, speech, story]
+        options: [analyze, voicetest, build, speech, story, lyrics]
         default: analyze
       folder:
         description: "드라이브 폴더 이름 일부 (예: Iquique)"
@@ -64,6 +64,7 @@ jobs:
             analyze)   python vlog_edit.py analyze "$FOLDER" ;;
             voicetest) python vlog_edit.py voicetest ;;
             speech)    python vlog_edit.py speech "$FOLDER" ;;
+            lyrics)    python music_lyrics.py "$FOLDER" es ;;
             story)     python vlog_story.py "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
             build)     python vlog_edit.py build "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
           esac
