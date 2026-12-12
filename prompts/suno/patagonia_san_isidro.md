@@ -106,3 +106,91 @@ donde termina el camino...
 
 [End]
 ```
+
+## Lyrics — 전체 (Part 1 + Extend 부분 한 번에)
+```
+[Intro: solo nylon guitar, then accordion joins]
+
+[Verse 1]
+[Male]
+Salgo de Punta Arenas con la luz de la mañana
+el Estrecho de Magallanes brilla como una ventana
+[Female]
+la ruta se hace tierra, el silencio nos acompaña
+y el viento de la Patagonia canta entre las montañas
+
+[Pre-Chorus]
+[Both]
+No sé cuánto falta, no me importa la distancia
+cada curva del camino nos devuelve la esperanza
+
+[Chorus]
+[Both]
+Hasta el último faro, donde termina el camino
+el viento del sur nos lleva, y el mar es el destino
+hasta el último faro, al final del continente
+una luz en el horizonte que nos espera para siempre
+
+[Instrumental: accordion melody over guitar]
+
+[Verse 2]
+[Female]
+Árboles que se inclinan por el viento sin descanso
+piedras en la orilla, olas que nos hablan despacio
+[Male]
+se termina la ruta, seguimos a pie por la ribera
+con el corazón abierto y el mar como bandera
+
+[Pre-Chorus]
+[Both]
+No sé cuánto falta, no me importa la distancia
+cada paso en esta tierra nos devuelve la esperanza
+
+[Chorus]
+[Both]
+Hasta el último faro, donde termina el camino
+el viento del sur nos lleva, y el mar es el destino
+hasta el último faro, al final del continente
+una luz en el horizonte que nos espera para siempre
+
+[Instrumental: guitar solo, accordion answers]
+
+[Bridge]
+[Female]
+Aquí en el fin del mundo no hay prisa ni ruido
+solo el cielo, el agua y el latido de lo vivido
+[Male]
+si algún día me pierdo, que me busquen en el sur
+donde el Faro San Isidro guarda toda su luz
+
+[Verse 3]
+[Male]
+Mira cómo cae la tarde sobre el agua fría
+[Female]
+y en tus ojos se refleja todo lo que fue este día
+[Male]
+volveremos por la ruta con el viento a la espalda
+[Female]
+y una historia en el pecho que ninguna noche apaga
+
+[Instrumental: accordion and guitar, slowly building]
+
+[Final Chorus]
+[Both]
+Hasta el último faro, donde termina el camino
+el viento del sur nos lleva, y el mar es el destino
+hasta el último faro, al final del continente
+una luz en el horizonte que nos espera para siempre
+
+[Both]
+Hasta el último faro, hasta el último faro
+una luz en el horizonte que nos espera para siempre
+
+[Outro: solo guitar and soft accordion, slow fade]
+[Female]
+Hasta el último faro...
+[Male]
+donde termina el camino...
+
+[End]
+```
