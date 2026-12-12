@@ -68,6 +68,14 @@ jobs:
             story)     python vlog_story.py "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
             build)     python vlog_edit.py build "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
           esac
+      - name: 업로드 기록 저장
+        if: (inputs.mode == 'build' || inputs.mode == 'story') && always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add travel_uploaded.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "여행 브이로그 업로드 기록"
+          git pull --rebase -q && git push -q
       - name: 분석·목소리 결과 올리기
         if: inputs.mode != 'build' && always()
         run: |
@@ -81,11 +89,3 @@ jobs:
           cp -r "$KEEP/vlog_sheets" vlog_sheets
           git add vlog_sheets && git commit -qm "vlog ${{ inputs.mode }}: ${{ inputs.folder }}"
           git push -qf origin HEAD:vlog-sheets
-      - name: 업로드 기록 저장
-        if: (inputs.mode == 'build' || inputs.mode == 'story') && always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add travel_uploaded.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "여행 브이로그 업로드 기록"
-          git pull --rebase -q && git push -q
