@@ -24,6 +24,7 @@ vlog_edit.py — 여행 브이로그: 장(章)별 영상·사진 + 내레이션 
 
 import argparse
 import json
+import os
 import math
 import re
 import subprocess
@@ -202,22 +203,27 @@ def speech_report(name: str):
             pcm = np.fromfile(wav, dtype=np.int16)[22:].astype(np.float32) / 32768.0
             loud = [round(float(20 * np.log10(np.sqrt(np.mean(pcm[i:i + 16000] ** 2)) + 1e-9)), 1)
                     for i in range(0, len(pcm), 16000)]
-            segs, _ = model.transcribe(str(wav), language="ko", vad_filter=True,
+            lang = os.environ.get("SPEECH_LANG", "ko")          # "auto" = 영상마다 언어 자동 판별 (한국어·스페인어 섞인 여행)
+            segs, info = model.transcribe(str(wav), language=None if lang == "auto" else lang, vad_filter=True,
                                        vad_parameters={"threshold": 0.35, "min_silence_duration_ms": 500},
                                        beam_size=1, condition_on_previous_text=False)
             rows = []
             for g in segs:
                 t = g.text.strip()
                 hangul = sum("가" <= ch <= "힣" for ch in t)
-                ok = hangul >= 2 and g.no_speech_prob < 0.75 and g.avg_logprob > -1.3 and not any(h in t for h in HALLUCINATIONS)
+                if lang == "auto" and info.language != "ko":
+                    ok = len(t) >= 6 and g.no_speech_prob < 0.6 and g.avg_logprob > -1.0 and not any(h in t for h in HALLUCINATIONS)
+                else:
+                    ok = hangul >= 2 and g.no_speech_prob < 0.75 and g.avg_logprob > -1.3 and not any(h in t for h in HALLUCINATIONS)
                 rows.append({"start": round(g.start, 1), "end": round(g.end, 1), "text": t, "ok": ok,
                              "nsp": round(g.no_speech_prob, 2), "lp": round(g.avg_logprob, 2)})
         finally:
             src.unlink(missing_ok=True)
             wav.unlink(missing_ok=True)
-        report.append({"name": f["name"], "length": round(length, 1), "loud": loud, "segments": rows})
+        report.append({"name": f["name"], "length": round(length, 1), "lang": getattr(info, "language", "ko"),
+                       "loud": loud, "segments": rows})
         kept = [r for r in rows if r["ok"]]
-        print(f"{f['name']}: {length:.0f}초, 말소리 {len(kept)}/{len(rows)}")
+        print(f"{f['name']}: {length:.0f}초, 언어 {getattr(info, 'language', '?')}, 말소리 {len(kept)}/{len(rows)}")
         for r in kept:
             print(f"    {r['start']:6.1f}-{r['end']:6.1f}  {r['text']}")
     (out / "speech.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")

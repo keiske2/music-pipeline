@@ -63,7 +63,7 @@ jobs:
           case "$MODE" in
             analyze)   python vlog_edit.py analyze "$FOLDER" ;;
             voicetest) python vlog_edit.py voicetest ;;
-            speech)    python vlog_edit.py speech "$FOLDER" ;;
+            speech)    SPEECH_LANG=auto python vlog_edit.py speech "$FOLDER" ;;
             lyrics)    python music_lyrics.py "$FOLDER" es ;;
             story)     python vlog_story.py "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
             build)     python vlog_edit.py build "$FOLDER" --plan "$PLAN" --privacy "$PRIVACY" ;;
