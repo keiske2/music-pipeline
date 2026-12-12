@@ -8,7 +8,7 @@ Hasta el Último Faro
 
 ## Style of Music
 ```
-Chilean Patagonian folk ballad, nylon-string guitar, button accordion, upright bass, soft brushed drums, male and female duet in Spanish, raw intimate vocals, warm singable chorus, slow ranchera sway, 90 bpm
+Chilean Patagonian folk ballad, nylon-string guitar, button accordion, Latin electric bass guitar with warm tumbao groove, soft brushed drums, male and female duet in Spanish, raw intimate vocals, warm singable chorus, 90 bpm
 ```
 
 ## Exclude Styles
