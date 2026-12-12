@@ -142,7 +142,8 @@ def intro_collage(paths: list, out: Path, title: str, sub: str, dur: float = 4.6
         f.unlink()
 
 
-def write_ass(out: Path, lowers: list, story: list, says: list):
+def write_ass(out: Path, lowers: list, story: list, says: list, lyrics: list | None = None, topright: bool = False):
+    """lyrics: [(a, b, 스페인어, 한국어)] → 화면 아래 두 줄. topright=True 면 이야기 자막을 우측 상단 상자로."""
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -153,15 +154,27 @@ WrapStyle: 0
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Lower,Noto Sans CJK KR,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H8C000000,1,0,0,0,100,100,1,0,3,12,0,7,60,60,50,1
 Style: Story,Noto Sans CJK KR,46,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,150,150,56,1
-Style: Say,Noto Sans CJK KR,46,&H0096F0FF,&H0096F0FF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,150,150,56,1
+Style: TopRight,Noto Sans CJK KR,36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,3,14,0,9,1060,50,44,1
+Style: Say,Noto Sans CJK KR,44,&H0096F0FF,&H0096F0FF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,150,150,{190 if lyrics else 56},1
+Style: Lyric,Noto Sans CJK KR,42,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,1,0,0,0,100,100,0,0,1,3,1,2,120,120,34,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     c = lambda s: s.replace("{", "(").replace("}", ")").replace("\n", "\\N")
     ev = [f"Dialogue: 1,{ass_time(a)},{ass_time(b)},Lower,,0,0,0,,{{\\fad(400,400)}}{c(t)}" for a, b, t in lowers]
-    ev += [f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Story,,0,0,0,,{{\\fad(250,250)}}{c(t)}" for a, b, t in story]
+    st = "TopRight" if topright else "Story"
+    for a, b, t in story:
+        if topright:                                     # 첫 줄(장 이름)은 노란 굵은 글씨
+            head_line, _, rest = t.partition("\n")
+            t2 = f"{{\\b1\\c&H9BE7FF&}}{c(head_line)}{{\\b0\\c&HFFFFFF&}}\\N{c(rest)}"
+        else:
+            t2 = c(t)
+        ev.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},{st},,0,0,0,,{{\\fad(300,300)}}{t2}")
     ev += [f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Say,,0,0,0,,{{\\fad(150,150)}}{c(t)}" for a, b, t in says]
+    for a, b, es, ko in (lyrics or []):
+        ev.append(f"Dialogue: 0,{ass_time(a)},{ass_time(b)},Lyric,,0,0,0,,{{\\fad(200,200)}}{c(es)}"
+                  f"\\N{{\\fs34\\b0\\c&H9BE7FF&}}{c(ko)}")
     out.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
@@ -191,6 +204,32 @@ def place_lines(lines: list, s0: float, s1: float, busy: list, dur: float = 4.2)
         if b - a > 1.5:
             out.append((a, b, text))
     return out
+
+
+def check_sheets(video: Path, total: float, out: Path, every: float = 4.0):
+    """완성본을 every초마다 캡처해 한 장에 12컷씩 — 자막 잘림·배치 검수용."""
+    from PIL import Image, ImageDraw
+    out.mkdir(parents=True, exist_ok=True)
+    for f in out.glob("*.jpg"):
+        f.unlink()
+    shots, t = [], 1.0
+    while t < total:
+        fp = out / f"_{t:07.1f}.jpg"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1",
+             "-vf", "scale=640:360", str(fp)])
+        shots.append((t, fp))
+        t += every
+    for n in range(0, len(shots), 12):
+        sheet = Image.new("RGB", (3 * 640, 4 * 384), "black")
+        d = ImageDraw.Draw(sheet)
+        for i, (tt, fp) in enumerate(shots[n:n + 12]):
+            x, y = (i % 3) * 640, (i // 3) * 384
+            with Image.open(fp) as im:
+                sheet.paste(im, (x, y))
+            d.text((x + 6, y + 362), f"{int(tt // 60)}:{tt % 60:04.1f}", fill="yellow")
+        sheet.save(out / f"check_{n // 12 + 1:02d}.jpg", quality=80)
+    for _, fp in shots:
+        fp.unlink()
 
 
 def build(name: str, plan_path: Path, privacy: str, upload: bool):
@@ -270,9 +309,13 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             label = it.get("file") or "+".join(it["photos"])
             print(f"  [{sec['chapter'][:8]}] {dur:5.1f}s {label}")
             add(out, dur)
-        if sec.get("caption"):
-            lowers.append((s0 + 0.4, min(t, s0 + 5.5), sec["caption"]))
-        story += place_lines(sec.get("lines", []), s0, t, busy)
+        if plan.get("topright"):
+            lines = [f"{sec['chapter']}\n{x}" for x in sec.get("lines", [])]
+            story += place_lines(lines, s0, t, [], dur=float(plan.get("story_sec", 6.5)))
+        else:
+            if sec.get("caption"):
+                lowers.append((s0 + 0.4, min(t, s0 + 5.5), sec["caption"]))
+            story += place_lines(sec.get("lines", []), s0, t, busy)
     total = t
     print(f"총 {total:.1f}초 ({total / 60:.2f}분), 조각 {len(parts)}개, 인트로 {intro_end:.1f}초")
 
@@ -282,8 +325,13 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(joined)])
     for p in parts:
         p.unlink(missing_ok=True)
+    music_len = float(probe(music)["format"]["duration"])
+    print(f"음악 길이 {music_len:.1f}초, 영상 {total:.1f}초 → 영상이 음악보다 {music_len - total:.1f}초 먼저 끝남")
+    if plan.get("music_full") and not (0 <= music_len - total <= 10):
+        raise RuntimeError(f"영상 길이({total:.1f})가 음악 길이({music_len:.1f})보다 0~10초 짧아야 함")
     ass = WORK / "subs.ass"
-    write_ass(ass, lowers, story, says)
+    lyr = [tuple(x) for x in plan.get("lyrics", [])]
+    write_ass(ass, lowers, story, says, lyr, bool(plan.get("topright")))
 
     # 3) 소리: 음악은 쭉 잔잔하게, 내 말이 나올 때만 부드럽게 조금 낮춤. 현장 소리는 말할 때만 크게
     mv, ml = float(plan.get("music_volume", 0.45)), float(plan.get("music_under_speech", 0.22))
@@ -291,9 +339,10 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     end_fade = float(plan.get("end_fade", 7))
     fs = max(total - end_fade, 0)
     graph = (f"[0:v]subtitles='{ass}',fade=out:st={fs:.2f}:d={end_fade}[v];"
-             f"[0:a]volume='if({sp_on},1.7,0.45)':eval=frame[orig];"
+             f"[0:a]volume='if({sp_on},{plan.get('voice_gain', 1.7)},{plan.get('ambient_gain', 0.45)})':eval=frame[orig];"
              f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-             f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,afade=out:st={fs:.2f}:d={end_fade}[m];"
+             f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,"
+             f"afade=out:st={max(total - float(plan.get('music_fade', end_fade)), 0):.2f}:d={float(plan.get('music_fade', end_fade))}[m];"
              f"[orig][m]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]")
     final = WORK / "final.mp4"
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(music), "-filter_complex", graph,
@@ -301,6 +350,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", str(final)])
     print(f"완성: {final} ({final.stat().st_size / 1e6:.0f}MB, {total:.1f}초)")
+    check_sheets(final, total, ROOT / "vlog_sheets" / folder / "final_check")
     if not upload:
         return None
 

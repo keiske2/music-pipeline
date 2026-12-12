@@ -1,0 +1,678 @@
+{
+ "music": "Hasta el Último Faro.mp3",
+ "music_full": true,
+ "music_volume": 0.42,
+ "music_under_speech": 0.27,
+ "music_fade": 8,
+ "end_fade": 7,
+ "voice_gain": 1.6,
+ "ambient_gain": 0.3,
+ "topright": true,
+ "story_sec": 6.5,
+ "youtube_title": "세상의 끝 등대까지 | 푼타아레나스 → 산이시드로 등대 | 칠레 파타고니아 여행 Vlog",
+ "youtube_description": "칠레 마가야네스 지방, 푼타아레나스에서 출발해 차로 갈 수 있는 길 끝까지 달리고, 다시 해안을 따라 걸어서 아메리카 대륙 본토 최남단 등대인 산이시드로 등대(Faro San Isidro)까지 다녀온 하루.\n가는 길에 여우를 만나고, 마젤란 해협을 따라 숲과 자갈 해변을 걸어 등대에 도착했습니다. 밤 10시가 넘어도 하늘이 밝던 긴 귀갓길까지 담았습니다.\n\nPunta Arenas → Ruta 9 → Faro San Isidro, the southernmost lighthouse on the American mainland. Chile, Magallanes.\n\n🎵 Hasta el Último Faro — 가사(스페인어)와 한국어 번역을 화면 아래 자막으로 넣었습니다.",
+ "hashtags": "#칠레여행 #파타고니아 #푼타아레나스 #산이시드로등대 #남미여행 #여행브이로그 #Chile #Patagonia #PuntaArenas #FaroSanIsidro #Magallanes #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "파타고니아",
+  "푼타아레나스",
+  "산이시드로 등대",
+  "마젤란 해협",
+  "남미 여행",
+  "여행 브이로그",
+  "chile",
+  "patagonia",
+  "punta arenas",
+  "faro san isidro",
+  "san isidro lighthouse",
+  "estrecho de magallanes",
+  "magallanes",
+  "travel vlog"
+ ],
+ "intro": {
+  "title": "세상의 끝 등대까지",
+  "subtitle": "Punta Arenas → Faro San Isidro",
+  "collage_sec": 4.8,
+  "cuts": [
+   {
+    "file": "IMG_6160.MOV",
+    "start": 10,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6162.MOV",
+    "start": 8,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6171.MOV",
+    "start": 10,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6173.MOV",
+    "start": 112,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6176.MOV",
+    "start": 3,
+    "dur": 0.8
+   },
+   {
+    "file": "IMG_6192.MOV",
+    "start": 2,
+    "dur": 0.8
+   }
+  ],
+  "collage": [
+   "output.JPG",
+   "IMG_6177.HEIC",
+   "d885e1e0-b692-455a-a7d3-d758354df18b.JPG",
+   "IMG_6170.HEIC",
+   "IMG_6181.HEIC",
+   "IMG_6185.HEIC",
+   "ca1c819c-9adc-41ba-ab1b-069d457ede5e.JPG",
+   "e0c3efbc-78b1-4f4a-abe0-89047b0895a8.jpg"
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "출발 전날 밤, 산티아고",
+   "lines": [
+    "11월 16일 밤, 산티아고",
+    "길거리 음식을 사 먹으려다 경찰 단속에 노점이 쫓겨나 버린 밤",
+    "내일은 칠레 남쪽 끝으로"
+   ],
+   "items": [
+    {
+     "file": "IMG_6153.MOV",
+     "start": 0,
+     "dur": 22,
+     "say": [
+      [
+       2.7,
+       5.2,
+       "길거리 음식을 사 먹으려고 했는데"
+      ],
+      [
+       6.6,
+       8.7,
+       "경찰이 나타나서"
+      ],
+      [
+       10.9,
+       12.7,
+       "노점상을 쫓아내 버렸어"
+      ],
+      [
+       20.0,
+       21.5,
+       "황당해, 황당해"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "푼타아레나스 도착",
+   "lines": [
+    "11월 17일 낮, 마가야네스 지방의 도시 푼타아레나스 도착",
+    "광장과 거리를 걸으며 첫 산책",
+    "지도를 펴고 오늘의 목적지 확인 — 남쪽 끝 등대"
+   ],
+   "items": [
+    {
+     "file": "IMG_6155.MOV",
+     "start": 4,
+     "dur": 7
+    },
+    {
+     "file": "IMG_6156.MOV",
+     "start": 5,
+     "dur": 10
+    },
+    {
+     "file": "IMG_6158.MOV",
+     "start": 2,
+     "dur": 11,
+     "say": [
+      [
+       8.1,
+       11.5,
+       ""
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6157.HEIC",
+      "IMG_6159.HEIC"
+     ],
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "9번 도로, 남쪽으로",
+   "lines": [
+    "렌터카를 타고 9번 도로를 따라 남쪽으로",
+    "내비게이션 목적지: San Isidro Lighthouse",
+    "길가 풀밭에서 쉬고 있는 말들"
+   ],
+   "items": [
+    {
+     "file": "IMG_6160.MOV",
+     "start": 3,
+     "dur": 28
+    },
+    {
+     "photos": [
+      "504d211f-77f0-49a2-8aae-0931591b3533.JPG",
+      "ca1c819c-9adc-41ba-ab1b-069d457ede5e.JPG"
+     ],
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "길이 끝나는 곳, 여우를 만나다",
+   "lines": [
+    "차로 갈 수 있는 길이 끝나는 곳",
+    "여기서부터는 걸어서 등대까지",
+    "길 위에서 만난 여우 한 마리"
+   ],
+   "items": [
+    {
+     "photos": [
+      "8639e06f-1100-4bfd-84a6-5893da169a55.JPG",
+      "024638c7-7bdf-40e2-b76a-83b9ff0b5b0b.jpg",
+      "ef96138b-6ba2-4d4f-8774-6095bd833740.JPG"
+     ],
+     "dur": 6
+    },
+    {
+     "file": "IMG_6162.MOV",
+     "start": 4,
+     "dur": 28,
+     "say": [
+      [
+       17.7,
+       19.7,
+       "근데 어디 가?"
+      ],
+      [
+       22.7,
+       27.8,
+       ""
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "d885e1e0-b692-455a-a7d3-d758354df18b.JPG",
+      "ef91640a-c3a3-4b46-94f9-41afc6e9d98d.JPG"
+     ],
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "마젤란 해협을 따라 걷기",
+   "lines": [
+    "아나와 함께 해안길을 따라 걷기 시작",
+    "숲길과 자갈 해변이 번갈아 이어지는 길",
+    "바람에서 남극 냄새가 나는 것 같은 바다",
+    "끝이 보이지 않는 길, 계속 걷는다"
+   ],
+   "items": [
+    {
+     "file": "IMG_6163.MOV",
+     "start": 8,
+     "dur": 10,
+     "say": [
+      [
+       12.5,
+       15.9,
+       ""
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6164.MOV",
+     "start": 0,
+     "dur": 12,
+     "say": [
+      [
+       0.0,
+       8.0,
+       "아, 여기 진짜 남극이 가까운가 봐"
+      ],
+      [
+       8.0,
+       11.0,
+       "남극 냄새가 나네, 남극 가본 적은 없는데"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6167.HEIC",
+      "IMG_6169.HEIC",
+      "IMG_6170.HEIC"
+     ],
+     "dur": 7
+    },
+    {
+     "file": "IMG_6171.MOV",
+     "start": 5,
+     "dur": 22
+    },
+    {
+     "file": "IMG_6163.MOV",
+     "start": 40,
+     "dur": 8
+    },
+    {
+     "file": "IMG_6163.MOV",
+     "start": 82,
+     "dur": 14,
+     "say": [
+      [
+       82.7,
+       93.0,
+       ""
+      ],
+      [
+       93.0,
+       96.0,
+       ""
+      ]
+     ]
+    },
+    {
+     "file": "IMG_6173.MOV",
+     "start": 30,
+     "dur": 14
+    }
+   ]
+  },
+  {
+   "chapter": "산이시드로 등대 도착",
+   "lines": [
+    "드디어 도착! 산이시드로 등대 (Faro San Isidro)",
+    "아메리카 대륙 본토에서 가장 남쪽에 있는 등대",
+    "오후 8시, 아직도 해가 떠 있다",
+    "바다 건너 멀리 보이는 설산",
+    "한 번은 와 볼 만한 곳, 딱 한 번"
+   ],
+   "items": [
+    {
+     "file": "IMG_6173.MOV",
+     "start": 106,
+     "dur": 36,
+     "say": [
+      [
+       109.6,
+       121.0,
+       "드디어!"
+      ],
+      [
+       133.8,
+       135.9,
+       "한 번 와 볼 만하다, 한 번"
+      ],
+      [
+       135.9,
+       138.2,
+       "진짜 딱 한 번"
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6172.HEIC",
+      "IMG_6177.HEIC"
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "output.JPG"
+     ],
+     "dur": 8.4
+    },
+    {
+     "file": "IMG_6176.MOV",
+     "start": 0,
+     "dur": 29,
+     "say": [
+      [
+       5.5,
+       12.8,
+       "지금 시간은 오후 8시, 아직도 해가 저렇게 떠 있어"
+      ],
+      [
+       12.8,
+       27.9,
+       ""
+      ]
+     ]
+    },
+    {
+     "photos": [
+      "IMG_6181.HEIC",
+      "IMG_6183.HEIC"
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "IMG_6185.HEIC",
+      "IMG_6190.HEIC"
+     ],
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "밤 10시, 아직 밝은 귀갓길",
+   "lines": [
+    "다시 걸어서 차가 있는 곳으로",
+    "밤 10시가 넘었는데도 하늘이 밝다",
+    "세상 끝 등대까지, 길고 긴 하루"
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6191.HEIC",
+      "e0c3efbc-78b1-4f4a-abe0-89047b0895a8.jpg"
+     ],
+     "dur": 9.5
+    },
+    {
+     "file": "IMG_6192.MOV",
+     "start": 0,
+     "dur": 14.5,
+     "say": [
+      [
+       0.9,
+       4.8,
+       "지금 10시 3분인데"
+      ],
+      [
+       7.0,
+       13.0,
+       "남극이 보이는 칠레 남단인데"
+      ],
+      [
+       13.0,
+       14.2,
+       "남극은 안 보여"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  [
+   15.0,
+   20.57,
+   "Salgo de Punta Arenas con la luz de la mañana",
+   "아침 햇살과 함께 푼타아레나스를 떠나요"
+  ],
+  [
+   20.72,
+   27.95,
+   "el Estrecho de Magallanes brilla como una ventana",
+   "마젤란 해협이 창문처럼 반짝여요"
+  ],
+  [
+   28.1,
+   35.55,
+   "la ruta se hace tierra, el silencio me acompaña",
+   "길은 흙길이 되고, 고요함이 나와 함께해요"
+  ],
+  [
+   35.7,
+   43.89,
+   "y el viento del sur canta entre las montañas",
+   "남쪽 바람이 산 사이로 노래해요"
+  ],
+  [
+   44.04,
+   50.79,
+   "No sé cuánto falta, no me importa la distancia",
+   "얼마나 남았는지 몰라도, 거리는 상관없어요"
+  ],
+  [
+   50.94,
+   58.59,
+   "cada curva del camino me devuelve la esperanza",
+   "길의 굽이마다 희망이 다시 찾아와요"
+  ],
+  [
+   58.74,
+   64.91,
+   "Hasta el último faro, donde termina el camino",
+   "마지막 등대까지, 길이 끝나는 곳까지"
+  ],
+  [
+   65.06,
+   73.13,
+   "el viento del sur me lleva, y el mar es mi destino",
+   "남쪽 바람이 나를 데려가고, 바다가 나의 목적지"
+  ],
+  [
+   73.28,
+   79.65,
+   "hasta el último faro, al final del continente",
+   "마지막 등대까지, 대륙의 끝까지"
+  ],
+  [
+   79.8,
+   87.31,
+   "una luz en el horizonte que me espera para siempre",
+   "수평선의 불빛이 언제까지나 나를 기다려요"
+  ],
+  [
+   100.66,
+   108.15,
+   "Árboles que se inclinan por el viento sin descanso",
+   "쉼 없는 바람에 기울어진 나무들"
+  ],
+  [
+   108.3,
+   114.85,
+   "piedras en la orilla, olas que me hablan despacio",
+   "물가의 돌들, 나지막이 말을 거는 파도"
+  ],
+  [
+   115.0,
+   122.17,
+   "se termina la ruta, sigo a pie por la ribera",
+   "길이 끝나고, 물가를 따라 걸어가요"
+  ],
+  [
+   122.32,
+   130.31,
+   "con el corazón abierto y el mar como bandera",
+   "마음을 활짝 열고, 바다를 깃발 삼아"
+  ],
+  [
+   130.46,
+   137.03,
+   "No sé cuánto falta, no me importa la distancia",
+   "얼마나 남았는지 몰라도, 거리는 상관없어요"
+  ],
+  [
+   137.18,
+   145.03,
+   "cada paso en esta tierra me devuelve la esperanza",
+   "이 땅의 한 걸음마다 희망이 다시 찾아와요"
+  ],
+  [
+   145.18,
+   151.57,
+   "Hasta el último faro, donde termina el camino",
+   "마지막 등대까지, 길이 끝나는 곳까지"
+  ],
+  [
+   151.72,
+   159.35,
+   "el viento del sur me lleva, y el mar es mi destino",
+   "남쪽 바람이 나를 데려가고, 바다가 나의 목적지"
+  ],
+  [
+   159.5,
+   166.09,
+   "hasta el último faro, al final del continente",
+   "마지막 등대까지, 대륙의 끝까지"
+  ],
+  [
+   166.24,
+   174.03,
+   "una luz en el horizonte que me espera para siempre",
+   "수평선의 불빛이 언제까지나 나를 기다려요"
+  ],
+  [
+   183.84,
+   187.15,
+   "Gaviotas en el cielo van marcando el camino",
+   "하늘의 갈매기들이 길을 그려 줘요"
+  ],
+  [
+   187.3,
+   190.79,
+   "el frío en mis mejillas, la sal en mi vestido",
+   "뺨에는 찬 바람, 옷에는 바다 소금"
+  ],
+  [
+   190.94,
+   194.53,
+   "cada paso es un recuerdo que guardo para siempre",
+   "한 걸음 한 걸음이 영원히 간직할 추억"
+  ],
+  [
+   194.68,
+   198.35,
+   "cada ola que se rompe me lo dice suavemente",
+   "부서지는 파도가 그걸 조용히 말해 줘요"
+  ],
+  [
+   198.5,
+   201.69,
+   "Aquí en el fin del mundo no hay prisa ni ruido",
+   "여기 세상 끝에는 서두름도 소음도 없어요"
+  ],
+  [
+   201.84,
+   205.35,
+   "solo el cielo, el agua y el latido de lo vivido",
+   "하늘과 물, 그리고 지나온 날들의 두근거림뿐"
+  ],
+  [
+   205.5,
+   208.85,
+   "si algún día me pierdo, que me busquen en el sur",
+   "언젠가 내가 길을 잃으면 남쪽에서 찾아 줘요"
+  ],
+  [
+   209.0,
+   214.31,
+   "donde el Faro San Isidro guarda toda su luz",
+   "산이시드로 등대가 빛을 지키는 그곳에서"
+  ],
+  [
+   220.04,
+   227.55,
+   "Mira cómo cae la tarde sobre el agua fría",
+   "차가운 물 위로 저녁이 내려앉는 걸 봐요"
+  ],
+  [
+   227.7,
+   235.21,
+   "y en el mar se refleja todo lo que fue este día",
+   "바다에 오늘 하루가 모두 비쳐요"
+  ],
+  [
+   235.36,
+   241.31,
+   "volveré por la ruta con el viento a la espalda",
+   "바람을 등에 지고 다시 길을 돌아갈게요"
+  ],
+  [
+   241.46,
+   249.13,
+   "y una historia en el pecho que ninguna noche apaga",
+   "어떤 밤도 끄지 못할 이야기를 가슴에 품고"
+  ],
+  [
+   249.28,
+   256.27,
+   "No sé cuánto falta, no me importa la distancia",
+   "얼마나 남았는지 몰라도, 거리는 상관없어요"
+  ],
+  [
+   256.42,
+   264.31,
+   "cada ola en esta orilla me devuelve la esperanza",
+   "이 물가의 파도마다 희망이 다시 찾아와요"
+  ],
+  [
+   264.46,
+   270.01,
+   "Hasta el último faro, donde termina el camino",
+   "마지막 등대까지, 길이 끝나는 곳까지"
+  ],
+  [
+   270.16,
+   278.07,
+   "el viento del sur me lleva, y el mar es mi destino",
+   "남쪽 바람이 나를 데려가고, 바다가 나의 목적지"
+  ],
+  [
+   278.22,
+   284.95,
+   "hasta el último faro, al final del continente",
+   "마지막 등대까지, 대륙의 끝까지"
+  ],
+  [
+   285.1,
+   292.21,
+   "una luz en el horizonte que me espera para siempre",
+   "수평선의 불빛이 언제까지나 나를 기다려요"
+  ],
+  [
+   292.36,
+   298.97,
+   "Hasta el último faro, donde termina el camino",
+   "마지막 등대까지, 길이 끝나는 곳까지"
+  ],
+  [
+   299.12,
+   306.97,
+   "el viento del sur me lleva, y el mar es mi destino",
+   "남쪽 바람이 나를 데려가고, 바다가 나의 목적지"
+  ],
+  [
+   307.12,
+   314.03,
+   "hasta el último faro, al final del continente",
+   "마지막 등대까지, 대륙의 끝까지"
+  ],
+  [
+   314.18,
+   323.69,
+   "una luz en el horizonte que me espera para siempre",
+   "수평선의 불빛이 언제까지나 나를 기다려요"
+  ],
+  [
+   327.72,
+   337.69,
+   "Hasta el último faro, donde termina el camino",
+   "마지막 등대까지, 길이 끝나는 곳까지"
+  ]
+ ]
+}
