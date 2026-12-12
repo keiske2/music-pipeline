@@ -8,12 +8,12 @@ Hasta el Último Faro
 
 ## Style of Music
 ```
-Chilean Patagonian folk ballad, nylon-string guitar, button accordion, Latin electric bass guitar with warm tumbao groove, soft brushed drums, male and female duet in Spanish, raw intimate vocals, warm singable chorus, 90 bpm
+Latin acoustic pop ballad, nylon-string guitar, button accordion, Latin electric bass guitar with warm tumbao groove, soft brushed drums, light congas, male and female duet in Spanish, raw intimate vocals, warm singable chorus, major key, 90 bpm
 ```
 
 ## Exclude Styles
 ```
-applause, crowd noise, audience cheering, live concert, synthesizer, autotune, vocoder, robotic vocals, electronic beat, EDM, trap, 808, reggaeton beat, drum machine, distorted guitar, choir, quena, pan flute, zampoña, charango, bombo legüero, Andean, Peruvian huayno, cinematic orchestra
+applause, crowd noise, audience cheering, live concert, synthesizer, autotune, vocoder, robotic vocals, electronic beat, EDM, trap, 808, reggaeton beat, drum machine, distorted guitar, choir, quena, pan flute, zampoña, charango, bombo legüero, Andean, Andean folk, Peruvian, huayno, nueva canción, flute, wooden flute, panpipes, whistle, cinematic orchestra
 ```
 
 ## Lyrics — Part 1 (처음 생성)
