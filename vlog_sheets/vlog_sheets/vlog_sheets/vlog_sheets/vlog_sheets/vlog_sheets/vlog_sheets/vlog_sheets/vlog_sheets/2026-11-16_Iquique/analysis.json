@@ -1,0 +1,1288 @@
+[
+ {
+  "name": "IMG_5953.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-13T16:10:44.000Z",
+  "size_mb": 40.4,
+  "duration": 20.03,
+  "has_audio": true,
+  "gps": [
+   -23.5334,
+   -70.3934
+  ],
+  "time": "2026-11-13T13:10:44-0300",
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5953.MOV.jpg"
+ },
+ {
+  "name": "IMG_5955.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-13T16:56:12.000Z",
+  "size_mb": 21.1,
+  "duration": 10.5,
+  "has_audio": true,
+  "gps": [
+   -23.5509,
+   -70.3929
+  ],
+  "time": "2026-11-13T13:56:12-0300",
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5955.MOV.jpg"
+ },
+ {
+  "name": "IMG_5956.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-13T16:57:05.000Z",
+  "size_mb": 90.2,
+  "duration": 44.863333,
+  "has_audio": true,
+  "gps": [
+   -23.5509,
+   -70.3929
+  ],
+  "time": "2026-11-13T13:57:05-0300",
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5956.MOV.jpg"
+ },
+ {
+  "name": "IMG_5966.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T10:52:16.000Z",
+  "size_mb": 40.0,
+  "duration": 19.981667,
+  "has_audio": true,
+  "gps": [
+   -23.595,
+   -70.396
+  ],
+  "time": "2026-11-14T07:52:16-0300",
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5966.MOV.jpg"
+ },
+ {
+  "name": "IMG_5967.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T10:57:02.000Z",
+  "size_mb": 82.0,
+  "duration": 40.668333,
+  "has_audio": true,
+  "gps": [
+   -23.5943,
+   -70.3965
+  ],
+  "time": "2026-11-14T07:57:02-0300",
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5967.MOV.jpg"
+ },
+ {
+  "name": "IMG_5974.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T13:51:37.000Z",
+  "size_mb": 73.4,
+  "duration": 36.475,
+  "has_audio": true,
+  "gps": [
+   -23.6284,
+   -70.3201
+  ],
+  "time": "2026-11-14T10:51:37-0300",
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5974.MOV.jpg"
+ },
+ {
+  "name": "IMG_5977.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T14:52:24.000Z",
+  "size_mb": 9.3,
+  "duration": 4.686667,
+  "has_audio": true,
+  "gps": [
+   -23.3638,
+   -69.8976
+  ],
+  "time": "2026-11-14T11:52:24-0300",
+  "place": "Sierra Gorda, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5977.MOV.jpg"
+ },
+ {
+  "name": "IMG_5983.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T16:08:53.000Z",
+  "size_mb": 73.1,
+  "duration": 36.508333,
+  "has_audio": true,
+  "gps": [
+   -22.4365,
+   -69.5707
+  ],
+  "time": "2026-11-14T13:08:53-0300",
+  "place": "María Elena, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5983.MOV.jpg"
+ },
+ {
+  "name": "IMG_5984.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T17:56:25.000Z",
+  "size_mb": 119.8,
+  "duration": 60.875,
+  "has_audio": true,
+  "gps": [
+   -21.5369,
+   -69.5314
+  ],
+  "time": "2026-11-14T14:56:25-0300",
+  "place": "Pozo Almonte, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5984.MOV.jpg"
+ },
+ {
+  "name": "IMG_5985.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T17:58:20.000Z",
+  "size_mb": 127.3,
+  "duration": 64.695,
+  "has_audio": true,
+  "gps": [
+   -21.5118,
+   -69.5261
+  ],
+  "time": "2026-11-14T14:58:20-0300",
+  "place": "Pozo Almonte, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5985.MOV.jpg"
+ },
+ {
+  "name": "IMG_5986.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T18:37:40.000Z",
+  "size_mb": 262.9,
+  "duration": 132.408333,
+  "has_audio": true,
+  "gps": [
+   -20.9971,
+   -69.6449
+  ],
+  "time": "2026-11-14T15:37:40-0300",
+  "place": "Pozo Almonte, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5986.MOV.jpg"
+ },
+ {
+  "name": "IMG_5993.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-14T20:52:22.000Z",
+  "size_mb": 91.4,
+  "duration": 45.555,
+  "has_audio": true,
+  "gps": [
+   -19.9504,
+   -69.6362
+  ],
+  "time": "2026-11-14T17:52:22-0300",
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5993.MOV.jpg"
+ },
+ {
+  "name": "IMG_6023.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T13:26:39.000Z",
+  "size_mb": 249.1,
+  "duration": 124.385,
+  "has_audio": true,
+  "gps": [
+   -20.2289,
+   -70.1472
+  ],
+  "time": "2026-11-15T10:26:39-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6023.MOV.jpg"
+ },
+ {
+  "name": "IMG_6024.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T13:31:38.000Z",
+  "size_mb": 406.2,
+  "duration": 202.555,
+  "has_audio": true,
+  "gps": [
+   -20.2324,
+   -70.1463
+  ],
+  "time": "2026-11-15T10:31:38-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6024.MOV.jpg"
+ },
+ {
+  "name": "IMG_6026.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T16:00:15.000Z",
+  "size_mb": 32.3,
+  "duration": 16.045,
+  "has_audio": true,
+  "gps": [
+   -20.2233,
+   -70.1495
+  ],
+  "time": "2026-11-15T13:00:15-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6026.MOV.jpg"
+ },
+ {
+  "name": "IMG_6032 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T16:24:16.000Z",
+  "size_mb": 26.6,
+  "duration": 13.333333,
+  "has_audio": true,
+  "gps": [
+   -20.2233,
+   -70.1495
+  ],
+  "time": "2026-11-15T13:24:16-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6032 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6033 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T16:24:36.000Z",
+  "size_mb": 86.4,
+  "duration": 43.003333,
+  "has_audio": true,
+  "gps": [
+   -20.2233,
+   -70.1495
+  ],
+  "time": "2026-11-15T13:24:36-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6033 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6034 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T16:26:27.000Z",
+  "size_mb": 32.2,
+  "duration": 15.936667,
+  "has_audio": true,
+  "gps": [
+   -20.2233,
+   -70.1495
+  ],
+  "time": "2026-11-15T13:26:27-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6034 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6035 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T16:34:14.000Z",
+  "size_mb": 42.0,
+  "duration": 20.81,
+  "has_audio": true,
+  "gps": [
+   -20.2233,
+   -70.1495
+  ],
+  "time": "2026-11-15T13:34:14-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6035 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6038 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T17:34:22.000Z",
+  "size_mb": 70.3,
+  "duration": 34.981667,
+  "has_audio": true,
+  "gps": [
+   -20.2287,
+   -70.1472
+  ],
+  "time": "2026-11-15T14:34:22-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6038 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6039 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T17:38:24.000Z",
+  "size_mb": 104.7,
+  "duration": 52.28,
+  "has_audio": true,
+  "gps": [
+   -20.2398,
+   -70.1463
+  ],
+  "time": "2026-11-15T14:38:24-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6039 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6040.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T17:39:54.000Z",
+  "size_mb": 236.3,
+  "duration": 177.016667,
+  "has_audio": true,
+  "gps": [
+   -20.246,
+   -70.1401
+  ],
+  "time": "2026-11-15T14:39:54-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6040.MOV.jpg"
+ },
+ {
+  "name": "IMG_6041.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T17:51:02.000Z",
+  "size_mb": 326.9,
+  "duration": 162.84,
+  "has_audio": true,
+  "gps": [
+   -20.2731,
+   -70.1238
+  ],
+  "time": "2026-11-15T14:51:02-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6041.MOV.jpg"
+ },
+ {
+  "name": "IMG_6043 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T17:58:23.000Z",
+  "size_mb": 35.4,
+  "duration": 17.571667,
+  "has_audio": true,
+  "gps": [
+   -20.2727,
+   -70.1216
+  ],
+  "time": "2026-11-15T14:58:23-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6043 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6044.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T18:01:01.000Z",
+  "size_mb": 248.2,
+  "duration": 123.708333,
+  "has_audio": true,
+  "gps": [
+   -20.2725,
+   -70.1216
+  ],
+  "time": "2026-11-15T15:01:01-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6044.MOV.jpg"
+ },
+ {
+  "name": "IMG_6045.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T18:03:57.000Z",
+  "size_mb": 266.5,
+  "duration": 132.658333,
+  "has_audio": true,
+  "gps": [
+   -20.2715,
+   -70.1212
+  ],
+  "time": "2026-11-15T15:03:57-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6045.MOV.jpg"
+ },
+ {
+  "name": "IMG_6102.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T18:17:41.000Z",
+  "size_mb": 75.9,
+  "duration": 37.815,
+  "has_audio": true,
+  "gps": [
+   -20.2711,
+   -70.1221
+  ],
+  "time": "2026-11-15T15:17:41-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6102.MOV.jpg"
+ },
+ {
+  "name": "IMG_6103.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T18:19:04.000Z",
+  "size_mb": 195.7,
+  "duration": 97.606667,
+  "has_audio": true,
+  "gps": [
+   -20.271,
+   -70.1224
+  ],
+  "time": "2026-11-15T15:19:04-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6103.MOV.jpg"
+ },
+ {
+  "name": "IMG_6104.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T18:23:04.000Z",
+  "size_mb": 98.6,
+  "duration": 49.146667,
+  "has_audio": true,
+  "gps": [
+   -20.2709,
+   -70.1225
+  ],
+  "time": "2026-11-15T15:23:04-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6104.MOV.jpg"
+ },
+ {
+  "name": "IMG_6105 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T18:27:53.000Z",
+  "size_mb": 104.2,
+  "duration": 51.698333,
+  "has_audio": true,
+  "gps": [
+   -20.2709,
+   -70.1233
+  ],
+  "time": "2026-11-15T15:27:53-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6105 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6108.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T19:34:53.000Z",
+  "size_mb": 111.5,
+  "duration": 55.771667,
+  "has_audio": true,
+  "gps": [
+   -20.334,
+   -70.1412
+  ],
+  "time": "2026-11-15T16:34:53-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6108.MOV.jpg"
+ },
+ {
+  "name": "IMG_6111 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:13:36.000Z",
+  "size_mb": 28.6,
+  "duration": 14.16,
+  "has_audio": true,
+  "gps": [
+   -20.738,
+   -70.181
+  ],
+  "time": "2026-11-15T17:13:36-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6111 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6112.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:14:47.000Z",
+  "size_mb": 116.8,
+  "duration": 86.966667,
+  "has_audio": true,
+  "gps": [
+   -20.7488,
+   -70.181
+  ],
+  "time": "2026-11-15T17:14:47-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6112.MOV.jpg"
+ },
+ {
+  "name": "IMG_6113.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:22:03.000Z",
+  "size_mb": 59.7,
+  "duration": 29.82,
+  "has_audio": true,
+  "gps": [
+   -20.8235,
+   -70.1833
+  ],
+  "time": "2026-11-15T17:22:03-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6113.MOV.jpg"
+ },
+ {
+  "name": "IMG_6114 2.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:25:46.000Z",
+  "size_mb": 68.1,
+  "duration": 33.981667,
+  "has_audio": true,
+  "gps": [
+   -20.8582,
+   -70.1497
+  ],
+  "time": "2026-11-15T17:25:46-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6114 2.MOV.jpg"
+ },
+ {
+  "name": "IMG_6119.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:32:59.000Z",
+  "size_mb": 83.9,
+  "duration": 41.915,
+  "has_audio": true,
+  "gps": [
+   -20.9289,
+   -70.127
+  ],
+  "time": "2026-11-15T17:32:59-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6119.MOV.jpg"
+ },
+ {
+  "name": "IMG_6123.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:38:04.000Z",
+  "size_mb": 59.2,
+  "duration": 29.486667,
+  "has_audio": true,
+  "gps": [
+   -20.9864,
+   -70.1548
+  ],
+  "time": "2026-11-15T17:38:04-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6123.MOV.jpg"
+ },
+ {
+  "name": "IMG_6125.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:43:21.000Z",
+  "size_mb": 478.6,
+  "duration": 238.985,
+  "has_audio": true,
+  "gps": [
+   -21.0417,
+   -70.1599
+  ],
+  "time": "2026-11-15T17:43:21-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6125.MOV.jpg"
+ },
+ {
+  "name": "IMG_6131.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T20:57:05.000Z",
+  "size_mb": 169.7,
+  "duration": 87.308333,
+  "has_audio": true,
+  "gps": [
+   -21.2147,
+   -70.0905
+  ],
+  "time": "2026-11-15T17:57:05-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6131.MOV.jpg"
+ },
+ {
+  "name": "IMG_6132.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-11-15T21:07:52.000Z",
+  "size_mb": 81.7,
+  "duration": 40.913333,
+  "has_audio": true,
+  "gps": [
+   -21.3487,
+   -70.0893
+  ],
+  "time": "2026-11-15T18:07:52-0300",
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6132.MOV.jpg"
+ },
+ {
+  "name": "Ruta del Norte.mp3",
+  "kind": "audio",
+  "subfolder": "",
+  "created": "2026-11-21T22:45:42.999Z",
+  "size_mb": 5.5,
+  "thumb": ""
+ },
+ {
+  "name": "이키케.mp3",
+  "kind": "audio",
+  "subfolder": "",
+  "created": "2026-12-05T14:43:13.816Z",
+  "size_mb": 7.5,
+  "thumb": ""
+ },
+ {
+  "name": "IMG_5954.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-13T16:55:53.625Z",
+  "size_mb": 3.7,
+  "time": "2026:11:13 13:55:53",
+  "gps": [
+   -23.550944444444447,
+   -70.39292222222223
+  ],
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5954.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5957.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-13T17:47:17.399Z",
+  "size_mb": 4.5,
+  "time": "2026:11:13 14:47:17",
+  "gps": [
+   -23.550944444444447,
+   -70.39304444444446
+  ],
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5957.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5958.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-13T17:53:32.451Z",
+  "size_mb": 2.4,
+  "time": "2026:11:13 14:53:32",
+  "gps": [
+   -23.55093888888889,
+   -70.39313611111112
+  ],
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5958.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5960.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T01:06:23.909Z",
+  "size_mb": 4.7,
+  "time": "2026:11:13 22:06:23",
+  "gps": [
+   -23.677708333333335,
+   -70.40902777777778
+  ],
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5960.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5973.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T13:51:35.024Z",
+  "size_mb": 3.9,
+  "time": "2026:11:14 10:51:35",
+  "gps": [
+   -23.628197222222223,
+   -70.3207861111111
+  ],
+  "place": "Antofagasta, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5973.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5981.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T15:43:00.672Z",
+  "size_mb": 1.7,
+  "time": "2026:11:14 12:43:00",
+  "gps": [
+   -22.788283333333336,
+   -69.59560277777777
+  ],
+  "place": "María Elena, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5981.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5982.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T15:44:25.290Z",
+  "size_mb": 1.6,
+  "time": "2026:11:14 12:44:25",
+  "gps": [
+   -22.767452777777777,
+   -69.59878611111111
+  ],
+  "place": "María Elena, Región de Antofagasta",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5982.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5987.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T20:46:35.547Z",
+  "size_mb": 2.8,
+  "time": "2026:11:14 17:46:35",
+  "gps": [
+   -19.950505555555555,
+   -69.63625277777778
+  ],
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5987.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5991.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T20:52:08.885Z",
+  "size_mb": 2.0,
+  "time": "2026:11:14 17:52:08",
+  "gps": [
+   -19.950355555555554,
+   -69.63621388888889
+  ],
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5991.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5992.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T20:52:12.819Z",
+  "size_mb": 2.2,
+  "time": "2026:11:14 17:52:12",
+  "gps": [
+   -19.950358333333334,
+   -69.63621388888889
+  ],
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5992.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5995.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T20:55:10.682Z",
+  "size_mb": 3.8,
+  "time": "2026:11:14 17:55:10",
+  "gps": [
+   -19.950433333333333,
+   -69.6363
+  ],
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5995.jpeg.jpg"
+ },
+ {
+  "name": "IMG_5999.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T20:55:56.299Z",
+  "size_mb": 2.3,
+  "time": "2026:11:14 17:55:56",
+  "gps": [
+   -19.950433333333333,
+   -69.63628333333334
+  ],
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_5999.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6001.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-14T20:56:03.172Z",
+  "size_mb": 2.1,
+  "time": "2026:11:14 17:56:03",
+  "gps": [
+   -19.95043611111111,
+   -69.63629166666668
+  ],
+  "place": "Huara, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6001.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6020.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T02:29:24.536Z",
+  "size_mb": 2.3,
+  "time": "2026:11:14 23:29:24",
+  "gps": [
+   -20.218352777777778,
+   -70.1522138888889
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6020.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6021.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T02:29:36.695Z",
+  "size_mb": 4.7,
+  "time": "2026:11:14 23:29:36",
+  "gps": [
+   -20.218352777777778,
+   -70.1522138888889
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6021.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6025.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T13:46:16.090Z",
+  "size_mb": 2.5,
+  "time": "2026:11:15 10:46:16",
+  "gps": [
+   -20.230555555555554,
+   -70.14760555555556
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6025.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6028.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T16:20:06.088Z",
+  "size_mb": 4.0,
+  "time": "2026:11:15 13:20:06",
+  "gps": [
+   -20.22341111111111,
+   -70.14951388888889
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6028.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6029.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T16:21:04.300Z",
+  "size_mb": 2.8,
+  "time": "2026:11:15 13:21:04",
+  "gps": [
+   -20.22325833333333,
+   -70.14952777777779
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6029.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6030.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T16:21:08.632Z",
+  "size_mb": 3.0,
+  "time": "2026:11:15 13:21:08",
+  "gps": [
+   -20.223274999999997,
+   -70.14956666666667
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6030.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6031.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T16:21:12.069Z",
+  "size_mb": 2.9,
+  "time": "2026:11:15 13:21:12",
+  "gps": [
+   -20.223280555555554,
+   -70.14957500000001
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6031.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6036.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T16:43:33.228Z",
+  "size_mb": 3.1,
+  "time": "2026:11:15 13:43:33",
+  "gps": [
+   -20.223249999999997,
+   -70.14930833333334
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6036.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6037.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T16:43:47.532Z",
+  "size_mb": 3.0,
+  "time": "2026:11:15 13:43:47",
+  "gps": [
+   -20.22318333333333,
+   -70.14936111111112
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6037.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6042.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T17:58:15.014Z",
+  "size_mb": 5.4,
+  "time": "2026:11:15 14:58:15",
+  "gps": [
+   -20.27272222222222,
+   -70.12158888888888
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6042.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6046.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:06:21.551Z",
+  "size_mb": 5.6,
+  "time": "2026:11:15 15:06:21",
+  "gps": [
+   -20.271105555555554,
+   -70.12174999999999
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6046.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6047.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:06:38.411Z",
+  "size_mb": 2.4,
+  "time": "2026:11:15 15:06:38",
+  "gps": [
+   -20.271102777777777,
+   -70.12174999999999
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6047.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6048.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:06:41.863Z",
+  "size_mb": 2.4,
+  "time": "2026:11:15 15:06:41",
+  "gps": [
+   -20.271102777777777,
+   -70.12174999999999
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6048.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6049.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:08:12.302Z",
+  "size_mb": 2.8,
+  "time": "2026:11:15 15:08:12",
+  "gps": [
+   -20.271141666666665,
+   -70.12174999999999
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6049.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6056.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:08:16.053Z",
+  "size_mb": 2.3,
+  "time": "2026:11:15 15:08:16",
+  "gps": [
+   -20.271141666666665,
+   -70.12174999999999
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6056.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6073.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:08:21.998Z",
+  "size_mb": 2.2,
+  "time": "2026:11:15 15:08:21",
+  "gps": [
+   -20.27115,
+   -70.12175833333333
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6073.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6074.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:08:22.327Z",
+  "size_mb": 2.2,
+  "time": "2026:11:15 15:08:22",
+  "gps": [
+   -20.27115,
+   -70.12175833333333
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6074.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6080.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:08:24.876Z",
+  "size_mb": 2.8,
+  "time": "2026:11:15 15:08:24",
+  "gps": [
+   -20.27114444444444,
+   -70.12175833333333
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6080.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6101.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:11:22.966Z",
+  "size_mb": 2.9,
+  "time": "2026:11:15 15:11:22",
+  "gps": [
+   -20.271152777777775,
+   -70.12176388888888
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6101.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6106.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:28:52.761Z",
+  "size_mb": 2.2,
+  "time": "2026:11:15 15:28:52",
+  "gps": [
+   -20.270888888888887,
+   -70.12348055555555
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6106.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6107.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T18:28:53.044Z",
+  "size_mb": 2.2,
+  "time": "2026:11:15 15:28:53",
+  "gps": [
+   -20.270888888888887,
+   -70.12348055555555
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6107.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6109.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:13:12.596Z",
+  "size_mb": 2.4,
+  "time": "2026:11:15 17:13:12",
+  "gps": [
+   -20.733994444444445,
+   -70.18097777777778
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6109.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6110.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:13:21.605Z",
+  "size_mb": 2.8,
+  "time": "2026:11:15 17:13:21",
+  "gps": [
+   -20.735508333333335,
+   -70.18098333333334
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6110.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6115.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:30:26.231Z",
+  "size_mb": 3.3,
+  "time": "2026:11:15 17:30:26",
+  "gps": [
+   -20.90411111111111,
+   -70.13095833333333
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6115.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6116.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:30:32.370Z",
+  "size_mb": 3.4,
+  "time": "2026:11:15 17:30:32",
+  "gps": [
+   -20.904819444444442,
+   -70.13114999999999
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6116.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6117.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:30:35.616Z",
+  "size_mb": 3.3,
+  "time": "2026:11:15 17:30:35",
+  "gps": [
+   -20.905294444444444,
+   -70.13127222222222
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6117.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6118.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:30:52.780Z",
+  "size_mb": 3.0,
+  "time": "2026:11:15 17:30:52",
+  "gps": [
+   -20.90765833333333,
+   -70.13181944444443
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6118.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6120.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:37:42.955Z",
+  "size_mb": 1.9,
+  "time": "2026:11:15 17:37:42",
+  "gps": [
+   -20.982252777777777,
+   -70.15493055555557
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6120.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6121.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:37:45.399Z",
+  "size_mb": 1.8,
+  "time": "2026:11:15 17:37:45",
+  "gps": [
+   -20.982780555555554,
+   -70.1547388888889
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6121.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6122.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:37:47.629Z",
+  "size_mb": 1.8,
+  "time": "2026:11:15 17:37:47",
+  "gps": [
+   -20.983136111111108,
+   -70.15460277777778
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6122.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6124.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:40:15.781Z",
+  "size_mb": 2.3,
+  "time": "2026:11:15 17:40:15",
+  "gps": [
+   -21.008230555555556,
+   -70.16554166666667
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6124.jpeg.jpg"
+ },
+ {
+  "name": "IMG_6130.jpeg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-11-15T20:55:55.840Z",
+  "size_mb": 2.4,
+  "time": "2026:11:15 17:55:55",
+  "gps": [
+   -21.200663888888887,
+   -70.09123333333334
+  ],
+  "place": "Iquique, Región de Tarapacá",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/2026-11-16_Iquique/thumbs/IMG_6130.jpeg.jpg"
+ }
+]
