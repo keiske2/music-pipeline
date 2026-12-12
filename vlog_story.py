@@ -238,7 +238,13 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     by_name = {f["name"]: f for f in files}
     WORK.mkdir(parents=True, exist_ok=True)
     (WORK / "parts").mkdir(exist_ok=True)
-    music = drive_fetch.download(by_name[plan["music"]]["id"], WORK / "music.mp3")
+    import unicodedata
+    nfc = lambda x: unicodedata.normalize("NFC", x)
+    fid = drive_fetch.find_folder(name)["id"]
+    audio = {nfc(f["name"]): f for f in drive_fetch.list_tree(fid) if f["name"].lower().endswith((".mp3", ".m4a", ".wav"))}
+    if nfc(plan["music"]) not in audio:
+        raise RuntimeError(f"배경음악 없음: {plan['music']} (폴더 안 음악: {list(audio)})")
+    music = drive_fetch.download(audio[nfc(plan["music"])]["id"], WORK / "music.mp3")
     cache = {}
 
     def get(fname: str) -> Path:
