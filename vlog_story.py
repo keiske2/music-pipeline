@@ -69,12 +69,15 @@ def collage(paths: list, size=(W, H), gap=16):
     return canvas
 
 
-def still_part(img, out: Path, dur: float):
+def still_part(img, out: Path, dur: float, punch: bool = False):
+    """사진 한 화면. punch=True면 검은 깜빡임 없이 살짝 확대되는 인트로용 컷."""
     jpg = out.with_suffix(".jpg")
     img.save(jpg, quality=95)
+    look = (f"scale=w='iw*(1+0.07*t/{dur:.2f})':h='ih*(1+0.07*t/{dur:.2f})':eval=frame,crop={W}:{H}" if punch
+            else f"fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35")
     run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(jpg),
          "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-filter_complex",
-         f"[0:v]fps={FPS},format=yuv420p,setsar=1,fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35[v]",
+         f"[0:v]fps={FPS},{look},format=yuv420p,setsar=1[v]",
          "-map", "[v]", "-map", "1:a", "-t", f"{dur:.2f}", *ENC, str(out)])
     jpg.unlink(missing_ok=True)
 
@@ -277,7 +280,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                        rotate=h.get("rotate", ""))
         else:
             from PIL import Image
-            still_part(collage([get(h["file"])]), out, h["dur"])
+            still_part(collage([get(h["file"])]), out, h["dur"], punch=True)
         add(out, h["dur"])
     for h in intro["cuts"]:
         drop(h["file"])

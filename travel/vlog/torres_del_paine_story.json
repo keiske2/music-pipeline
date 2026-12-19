@@ -1,0 +1,952 @@
+{
+ "music": "Nieve_en_la_Piel_v2.mp3",
+ "music_full": true,
+ "music_volume": 0.75,
+ "music_under_speech": 0.6,
+ "music_fade": 3,
+ "end_fade": 3.5,
+ "voice_gain": 1.0,
+ "ambient_gain": 0.12,
+ "topright": true,
+ "story_sec": 6,
+ "youtube_title": "구름이 걷히고 나타난 설산 | 토레스 델 파이네 쿠에르노스 전망대 | 칠레 파타고니아 여행 Vlog",
+ "youtube_description": "푸에르토나탈레스 쪽에서 자갈길을 달려 칠레 토레스 델 파이네 국립공원으로 들어간 하루.\n구름에 가려 있던 설산이 페오에 호수에서 조금씩 보이더니, 살토 그란데 폭포를 지나 쿠에르노스 전망대에 서자 하늘이 활짝 열렸습니다.\n호숫가 이정표에는 태극기와 함께 'KOREA 17,839km'가 적혀 있었어요.\n\nTorres del Paine, Chile: Lago Pehoé → Salto Grande → Mirador Cuernos & Lago Nordenskjöld.\n\n🎵 Nieve en la Piel (살결 위의 눈) — 가사(스페인어)와 한국어 번역을 화면 아래 자막으로 넣었습니다.",
+ "hashtags": "#칠레여행 #파타고니아 #토레스델파이네 #쿠에르노스 #설산 #남미여행 #여행브이로그 #Chile #Patagonia #TorresDelPaine #LagoPehoe #SaltoGrande #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "파타고니아",
+  "토레스 델 파이네",
+  "쿠에르노스",
+  "페오에 호수",
+  "설산",
+  "남미 여행",
+  "여행 브이로그",
+  "chile",
+  "patagonia",
+  "torres del paine",
+  "cuernos del paine",
+  "mirador cuernos",
+  "salto grande",
+  "lago pehoe",
+  "lago nordenskjold",
+  "puerto natales",
+  "travel vlog"
+ ],
+ "intro": {
+  "title": "구름이 걷히고, 설산",
+  "subtitle": "Torres del Paine, Chile",
+  "collage_sec": 3.9,
+  "cuts": [
+   {
+    "file": "IMG_6376.jpeg",
+    "dur": 0.85,
+    "start": 0
+   },
+   {
+    "file": "IMG_6356.jpeg",
+    "dur": 0.85,
+    "start": 0
+   },
+   {
+    "file": "IMG_6412.jpeg",
+    "dur": 0.85,
+    "start": 0
+   },
+   {
+    "file": "29034777-10a2-4d3c-afad-087c226930b0.mp4",
+    "dur": 0.8,
+    "start": 8.5
+   },
+   {
+    "file": "IMG_6413.jpeg",
+    "dur": 0.85,
+    "start": 0
+   },
+   {
+    "file": "IMG_6328.jpeg",
+    "dur": 0.85,
+    "start": 0
+   },
+   {
+    "file": "IMG_6358.jpeg",
+    "dur": 0.85,
+    "start": 0
+   },
+   {
+    "file": "IMG_6400.jpeg",
+    "dur": 0.85,
+    "start": 0
+   }
+  ],
+  "collage": [
+   "IMG_6356.jpeg",
+   "IMG_6358.jpeg",
+   "IMG_6336.jpeg",
+   "IMG_6412.jpeg",
+   "IMG_6360.jpeg",
+   "IMG_6348.jpeg",
+   "IMG_6413.jpeg",
+   "IMG_6423.jpeg"
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "토레스 델 파이네 가는 길",
+   "lines": [
+    [
+     0.5,
+     6.5,
+     "도로 표지판에 나타난 이름\nTorres del Paine"
+    ],
+    [
+     9.5,
+     7,
+     "구름이 낮게 깔린 물가를 따라 달린다"
+    ]
+   ],
+   "items": [
+    {
+     "file": "29034777-10a2-4d3c-afad-087c226930b0.mp4",
+     "start": 5,
+     "dur": 8
+    },
+    {
+     "file": "5256bf73-3d46-4999-a285-b34ddff0ec91.mp4",
+     "start": 0,
+     "dur": 10.5
+    },
+    {
+     "file": "5256bf73-3d46-4999-a285-b34ddff0ec91.mp4",
+     "start": 27,
+     "dur": 8
+    }
+   ]
+  },
+  {
+   "chapter": "비포장길로",
+   "lines": [
+    [
+     0.5,
+     6,
+     "포장도로가 끝나고 시작된 자갈길"
+    ],
+    [
+     17.5,
+     6.5,
+     "오전 9시 52분, Y-290 도로\n왼쪽은 나탈레스, 오른쪽은 그레이 호수"
+    ],
+    [
+     30.5,
+     5.5,
+     "오전 10시 40분\n손끝이 가리키는 먼 물빛"
+    ]
+   ],
+   "items": [
+    {
+     "file": "92917103-f834-4d99-b6c6-89589af83eb6.mp4",
+     "start": 0,
+     "dur": 9.5
+    },
+    {
+     "file": "92917103-f834-4d99-b6c6-89589af83eb6.mp4",
+     "start": 19,
+     "dur": 7.5
+    },
+    {
+     "photos": [
+      "IMG_6294.jpeg",
+      "IMG_6296.jpeg"
+     ],
+     "dur": 7.5
+    },
+    {
+     "photos": [
+      "897925bd-7369-45a9-a5a8-4e56a4fe5ab8.jpg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "photos": [
+      "IMG_6311.jpeg",
+      "IMG_6314.jpeg"
+     ],
+     "dur": 6.5
+    }
+   ]
+  },
+  {
+   "chapter": "페오에 호수",
+   "lines": [
+    [
+     0.5,
+     5.8,
+     "오후 1시 8분, 페오에 호수(Lago Pehoé)\n구름 사이로 설산이 보이기 시작했다"
+    ],
+    [
+     12.5,
+     5.5,
+     "호수 위 섬으로 건너가는 나무다리"
+    ],
+    [
+     34.5,
+     7.5,
+     "이정표에서 찾은 태극기\n'KOREA 17,839km'"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6326.jpeg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6328.jpeg",
+      "IMG_6331.jpeg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "photos": [
+      "IMG_6336.jpeg",
+      "IMG_6339.jpeg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6341.jpeg"
+     ],
+     "dur": 5
+    },
+    {
+     "photos": [
+      "IMG_6342.jpeg",
+      "IMG_6343.jpeg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "photos": [
+      "IMG_6344.jpeg"
+     ],
+     "dur": 5
+    },
+    {
+     "photos": [
+      "IMG_6347.jpeg",
+      "IMG_6348.jpeg"
+     ],
+     "dur": 8.5
+    }
+   ]
+  },
+  {
+   "chapter": "살토 그란데 폭포",
+   "lines": [
+    [
+     0.5,
+     6.5,
+     "오후 2시 22분, 살토 그란데(Salto Grande)\n옥빛 물이 쏟아져 내린다"
+    ],
+    [
+     8.5,
+     6,
+     "드디어 하늘이 열렸다"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6356.jpeg"
+     ],
+     "dur": 8
+    },
+    {
+     "photos": [
+      "IMG_6358.jpeg"
+     ],
+     "dur": 7.5
+    },
+    {
+     "photos": [
+      "IMG_6360.jpeg"
+     ],
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "chapter": "쿠에르노스를 향해",
+   "lines": [
+    [
+     0.5,
+     6,
+     "산허리에 걸린 얼음과 물줄기"
+    ],
+    [
+     14.9,
+     5.6,
+     "하얗게 마른 나무들이 서 있는 언덕"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6365.jpeg"
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "IMG_6367.jpeg",
+      "IMG_6368.jpeg"
+     ],
+     "dur": 7.5
+    },
+    {
+     "photos": [
+      "IMG_6371.jpeg"
+     ],
+     "dur": 6.5
+    }
+   ]
+  },
+  {
+   "chapter": "쿠에르노스 전망대",
+   "lines": [
+    [
+     0.5,
+     6,
+     "오후 3시 17분, 미라도르 쿠에르노스\n발아래는 노르덴스크욜드 호수"
+    ],
+    [
+     20.5,
+     5.3,
+     "쿠에르노스(Cuernos)는 스페인어로 '뿔'\n이름 그대로 솟은 봉우리"
+    ],
+    [
+     49.0,
+     6,
+     "바위산을 타고 내려온 얼음"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6375.jpeg"
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "IMG_6376.jpeg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6379.jpeg",
+      "IMG_6382.jpeg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6400.jpeg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6404.jpeg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6412.jpeg"
+     ],
+     "dur": 8
+    },
+    {
+     "photos": [
+      "IMG_6413.jpeg",
+      "IMG_6415.jpeg"
+     ],
+     "dur": 7.5
+    },
+    {
+     "photos": [
+      "IMG_6408.jpeg"
+     ],
+     "dur": 7.5
+    }
+   ]
+  },
+  {
+   "chapter": "설산을 뒤로하고",
+   "lines": [
+    [
+     0.5,
+     6,
+     "오후 3시 36분, 자꾸만 뒤돌아보게 되는 길"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6423.jpeg"
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "IMG_6424.jpeg"
+     ],
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "chapter": "오늘의 장면들",
+   "lines": [
+    [
+     0.5,
+     4.8,
+     "자갈길에서 설산 앞까지, 하루의 기록"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6336.jpeg",
+      "IMG_6348.jpeg",
+      "IMG_6356.jpeg"
+     ],
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6358.jpeg",
+      "IMG_6360.jpeg",
+      "IMG_6365.jpeg"
+     ],
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6326.jpeg",
+      "IMG_6341.jpeg",
+      "IMG_6376.jpeg",
+      "IMG_6379.jpeg"
+     ],
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6400.jpeg",
+      "IMG_6404.jpeg",
+      "IMG_6413.jpeg"
+     ],
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6412.jpeg"
+     ],
+     "dur": 9.35
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  [
+   3.4,
+   6.8,
+   "Ya... súbele a la guitarra",
+   "자... 기타 소리 좀 키워 봐"
+  ],
+  [
+   7.1,
+   9.0,
+   "Que hace frío, po",
+   "춥잖아"
+  ],
+  [
+   15.0,
+   17.45,
+   "Salgo de Natales con el pelo enredado",
+   "헝클어진 머리로 나탈레스를 나서"
+  ],
+  [
+   17.5,
+   19.25,
+   "Un café quemado, un guante prestado",
+   "타 버린 커피, 빌린 장갑 한 짝"
+  ],
+  [
+   19.3,
+   21.05,
+   "La bota mojada, el cierre trabado",
+   "젖은 부츠, 걸려 버린 지퍼"
+  ],
+  [
+   21.1,
+   23.25,
+   "Y el cielo tan limpio, recién estrenado",
+   "하늘은 막 새로 연 듯 맑아"
+  ],
+  [
+   23.3,
+   25.15,
+   "Curva, otra curva, se asoma la sierra",
+   "굽이 또 굽이, 산줄기가 고개를 내밀어"
+  ],
+  [
+   25.2,
+   26.85,
+   "Blanca la punta, morena la tierra",
+   "봉우리는 하얗고 땅은 짙은 갈색"
+  ],
+  [
+   26.9,
+   28.65,
+   "Yo que venía peleando una guerra",
+   "마음속 전쟁을 치르며 왔는데"
+  ],
+  [
+   28.7,
+   30.65,
+   "Bajo la ventana y el ruido se cierra",
+   "창문을 내리니 소음이 잦아들어"
+  ],
+  [
+   30.7,
+   34.2,
+   "Dime qué hago con tanta belleza",
+   "말해 줘, 이 아름다움을 어쩌면 좋아"
+  ],
+  [
+   34.6,
+   37.7,
+   "Si no me cabe ni en la cabeza",
+   "머릿속에도 다 안 들어가는데"
+  ],
+  [
+   38.3,
+   41.25,
+   "Tres torres altas, ninguna me reza",
+   "높다란 세 개의 탑, 누구도 나를 탓하지 않아"
+  ],
+  [
+   41.3,
+   44.65,
+   "Se quedan calladas y ahí todo empieza",
+   "말없이 서 있고, 거기서 모든 게 시작돼"
+  ],
+  [
+   44.7,
+   49.2,
+   "Y sube, sube, sube el corazón",
+   "올라가, 올라가, 심장이 올라가"
+  ],
+  [
+   49.8,
+   52.9,
+   "Con el frío en la voz",
+   "목소리엔 찬 기운을 싣고"
+  ],
+  [
+   53.6,
+   57.15,
+   "Nieve en la piel, sol en la boca",
+   "살결엔 눈, 입술엔 햇살"
+  ],
+  [
+   57.2,
+   61.15,
+   "Todo lo que pesa aquí se me afloja",
+   "무겁던 모든 게 여기서 다 풀려"
+  ],
+  [
+   61.2,
+   64.85,
+   "Nieve en la piel, ay, qué cosa loca",
+   "살결엔 눈, 아, 정말 미치겠네"
+  ],
+  [
+   64.9,
+   69.2,
+   "Cuanto más frío, más me provoca",
+   "추울수록 더 끌려"
+  ],
+  [
+   75.9,
+   78.25,
+   "Paine es azul, me lo dijo el camino",
+   "파이네는 파랑이래, 길이 알려 줬어"
+  ],
+  [
+   78.3,
+   80.05,
+   "Azul como el hielo, azul como el vino",
+   "얼음처럼 파랑, 와인처럼 파랑"
+  ],
+  [
+   80.1,
+   81.95,
+   "Que no era azul, pero ya ni distingo",
+   "와인은 파랗지 않지만 이젠 구분도 안 돼"
+  ],
+  [
+   82.0,
+   84.45,
+   "Si es lunes, si es martes, si es puro domingo",
+   "월요일인지 화요일인지, 그냥 일요일인지"
+  ],
+  [
+   84.5,
+   85.75,
+   "Pehoé tranquilo, espejo que brilla",
+   "고요한 페오에, 반짝이는 거울"
+  ],
+  [
+   85.8,
+   87.85,
+   "Los Cuernos se peinan mirando la orilla",
+   "쿠에르노스가 물가를 보며 머리를 빗네"
+  ],
+  [
+   87.9,
+   89.65,
+   "Yo con la cara de niña que pilla",
+   "나는 꼭 들여다본 아이 같은 얼굴"
+  ],
+  [
+   89.7,
+   91.65,
+   "Al mundo desnudo y en zapatillas",
+   "꾸밈없는 세상, 운동화 차림 그대로"
+  ],
+  [
+   91.7,
+   93.45,
+   "Para, respira, que el pecho me late",
+   "잠깐, 숨 좀 쉬자, 가슴이 뛰어"
+  ],
+  [
+   93.5,
+   95.45,
+   "Parto una barra de chocolate",
+   "초콜릿 하나를 뚝 잘라"
+  ],
+  [
+   95.5,
+   97.15,
+   "Mitad para ti, no me hagas debate",
+   "반은 네 거야, 따지지 말고"
+  ],
+  [
+   97.2,
+   99.25,
+   "Que arriba se sube con un buen empate",
+   "위로는 사이좋게 나누며 오르는 거야"
+  ],
+  [
+   99.3,
+   102.3,
+   "Y sube, sube, sube el corazón",
+   "올라가, 올라가, 심장이 올라가"
+  ],
+  [
+   103.1,
+   106.6,
+   "Con el frío en la voz",
+   "목소리엔 찬 기운을 싣고"
+  ],
+  [
+   107.0,
+   110.05,
+   "Nieve en la piel, sol en la boca (¡dale!)",
+   "살결엔 눈, 입술엔 햇살 (가자!)"
+  ],
+  [
+   110.1,
+   115.05,
+   "Todo lo que pesa aquí se me afloja (¡suelta!)",
+   "무겁던 모든 게 여기서 다 풀려 (놓아 버려!)"
+  ],
+  [
+   115.1,
+   118.15,
+   "Nieve en la piel, ay, qué cosa loca",
+   "살결엔 눈, 아, 정말 미치겠네"
+  ],
+  [
+   118.2,
+   123.1,
+   "Cuanto más frío, más me provoca",
+   "추울수록 더 끌려"
+  ],
+  [
+   129.9,
+   131.55,
+   "Piedra con piedra, paso con paso",
+   "돌 하나 또 돌 하나, 한 걸음 또 한 걸음"
+  ],
+  [
+   131.6,
+   133.55,
+   "Se me fue el miedo por un atajo",
+   "두려움은 샛길로 빠져 버렸어"
+  ],
+  [
+   133.6,
+   135.25,
+   "Viento de frente, viento de abajo",
+   "앞에서 부는 바람, 아래서 부는 바람"
+  ],
+  [
+   135.3,
+   137.25,
+   "Me empuja, me tira, me da un abrazo",
+   "밀고 당기다 나를 안아 줘"
+  ],
+  [
+   137.3,
+   139.25,
+   "No traje tacones, no traje maquillaje",
+   "구두도 화장도 안 가져왔어"
+  ],
+  [
+   139.3,
+   141.15,
+   "Traje las ganas y poco equipaje",
+   "가져온 건 설렘과 가벼운 짐뿐"
+  ],
+  [
+   141.2,
+   142.95,
+   "Lo que me duele lo dejo en el viaje",
+   "아픈 건 이 여행길에 두고 갈게"
+  ],
+  [
+   143.0,
+   144.95,
+   "Que se lo lleve el agua del paisaje",
+   "풍경 속 물이 데려가도록"
+  ],
+  [
+   145.0,
+   146.75,
+   "Grey en el fondo, celeste gigante",
+   "저 멀리 그레이, 거대한 하늘빛"
+  ],
+  [
+   146.8,
+   148.65,
+   "Un trozo de hielo flotando adelante",
+   "눈앞에 떠 있는 얼음 한 조각"
+  ],
+  [
+   148.7,
+   150.55,
+   "Tan viejo, tan frío, tan elegante",
+   "그토록 오래되고, 차갑고, 우아한데"
+  ],
+  [
+   150.6,
+   153.25,
+   "Y yo con la nariz roja y brillante",
+   "나는 코가 빨개져 반짝이고 있네"
+  ],
+  [
+   153.3,
+   156.9,
+   "Quédate un ratito más",
+   "조금만 더 머물러 줘"
+  ],
+  [
+   157.2,
+   160.8,
+   "Que la luz no se va",
+   "빛은 아직 떠나지 않으니까"
+  ],
+  [
+   160.9,
+   163.65,
+   "Si me preguntan qué vi",
+   "무엇을 보았냐고 묻는다면"
+  ],
+  [
+   163.7,
+   167.25,
+   "Diré que me vi a mí",
+   "나 자신을 보았다고 말할래"
+  ],
+  [
+   167.3,
+   170.8,
+   "Y sube, sube, sube el corazón",
+   "올라가, 올라가, 심장이 올라가"
+  ],
+  [
+   171.4,
+   174.6,
+   "Con el frío en la voz",
+   "목소리엔 찬 기운을 싣고"
+  ],
+  [
+   175.3,
+   179.05,
+   "Nieve en la piel, sol en la boca",
+   "살결엔 눈, 입술엔 햇살"
+  ],
+  [
+   179.1,
+   183.05,
+   "Todo lo que pesa aquí se me afloja",
+   "무겁던 모든 게 여기서 다 풀려"
+  ],
+  [
+   183.1,
+   186.75,
+   "Nieve en la piel, ay, qué cosa loca",
+   "살결엔 눈, 아, 정말 미치겠네"
+  ],
+  [
+   186.8,
+   191.3,
+   "Cuanto más frío, más me provoca",
+   "추울수록 더 끌려"
+  ],
+  [
+   198.2,
+   200.05,
+   "Baja la tarde, se pinta de rosa",
+   "오후가 기울며 분홍빛으로 물들고"
+  ],
+  [
+   200.1,
+   202.05,
+   "La cumbre se pone coqueta, celosa",
+   "봉우리는 새침하게 질투를 해"
+  ],
+  [
+   202.1,
+   203.95,
+   "Tengo las manos hechas cualquier cosa",
+   "두 손은 엉망이 됐지만"
+  ],
+  [
+   204.0,
+   205.95,
+   "Y una sonrisa que ya no reposa",
+   "웃음은 도무지 멈추질 않아"
+  ],
+  [
+   206.0,
+   207.95,
+   "Corre, que corre, que corre la nube",
+   "달려, 달려, 구름이 달려"
+  ],
+  [
+   208.0,
+   209.75,
+   "Lo que hoy bajo mañana se sube",
+   "오늘 내려간 건 내일 다시 올라"
+  ],
+  [
+   209.8,
+   211.65,
+   "No tuve nada y todo lo tuve",
+   "가진 것 없이 모든 걸 가졌어"
+  ],
+  [
+   211.7,
+   213.55,
+   "Dile a mi pena que aquí no estuve",
+   "내 슬픔에게 전해, 난 여기 없었다고"
+  ],
+  [
+   213.6,
+   215.45,
+   "Vuelvo a Natales con barro en la ropa",
+   "옷에 진흙을 묻히고 나탈레스로 돌아가"
+  ],
+  [
+   215.5,
+   217.35,
+   "Pido dos platos de la misma sopa",
+   "같은 수프를 두 그릇 시켜"
+  ],
+  [
+   217.4,
+   219.75,
+   "Cuento la historia, levanto la copa",
+   "이야기를 풀어놓고 잔을 들어"
+  ],
+  [
+   219.8,
+   222.85,
+   "Nieve en la piel y el sol en la boca",
+   "살결엔 눈, 그리고 입술엔 햇살"
+  ],
+  [
+   222.9,
+   226.65,
+   "Nieve en la piel, sol en la boca",
+   "살결엔 눈, 입술엔 햇살"
+  ],
+  [
+   226.7,
+   230.65,
+   "Todo lo que pesa aquí se me afloja",
+   "무겁던 모든 게 여기서 다 풀려"
+  ],
+  [
+   230.7,
+   234.35,
+   "Nieve en la piel, ay, qué cosa loca",
+   "살결엔 눈, 아, 정말 미치겠네"
+  ],
+  [
+   234.4,
+   238.25,
+   "Cuanto más frío, más me provoca",
+   "추울수록 더 끌려"
+  ],
+  [
+   238.3,
+   242.2,
+   "Nieve en la piel... sol en la boca",
+   "살결엔 눈... 입술엔 햇살"
+  ],
+  [
+   242.5,
+   245.75,
+   "Nieve en la piel... ay, qué cosa loca",
+   "살결엔 눈... 아, 정말 미치겠네"
+  ],
+  [
+   245.8,
+   249.65,
+   "Nieve en la piel... ay, qué cosa loca",
+   "살결엔 눈... 아, 정말 미치겠네"
+  ],
+  [
+   249.7,
+   254.7,
+   "Nieve en la piel... que se enfría la sopa",
+   "살결엔 눈... 수프 식겠다"
+  ],
+  [
+   256.3,
+   259.9,
+   "Ya, vamos... que se enfría la sopa",
+   "자, 가자... 수프 식겠다"
+  ]
+ ]
+}
