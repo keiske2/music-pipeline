@@ -79,11 +79,13 @@ def still_part(img, out: Path, dur: float):
     jpg.unlink(missing_ok=True)
 
 
-def video_part(src: Path, out: Path, start: float, dur: float, punch: bool = False, fade: float = 0.35):
-    """원본 비율 그대로(검은 여백). 소리: 저역 차단 + 잡음(바람) 줄임. punch=True면 살짝 확대되는 인트로용 컷."""
+def video_part(src: Path, out: Path, start: float, dur: float, punch: bool = False, fade: float = 0.35,
+               rotate: str = ""):
+    """원본 비율 그대로(검은 여백). rotate="ccw"/"cw"는 옆으로 누워 찍힌 영상을 바로 세움. 소리: 저역 차단 + 잡음(바람) 줄임. punch=True면 살짝 확대되는 인트로용 컷."""
     zoom = (f",scale=w='iw*(1+0.07*t/{dur:.2f})':h='ih*(1+0.07*t/{dur:.2f})':eval=frame,crop={W}:{H}"
             if punch else "")
-    vf = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:black,"
+    turn = {"ccw": "transpose=2,", "cw": "transpose=1,"}.get(rotate, "")
+    vf = (f"[0:v]{turn}scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2:black,"
           f"setsar=1{zoom},fps={FPS},format=yuv420p")
     vf += f",fade=in:d={fade},fade=out:st={dur - fade:.2f}:d={fade}[v]" if fade > 0 else "[v]"
     has_audio = any(s["codec_type"] == "audio" for s in probe(src)["streams"])
@@ -271,7 +273,8 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     for h in intro["cuts"]:
         out = WORK / "parts" / f"{n:04d}.mp4"
         if kind(h["file"]) == "video":
-            video_part(get(h["file"]), out, h["start"], h["dur"], punch=True, fade=0.0)
+            video_part(get(h["file"]), out, h["start"], h["dur"], punch=True, fade=0.0,
+                       rotate=h.get("rotate", ""))
         else:
             from PIL import Image
             still_part(collage([get(h["file"])]), out, h["dur"])
@@ -299,7 +302,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                     for p in it["photos"]:
                         drop(p)
                 else:
-                    video_part(get(it["file"]), out, float(it.get("start", 0)), dur)
+                    video_part(get(it["file"]), out, float(it.get("start", 0)), dur, rotate=it.get("rotate", ""))
                     drop(it["file"])
                     for a, b, text in it.get("say", []):      # 영상 속 내 말 (영상 기준 시각)
                         ga, gb = t + a - it.get("start", 0), t + b - it.get("start", 0)
@@ -316,7 +319,9 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             print(f"  [{sec['chapter'][:8]}] {dur:5.1f}s {label}")
             add(out, dur)
         if plan.get("topright"):
-            lines = [f"{sec['chapter']}\n{x}" for x in sec.get("lines", [])]
+            timed = [x for x in sec.get("lines", []) if isinstance(x, list)]      # [장 시작 뒤 몇 초, 길이, 글]
+            story += [(s0 + a, min(s0 + a + d, t - 0.1), f"{sec['chapter']}\n{x}") for a, d, x in timed]
+            lines = [f"{sec['chapter']}\n{x}" for x in sec.get("lines", []) if isinstance(x, str)]
             story += place_lines(lines, s0, t, [], dur=float(plan.get("story_sec", 6.5)))
         else:
             if sec.get("caption"):

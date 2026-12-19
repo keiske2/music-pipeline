@@ -1,0 +1,434 @@
+{
+ "music": "Viento_del_Sur.mp3",
+ "music_full": true,
+ "music_volume": 0.75,
+ "music_under_speech": 0.6,
+ "music_fade": 4,
+ "end_fade": 5,
+ "voice_gain": 1.0,
+ "ambient_gain": 0.12,
+ "topright": true,
+ "story_sec": 6,
+ "youtube_title": "남쪽 바람을 따라 | 푼타아레나스 → 푸에르토나탈레스 9번 도로 | 칠레 파타고니아 여행 Vlog",
+ "youtube_description": "칠레 최남단 마가야네스 지방, 푼타아레나스에서 9번 도로를 타고 북쪽 푸에르토나탈레스까지 달린 하루.\n바다를 옆에 두고 출발해 과나코와 양 떼, 낮게 깔린 구름, 모로 치코의 바위산을 지나 나탈레스의 붉은 노을에 닿았습니다.\n\nPunta Arenas → Ruta 9 → Morro Chico → Puerto Natales. A road trip through Chilean Patagonia.\n\n🎵 Viento del Sur — 가사(스페인어)와 한국어 번역을 화면 아래 자막으로 넣었습니다.",
+ "hashtags": "#칠레여행 #파타고니아 #푼타아레나스 #푸에르토나탈레스 #남미여행 #여행브이로그 #Chile #Patagonia #PuntaArenas #PuertoNatales #Ruta9 #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "파타고니아",
+  "푼타아레나스",
+  "푸에르토나탈레스",
+  "남미 여행",
+  "여행 브이로그",
+  "로드트립",
+  "chile",
+  "patagonia",
+  "punta arenas",
+  "puerto natales",
+  "ruta 9",
+  "morro chico",
+  "magallanes",
+  "guanaco",
+  "road trip",
+  "travel vlog"
+ ],
+ "intro": {
+  "title": "남쪽 바람을 따라",
+  "subtitle": "Punta Arenas → Puerto Natales",
+  "collage_sec": 3.9,
+  "cuts": [
+   {
+    "file": "b3c4b030-6085-4a3f-916c-21da978eff55.mp4",
+    "start": 5,
+    "dur": 0.9
+   },
+   {
+    "file": "48e05205-453c-4914-940e-92a30042a062.mp4",
+    "start": 2.5,
+    "dur": 0.9
+   },
+   {
+    "file": "99095578-585a-403e-b44b-4859b43fe1c6.mp4",
+    "start": 18,
+    "dur": 0.9
+   },
+   {
+    "file": "54e4e079-8bb2-430d-bb64-7c752cded4fb.mp4",
+    "start": 26,
+    "dur": 0.8
+   },
+   {
+    "file": "9e60ac2f-8bb5-4af1-b72e-9a8ec15f2958.mp4",
+    "start": 15,
+    "dur": 0.9,
+    "rotate": "ccw"
+   },
+   {
+    "file": "79dd580f-1367-4ba9-ba8b-494998f11c93.mp4",
+    "start": 14,
+    "dur": 0.9
+   },
+   {
+    "file": "54e4e079-8bb2-430d-bb64-7c752cded4fb.mp4",
+    "start": 12,
+    "dur": 0.8
+   }
+  ],
+  "collage": [
+   "5721e6a0-3c4d-40d8-95ba-297099b4cc18.jpg",
+   "IMG_6218.jpeg",
+   "1b6a4dd1-9b3c-48ce-972a-83719db5e818.jpg",
+   "IMG_6221.jpeg",
+   "3f1c7acf-bb73-43a5-96ab-ef9723eefc45.jpg",
+   "IMG_6226.jpeg",
+   "IMG_6249.jpeg",
+   "IMG_6255.jpeg"
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "푼타아레나스를 떠나며",
+   "lines": [
+    [
+     0.6,
+     6.5,
+     "푼타아레나스에서 북쪽으로\n창밖으로 바다가 따라온다"
+    ],
+    [
+     9.8,
+     5,
+     "길가에 나타난 하얀 공 모양 돔들"
+    ]
+   ],
+   "items": [
+    {
+     "file": "b3c4b030-6085-4a3f-916c-21da978eff55.mp4",
+     "start": 0,
+     "dur": 9.5
+    },
+    {
+     "photos": [
+      "1b6a4dd1-9b3c-48ce-972a-83719db5e818.jpg",
+      "bdd39725-3a28-437f-90b7-e910040a18b7.jpg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "file": "54e4e079-8bb2-430d-bb64-7c752cded4fb.mp4",
+     "start": 8,
+     "dur": 4.5
+    }
+   ]
+  },
+  {
+   "chapter": "9번 도로, 과나코",
+   "lines": [
+    [
+     3.7,
+     4.7,
+     "오후 1시 반, 길가의 과나코 무리\n노래 가사처럼 정말 서 있었다"
+    ]
+   ],
+   "items": [
+    {
+     "file": "99095578-585a-403e-b44b-4859b43fe1c6.mp4",
+     "start": 0,
+     "dur": 3.4
+    },
+    {
+     "photos": [
+      "IMG_6218.jpeg"
+     ],
+     "dur": 5.2
+    },
+    {
+     "photos": [
+      "5721e6a0-3c4d-40d8-95ba-297099b4cc18.jpg",
+      "IMG_6217.jpeg"
+     ],
+     "dur": 4.3
+    }
+   ]
+  },
+  {
+   "chapter": "양 떼가 있는 들판",
+   "lines": [
+    [
+     0.6,
+     5.8,
+     "초록 들판에서 풀을 뜯는 양들"
+    ]
+   ],
+   "items": [
+    {
+     "file": "48e05205-453c-4914-940e-92a30042a062.mp4",
+     "start": 1,
+     "dur": 7
+    },
+    {
+     "file": "79dd580f-1367-4ba9-ba8b-494998f11c93.mp4",
+     "start": 11,
+     "dur": 6.3
+    }
+   ]
+  },
+  {
+   "chapter": "구름과 바위산",
+   "lines": [
+    [
+     0.5,
+     5,
+     "하늘이 유난히 가까운 길"
+    ],
+    [
+     18.7,
+     6,
+     "오후 2시 반, 모로 치코(Morro Chico) 부근\n들판 위로 솟은 바위산"
+    ]
+   ],
+   "items": [
+    {
+     "file": "9e60ac2f-8bb5-4af1-b72e-9a8ec15f2958.mp4",
+     "start": 14,
+     "dur": 5.9,
+     "rotate": "ccw"
+    },
+    {
+     "file": "99095578-585a-403e-b44b-4859b43fe1c6.mp4",
+     "start": 15.5,
+     "dur": 6.6
+    },
+    {
+     "photos": [
+      "3f1c7acf-bb73-43a5-96ab-ef9723eefc45.jpg",
+      "be259a9d-bf11-4022-8d17-66951680115d.jpg"
+     ],
+     "dur": 5.9
+    },
+    {
+     "photos": [
+      "IMG_6221.jpeg"
+     ],
+     "dur": 7.1
+    }
+   ]
+  },
+  {
+   "chapter": "푸에르토나탈레스 도착",
+   "lines": [
+    [
+     0.5,
+     6.5,
+     "오후 5시, 푸에르토나탈레스\n고기 한 판으로 채우는 배"
+    ],
+    [
+     8.6,
+     6,
+     "밤 9시가 넘어서야 지는 해"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6226.jpeg"
+     ],
+     "dur": 8
+    },
+    {
+     "photos": [
+      "IMG_6248.jpeg"
+     ],
+     "dur": 7.2
+    }
+   ]
+  },
+  {
+   "chapter": "나탈레스의 노을",
+   "lines": [
+    [
+     6.2,
+     5,
+     "밤 9시 반, 붉게 물든 하늘"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6249.jpeg",
+      "IMG_6250.jpeg"
+     ],
+     "dur": 5.6
+    },
+    {
+     "photos": [
+      "IMG_6255.jpeg"
+     ],
+     "dur": 7
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  [
+   11.4,
+   14.6,
+   "Punta Arenas... seis de la mañana",
+   "푼타아레나스... 아침 여섯 시"
+  ],
+  [
+   17.4,
+   20.8,
+   "Sale el sol despacio sobre el Estrecho",
+   "해협 위로 천천히 해가 떠오르고"
+  ],
+  [
+   20.9,
+   23.9,
+   "Mochila al hombro, viento en el pecho",
+   "어깨엔 배낭, 가슴엔 바람"
+  ],
+  [
+   24.0,
+   26.9,
+   "Café en un vaso, la calle vacía",
+   "컵에 담긴 커피, 텅 빈 거리"
+  ],
+  [
+   27.0,
+   29.4,
+   "Dormí tres horas, igual sonreía",
+   "세 시간밖에 못 잤지만 그래도 웃었지"
+  ],
+  [
+   29.5,
+   32.8,
+   "Ruta nueve al norte, vidrio empañado",
+   "9번 도로를 따라 북쪽으로, 김 서린 차창"
+  ],
+  [
+   32.9,
+   35.7,
+   "Un guanaco mira, se queda parado",
+   "과나코 한 마리가 가만히 서서 바라보네"
+  ],
+  [
+   35.8,
+   38.4,
+   "Me río solo, sin señal, qué más da",
+   "혼자 웃어, 신호가 안 터지면 어때"
+  ],
+  [
+   38.5,
+   42.3,
+   "Total, el camino me sabe llevar",
+   "어차피 길이 나를 데려다줄 텐데"
+  ],
+  [
+   42.4,
+   45.3,
+   "Viento del sur, llévame lento",
+   "남쪽 바람아, 나를 천천히 데려가 줘"
+  ],
+  [
+   45.4,
+   48.5,
+   "Que no tengo apuro, que tengo tiempo",
+   "서두를 것 없어, 시간은 많으니까"
+  ],
+  [
+   48.6,
+   51.6,
+   "De Punta Arenas hasta Natales",
+   "푼타아레나스에서 나탈레스까지"
+  ],
+  [
+   51.7,
+   55.6,
+   "Se curan solos todos mis males",
+   "내 모든 아픔이 저절로 나아"
+  ],
+  [
+   55.7,
+   58.6,
+   "Nubes tan bajas que casi las toco",
+   "손에 닿을 듯 낮게 깔린 구름"
+  ],
+  [
+   58.7,
+   61.5,
+   "El mundo tan grande y yo tan poco",
+   "세상은 이렇게 큰데 나는 이렇게 작아"
+  ],
+  [
+   61.6,
+   64.7,
+   "Árboles chuecos que el viento peina",
+   "바람이 빗어 놓은 굽은 나무들"
+  ],
+  [
+   64.8,
+   68.1,
+   "Acá es el silencio el que reina",
+   "여기선 고요함이 주인이야"
+  ],
+  [
+   68.2,
+   70.8,
+   "Paro en la ruta, me bajo un momento",
+   "길가에 차를 세우고 잠시 내려"
+  ],
+  [
+   70.9,
+   74.0,
+   "Se me va el gorro, se lo lleva el viento",
+   "모자가 날아가, 바람이 가져가 버렸네"
+  ],
+  [
+   74.1,
+   77.3,
+   "Última Esperanza, qué nombre tan bello",
+   "울티마 에스페란사(마지막 희망), 참 예쁜 이름"
+  ],
+  [
+   77.4,
+   81.0,
+   "Guardo el teléfono, mejor verlo",
+   "휴대폰은 넣어 두고, 눈으로 보는 게 낫지"
+  ],
+  [
+   81.2,
+   84.1,
+   "Viento del sur, llévame lento",
+   "남쪽 바람아, 나를 천천히 데려가 줘"
+  ],
+  [
+   84.2,
+   87.3,
+   "Que no tengo apuro, que tengo tiempo",
+   "서두를 것 없어, 시간은 많으니까"
+  ],
+  [
+   87.4,
+   90.3,
+   "De Punta Arenas hasta Natales",
+   "푼타아레나스에서 나탈레스까지"
+  ],
+  [
+   90.4,
+   94.8,
+   "Se curan solos todos mis males",
+   "내 모든 아픔이 저절로 나아"
+  ],
+  [
+   96.4,
+   98.4,
+   "Llegamos...",
+   "도착했네..."
+  ],
+  [
+   99.3,
+   106.6,
+   "Viento del sur",
+   "남쪽 바람"
+  ]
+ ]
+}
