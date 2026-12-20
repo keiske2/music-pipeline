@@ -1,0 +1,795 @@
+{
+ "music": "Se_Abrio_el_Cielo.mp3",
+ "music_full": true,
+ "music_volume": 0.75,
+ "music_under_speech": 0.6,
+ "music_fade": 3,
+ "end_fade": 3.5,
+ "voice_gain": 1.0,
+ "ambient_gain": 0.12,
+ "topright": true,
+ "story_sec": 6,
+ "youtube_title": "비 내리던 설산, 하늘이 열렸다 | 토레스 델 파이네 · 페오에 호수 · 쿠에르노스 전망대 | 칠레 파타고니아 여행 Vlog",
+ "youtube_description": "잿빛 아침 자갈길에서 시작해, 빗방울 맺힌 차창 너머로 처음 본 설산.\n페오에 호수를 건너 살토 그란데 폭포에 닿자 하늘이 열리고, 쿠에르노스 전망대에서 옥빛 호수와 두 개의 뿔을 만났습니다.\n\nTorres del Paine, Chile: Lago Pehoé → Salto Grande → Mirador Cuernos & Lago Nordenskjöld.\n\n🎵 Se Abrió el Cielo (하늘이 열렸어) — 블루스 기타를 얹은 느긋한 라틴 랩. 가사(스페인어)와 한국어 번역을 화면 아래 자막으로 넣었습니다.",
+ "hashtags": "#칠레여행 #파타고니아 #토레스델파이네 #쿠에르노스 #설산 #남미여행 #여행브이로그 #Chile #Patagonia #TorresDelPaine #LagoPehoe #SaltoGrande #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "파타고니아",
+  "토레스 델 파이네",
+  "쿠에르노스",
+  "페오에 호수",
+  "설산",
+  "남미 여행",
+  "여행 브이로그",
+  "chile",
+  "patagonia",
+  "torres del paine",
+  "cuernos del paine",
+  "mirador cuernos",
+  "salto grande",
+  "lago pehoe",
+  "lago nordenskjold",
+  "puerto natales",
+  "travel vlog"
+ ],
+ "intro": {
+  "title": "구름이 걷힌 날",
+  "subtitle": "Torres del Paine, Chile",
+  "collage_sec": 3.9,
+  "cuts": [
+   {
+    "file": "IMG_6398.MOV",
+    "start": 4.6,
+    "dur": 0.9
+   },
+   {
+    "clips": [
+     [
+      "IMG_6357.MOV",
+      26
+     ],
+     [
+      "IMG_6361.MOV",
+      33
+     ],
+     [
+      "IMG_6374.MOV",
+      13
+     ]
+    ],
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6328.jpeg",
+    "start": 0,
+    "dur": 0.9
+   },
+   {
+    "clips": [
+     [
+      "IMG_6369.MOV",
+      30
+     ],
+     [
+      "IMG_6407.MOV",
+      23
+     ],
+     [
+      "IMG_6350.MOV",
+      28
+     ]
+    ],
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6439.jpeg",
+    "start": 0,
+    "dur": 0.9
+   },
+   {
+    "clips": [
+     [
+      "IMG_6346.MOV",
+      120.5
+     ],
+     [
+      "IMG_6349.MOV",
+      9.6
+     ],
+     [
+      "IMG_6364.MOV",
+      10
+     ]
+    ],
+    "dur": 0.9
+   },
+   {
+    "clips": [
+     [
+      "IMG_6325.MOV",
+      24
+     ],
+     [
+      "IMG_6370.MOV",
+      14
+     ],
+     [
+      "IMG_6361.MOV",
+      24
+     ]
+    ],
+    "dur": 0.9
+   }
+  ],
+  "collage": [
+   "IMG_6309.jpeg",
+   "IMG_6360.jpeg",
+   "IMG_6373.jpeg",
+   "IMG_6404.jpeg",
+   "IMG_6412.jpeg",
+   "IMG_6415.jpeg",
+   "IMG_6424.jpeg",
+   "IMG_6435.jpeg"
+  ]
+ },
+ "sections": [
+  {
+   "chapter": "토레스 델 파이네 가는 길",
+   "lines": [
+    [
+     0.5,
+     5,
+     "표지판에 나타난 이름\nTorres del Paine"
+    ],
+    [
+     6.4,
+     5,
+     "구름이 낮게 깔린 물가를 따라"
+    ],
+    [
+     12.4,
+     6,
+     "'토레스 델 파이네에 오신 걸\n환영합니다'"
+    ]
+   ],
+   "items": [
+    {
+     "file": "29034777-10a2-4d3c-afad-087c226930b0.mp4",
+     "start": 6,
+     "dur": 6
+    },
+    {
+     "file": "5256bf73-3d46-4999-a285-b34ddff0ec91.mp4",
+     "start": 27,
+     "dur": 6
+    },
+    {
+     "file": "533b24ef-3507-488a-bb7f-c80cff14d81d.mp4",
+     "start": 9.2,
+     "dur": 10
+    }
+   ]
+  },
+  {
+   "chapter": "비포장길로",
+   "lines": [
+    [
+     0.5,
+     5.5,
+     "포장도로가 끝나고 자갈길 시작"
+    ],
+    [
+     7,
+     5,
+     "오전 9시 50분 무렵\n빨간 지붕 아래서 잠깐 쉬어 가기"
+    ],
+    [
+     13,
+     5.5,
+     "다리 위에서 만난 초록 숲"
+    ],
+    [
+     25,
+     4.8,
+     "국립공원 지도 앞에서 길 확인"
+    ]
+   ],
+   "items": [
+    {
+     "file": "92917103-f834-4d99-b6c6-89589af83eb6.mp4",
+     "start": 0,
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "00c65b21-6e63-4e44-a0cb-f3b157358645.jpg"
+     ],
+     "dur": 6
+    },
+    {
+     "photos": [
+      "0905ff2a-ca7a-4769-9c25-b7605102d986.jpg"
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6312.HEIC"
+     ],
+     "dur": 5.5
+    },
+    {
+     "photos": [
+      "IMG_6318.jpeg",
+      "IMG_6311.jpeg"
+     ],
+     "dur": 5.5
+    }
+   ]
+  },
+  {
+   "chapter": "비 내리는 창밖",
+   "lines": [
+    [
+     0.5,
+     5.2,
+     "오후 12시 32분\n흐린 하늘, 안개 낀 물빛"
+    ],
+    [
+     6.5,
+     6,
+     "차창에 맺힌 빗방울 너머로\n설산이 살짝 얼굴을 내밀었다"
+    ]
+   ],
+   "items": [
+    {
+     "clips": [
+      [
+       "IMG_6321.MOV",
+       2
+      ],
+      [
+       "IMG_6323.MOV",
+       8.5
+      ]
+     ],
+     "dur": 6
+    },
+    {
+     "clips": [
+      [
+       "IMG_6324.MOV",
+       52
+      ],
+      [
+       "IMG_6324.MOV",
+       79
+      ]
+     ],
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "chapter": "페오에 호수",
+   "lines": [
+    [
+     0.5,
+     4.8,
+     "오후 1시 8분\n페오에 호수(Lago Pehoé)"
+    ],
+    [
+     6,
+     5.5,
+     "호수 위 섬으로 건너가는 나무다리"
+    ],
+    [
+     18.5,
+     5.2,
+     "섬 위의 빨간 건물과 정원"
+    ],
+    [
+     30.9,
+     5.3,
+     "이정표에서 찾은 태극기\n'KOREA 17,839km'"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6326.jpeg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "clips": [
+      [
+       "IMG_6349.MOV",
+       21
+      ],
+      [
+       "IMG_6349.MOV",
+       1.5
+      ]
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6343.jpeg",
+      "IMG_6345.jpeg"
+     ],
+     "dur": 6
+    },
+    {
+     "clips": [
+      [
+       "IMG_6346.MOV",
+       13
+      ],
+      [
+       "IMG_6346.MOV",
+       33
+      ]
+     ],
+     "dur": 6
+    },
+    {
+     "clips": [
+      [
+       "IMG_6346.MOV",
+       163
+      ],
+      [
+       "IMG_6346.MOV",
+       170
+      ]
+     ],
+     "dur": 6.5
+    },
+    {
+     "photos": [
+      "IMG_6347.jpeg",
+      "IMG_6348.jpeg"
+     ],
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "살토 그란데 폭포",
+   "lines": [
+    [
+     0.5,
+     5,
+     "멀리 호수로 떨어지는 하얀 물줄기"
+    ],
+    [
+     6.5,
+     6.5,
+     "오후 2시 22분, 살토 그란데(Salto Grande)\n드디어 파란 하늘"
+    ]
+   ],
+   "items": [
+    {
+     "clips": [
+      [
+       "IMG_6350.MOV",
+       0
+      ],
+      [
+       "IMG_6350.MOV",
+       14
+      ]
+     ],
+     "dur": 6
+    },
+    {
+     "clips": [
+      [
+       "IMG_6357.MOV",
+       0
+      ],
+      [
+       "IMG_6357.MOV",
+       13
+      ]
+     ],
+     "dur": 8
+    }
+   ]
+  },
+  {
+   "chapter": "쿠에르노스를 향해",
+   "lines": [
+    [
+     0.5,
+     6,
+     "구름 사이로 드러난 바위 봉우리"
+    ],
+    [
+     13.8,
+     5.5,
+     "물가에 앉아 잠시 쉬는 시간"
+    ],
+    [
+     20.4,
+     6,
+     "뿔처럼 솟은 두 봉우리를 보며 걷기"
+    ]
+   ],
+   "items": [
+    {
+     "clips": [
+      [
+       "IMG_6361.MOV",
+       0
+      ],
+      [
+       "IMG_6361.MOV",
+       31
+      ]
+     ],
+     "dur": 7
+    },
+    {
+     "clips": [
+      [
+       "IMG_6364.MOV",
+       6
+      ],
+      [
+       "IMG_6364.MOV",
+       18
+      ]
+     ],
+     "dur": 6.5
+    },
+    {
+     "clips": [
+      [
+       "IMG_6369.MOV",
+       8
+      ],
+      [
+       "IMG_6369.MOV",
+       22.5
+      ]
+     ],
+     "dur": 6.5
+    },
+    {
+     "clips": [
+      [
+       "IMG_6374.MOV",
+       0
+      ],
+      [
+       "IMG_6374.MOV",
+       9
+      ]
+     ],
+     "dur": 7
+    }
+   ]
+  },
+  {
+   "chapter": "쿠에르노스 전망대",
+   "lines": [
+    [
+     0.5,
+     6.5,
+     "오후 3시 17분, 미라도르 쿠에르노스\n옥빛 노르덴스크욜드 호수"
+    ],
+    [
+     8.4,
+     4.8,
+     "쿠에르노스(Cuernos)는\n스페인어로 '뿔'"
+    ],
+    [
+     26.3,
+     5.4,
+     "바위산을 타고 내려온 얼음"
+    ]
+   ],
+   "items": [
+    {
+     "file": "IMG_6398.MOV",
+     "start": 4,
+     "dur": 8
+    },
+    {
+     "photos": [
+      "IMG_6380.jpeg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "photos": [
+      "output.jpg"
+     ],
+     "dur": 5.5
+    },
+    {
+     "clips": [
+      [
+       "IMG_6407.MOV",
+       0
+      ],
+      [
+       "IMG_6407.MOV",
+       14.5
+      ]
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "IMG_6408.jpeg",
+      "IMG_6414.jpeg",
+      "IMG_6416.jpeg"
+     ],
+     "dur": 6
+    }
+   ]
+  },
+  {
+   "chapter": "돌아가는 길",
+   "lines": [
+    [
+     0.5,
+     6,
+     "오후 3시 54분\n호수에 거꾸로 비친 설산"
+    ],
+    [
+     7.4,
+     5.2,
+     "오후 5시, 마지막까지 열려 있던 하늘"
+    ]
+   ],
+   "items": [
+    {
+     "photos": [
+      "IMG_6429.jpeg"
+     ],
+     "dur": 7
+    },
+    {
+     "photos": [
+      "IMG_6434.jpeg",
+      "IMG_6436.jpeg",
+      "IMG_6441.jpeg"
+     ],
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6440.jpeg"
+     ],
+     "dur": 7.6
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  [
+   11.88,
+   14.78,
+   "Mmm... se abrió el cielo",
+   "음... 하늘이 열렸어"
+  ],
+  [
+   39.94,
+   43.12,
+   "Gris la mañana, camino de ripio",
+   "잿빛 아침, 자갈길"
+  ],
+  [
+   43.36,
+   45.94,
+   "Sin prisa ninguna, volviendo al principio",
+   "서두를 것 없이, 처음으로 돌아가며"
+  ],
+  [
+   45.96,
+   48.74,
+   "Barro en las ruedas, la radio bajita",
+   "바퀴엔 진흙, 라디오는 나지막이"
+  ],
+  [
+   48.76,
+   51.54,
+   "La nube en el cerro ni sube ni quita",
+   "언덕 위 구름은 오르지도 걷히지도 않고"
+  ],
+  [
+   51.56,
+   54.28,
+   "Un río escondido debajo del puente",
+   "다리 아래 숨어 있던 강"
+  ],
+  [
+   54.3,
+   56.88,
+   "Le digo buen día, me mira de frente",
+   "안녕 하고 인사하니 나를 마주 보네"
+  ],
+  [
+   56.9,
+   59.66,
+   "No traje respuestas, no traje ni un plan",
+   "답도 계획도 가져오지 않았어"
+  ],
+  [
+   59.68,
+   62.4,
+   "Traje las botas, y ellas sabrán",
+   "장화만 챙겨 왔지, 길은 장화가 알 테니"
+  ],
+  [
+   62.42,
+   64.96,
+   "Se abrió el cielo, se abrió",
+   "하늘이 열렸어, 열렸어"
+  ],
+  [
+   64.98,
+   67.7,
+   "Y yo mirando sin decir que no",
+   "거절하지 않고 바라보는 나"
+  ],
+  [
+   67.72,
+   70.48,
+   "Se abrió el cielo, se abrió",
+   "하늘이 열렸어, 열렸어"
+  ],
+  [
+   70.5,
+   73.78,
+   "Lo que buscaba me encontró",
+   "내가 찾던 것이 나를 찾아냈어"
+  ],
+  [
+   85.32,
+   87.42,
+   "Gotas de lluvia bailando en el vidrio",
+   "유리창에서 춤추는 빗방울"
+  ],
+  [
+   87.44,
+   90.2,
+   "Detrás de la niebla, un gigante dormido",
+   "안개 뒤에 잠든 거인"
+  ],
+  [
+   90.22,
+   92.72,
+   "Agua turquesa, color que no existe",
+   "세상에 없을 것 같은 옥빛 물"
+  ],
+  [
+   92.74,
+   95.52,
+   "Si llegas cansado, aquí no estás triste",
+   "지쳐서 와도, 여기선 슬프지 않아"
+  ],
+  [
+   95.54,
+   98.3,
+   "Ruge la cascada, me moja la cara",
+   "폭포가 울고, 내 얼굴을 적시네"
+  ],
+  [
+   98.32,
+   100.64,
+   "Me lava los días que nadie lavara",
+   "누구도 씻어 주지 못한 날들을 씻어 주네"
+  ],
+  [
+   101.02,
+   103.84,
+   "Dos cuernos de piedra rompiendo la nube",
+   "구름을 뚫고 나온 돌로 된 두 개의 뿔"
+  ],
+  [
+   103.86,
+   106.62,
+   "Y todo lo que pesa, mira cómo sube",
+   "무거웠던 모든 것이, 봐, 떠오르잖아"
+  ],
+  [
+   106.64,
+   109.74,
+   "Se abrió el cielo, se abrió",
+   "하늘이 열렸어, 열렸어"
+  ],
+  [
+   109.76,
+   111.84,
+   "Y yo mirando sin decir que no",
+   "거절하지 않고 바라보는 나"
+  ],
+  [
+   111.86,
+   114.62,
+   "Se abrió el cielo, se abrió",
+   "하늘이 열렸어, 열렸어"
+  ],
+  [
+   114.64,
+   117.88,
+   "Lo que buscaba me encontró",
+   "내가 찾던 것이 나를 찾아냈어"
+  ],
+  [
+   140.4,
+   143.14,
+   "Lago tranquilo, montaña al revés",
+   "고요한 호수, 거꾸로 선 산"
+  ],
+  [
+   143.16,
+   145.8,
+   "El mundo de arriba lo tengo a los pies",
+   "저 위의 세상이 내 발아래 있네"
+  ],
+  [
+   145.82,
+   148.62,
+   "Me siento en la orilla, me quedo callado",
+   "물가에 앉아 가만히 있어"
+  ],
+  [
+   148.64,
+   152.0,
+   "Qué rico es el tiempo cuando no va apurado",
+   "서두르지 않는 시간은 얼마나 달콤한지"
+  ],
+  [
+   152.94,
+   156.08,
+   "Se abrió el cielo, se abrió",
+   "하늘이 열렸어, 열렸어"
+  ],
+  [
+   156.1,
+   158.76,
+   "Y yo mirando sin decir que no",
+   "거절하지 않고 바라보는 나"
+  ],
+  [
+   158.78,
+   161.52,
+   "Se abrió el cielo, se abrió",
+   "하늘이 열렸어, 열렸어"
+  ],
+  [
+   161.54,
+   164.96,
+   "Lo que buscaba me encontró",
+   "내가 찾던 것이 나를 찾아냈어"
+  ],
+  [
+   168.24,
+   177.5,
+   "Se abrió el cielo... y yo con él",
+   "하늘이 열렸어... 나도 함께"
+  ],
+  [
+   184.78,
+   194.3,
+   "Se abrió el cielo... y yo con él",
+   "하늘이 열렸어... 나도 함께"
+  ]
+ ],
+ "tone": {
+  "0905ff2a-ca7a-4769-9c25-b7605102d986.jpg": 0.06,
+  "00c65b21-6e63-4e44-a0cb-f3b157358645.jpg": 0.1,
+  "IMG_6343.jpeg": 0.15,
+  "IMG_6345.jpeg": 0.15,
+  "IMG_6328.jpeg": 0.15,
+  "IMG_6326.jpeg": 0.18,
+  "IMG_6380.jpeg": 0.18
+ }
+}

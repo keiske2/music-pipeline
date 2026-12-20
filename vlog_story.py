@@ -49,10 +49,11 @@ def open_image(path: Path):
         return ImageOps.exif_transpose(im).convert("RGB")
 
 
-def collage(paths: list, size=(W, H), gap=16):
+def collage(paths: list, size=(W, H), gap=16, tones: dict | None = None):
     """사진 여러 장을 한 화면에. 각 사진은 원본 비율 그대로(자르지 않음), 남는 곳은 검은색."""
     from PIL import Image, ImageOps
     imgs = [open_image(p) for p in paths]
+    imgs = [tone(im, tones[p.name]) if p.name in (tones or {}) else im for im, p in zip(imgs, paths)]
     n = len(imgs)
     cols = n if n <= 3 else math.ceil(n / 2)
     rows = math.ceil(n / cols)
@@ -100,6 +101,47 @@ def video_part(src: Path, out: Path, start: float, dur: float, punch: bool = Fal
         af, extra, amap = "", ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"], "1:a"
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src), *extra,
          "-filter_complex", vf + af, "-map", "[v]", "-map", amap, "-t", f"{dur:.2f}", *ENC, str(out)])
+
+
+def clips_part(clips: list, out: Path, dur: float, punch: bool = False):
+    """세로 영상 2~3개를 자르지 않고 나란히 한 화면에. clips: [(파일, 시작 초)]. 소리는 첫 영상 것만 작게."""
+    n, gap = len(clips), 24
+    cw = (W - gap * (n + 1)) // n // 2 * 2
+    ins, vf = [], ""
+    for i, (src, start) in enumerate(clips):
+        ins += ["-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src)]
+        vf += (f"[{i}:v]scale={cw}:{H}:force_original_aspect_ratio=decrease:force_divisible_by=2,"
+               f"setsar=1,fps={FPS},format=yuv420p,tpad=stop_mode=clone:stop_duration=1[c{i}];")
+    sizes = []
+    for src, _ in clips:
+        v = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
+        w0, h0 = int(v["width"]), int(v["height"])
+        if any(abs(int(d.get("rotation", 0))) % 180 == 90 for d in v.get("side_data_list", [])):
+            w0, h0 = h0, w0
+        k = min(cw / w0, H / h0)
+        sizes.append((round(w0 * k), round(h0 * k)))
+    x = (W - sum(a for a, _ in sizes) - gap * (n - 1)) // 2
+    vf += f"color=black:s={W}x{H}:r={FPS}:d={dur:.2f}[b0];"
+    for i, (w1, h1) in enumerate(sizes):
+        vf += f"[b{i}][c{i}]overlay={x}:{(H - h1) // 2}[b{i + 1}];"
+        x += w1 + gap
+    look = (f"scale=w='iw*(1+0.07*t/{dur:.2f})':h='ih*(1+0.07*t/{dur:.2f})':eval=frame,crop={W}:{H}" if punch
+            else f"fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35")
+    vf += f"[b{n}]{look},format=yuv420p,setsar=1[v];"
+    if any(x["codec_type"] == "audio" for x in probe(clips[0][0])["streams"]):
+        vf += (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=130,afftdn=nr=12:nf=-35,"
+               f"afade=in:d=0.25,afade=out:st={dur - 0.25:.2f}:d=0.25,apad[a]")
+    else:
+        vf += "anullsrc=r=48000:cl=stereo[a]"
+    run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", vf, "-map", "[v]", "-map", "[a]",
+         "-t", f"{dur:.2f}", *ENC, str(out)])
+
+
+def tone(im, amount: float):
+    """빛·색만 자연스럽게 보정(어두운 곳 밝게, 색 조금 선명하게). 얼굴·몸 모양은 바꾸지 않는다."""
+    from PIL import ImageEnhance
+    lut = [round(255 * ((i / 255) ** (1 / (1 + amount)))) for i in range(256)]
+    return ImageEnhance.Color(im.point(lut * 3)).enhance(1 + amount * 0.5)
 
 
 def intro_collage(paths: list, out: Path, title: str, sub: str, dur: float = 4.6):
@@ -237,6 +279,35 @@ def check_sheets(video: Path, total: float, out: Path, every: float = 4.0):
         fp.unlink()
 
 
+def check_music(final: Path, music: Path, total: float, vol: float, cuts: list):
+    """완성본의 음악이 원곡과 같은 시각으로 끝까지 이어지는지 확인. 어긋나거나 비면 올리지 않고 멈춘다."""
+    import subprocess
+    import numpy as np
+    sr = 8000
+
+    def pcm(p):
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-af", "aresample=async=1:first_pts=0",
+                              "-ac", "1", "-ar", str(sr), "-t", f"{total:.2f}", "-f", "f32le", "-"],
+                             capture_output=True, check=True).stdout
+        return np.frombuffer(raw, np.float32)
+    a, b = pcm(final), pcm(music) * vol
+    w, pad = sr // 4, sr // 10                # 0.25초씩, 앞뒤 0.1초 안에서 맞춰 봄
+    n = min(len(a), len(b)) // w
+    rows = []
+    for i in range(8, n - 16):
+        x, seg = a[i * w:(i + 1) * w], b[i * w - pad:(i + 1) * w + pad]
+        if np.sqrt((x ** 2).mean()) < 0.01:                 # 원곡 자체가 조용한 곳
+            continue
+        e = np.sqrt(np.convolve(seg ** 2, np.ones(w), "valid") * (x ** 2).sum()) + 1e-9
+        rows.append((i / 4, np.correlate(seg, x, "valid") / e))
+    lag = int(np.median([c.argmax() for _, c in rows]))     # 전체에 똑같은 지연(변환 과정)은 정상
+    bad = [(t, round(float(c[lag - 8:lag + 9].max()), 2)) for t, c in rows if c[lag - 8:lag + 9].max() < 0.6]
+    print(f"음악 이어짐 검사: {len(rows)}칸 중 어긋난 칸 {len(bad)}개 (일정한 지연 {(lag - pad) / sr * 1000:.0f}ms, "
+          f"장면 전환 {len(cuts)}번)")
+    if len(bad) > len(rows) * 0.02:
+        raise RuntimeError(f"음악이 끊기는 곳 발견: {bad[:10]}")
+
+
 def build(name: str, plan_path: Path, privacy: str, upload: bool):
     plan = json.loads(plan_path.read_text(encoding="utf-8"))
     folder, files = list_media(name)
@@ -263,6 +334,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             p.unlink(missing_ok=True)
 
     parts, t, n = [], 0.0, 0
+    parts_at = []                      # 장면이 바뀌는 시각
     speech, says, lowers, story, chapters = [], [], [], [], []
 
     def add(path: Path, dur: float):
@@ -270,20 +342,25 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
         parts.append(path)
         t += dur
         n += 1
+        parts_at.append(t)
 
     # 1) 인트로: 하이라이트 컷 → 콜라주
     intro = plan["intro"]
+    tones = plan.get("tone", {})                # {"파일": 0.15} 빛·색 보정
     for h in intro["cuts"]:
         out = WORK / "parts" / f"{n:04d}.mp4"
-        if kind(h["file"]) == "video":
+        if "clips" in h:
+            clips_part([(get(f), s) for f, s in h["clips"]], out, h["dur"], punch=True)
+        elif kind(h["file"]) == "video":
             video_part(get(h["file"]), out, h["start"], h["dur"], punch=True, fade=0.0,
                        rotate=h.get("rotate", ""))
         else:
             from PIL import Image
-            still_part(collage([get(h["file"])]), out, h["dur"], punch=True)
+            still_part(collage([get(h["file"])], tones=tones), out, h["dur"], punch=True)
         add(out, h["dur"])
     for h in intro["cuts"]:
-        drop(h["file"])
+        for f in [h["file"]] if "file" in h else [c[0] for c in h["clips"]]:
+            drop(f)
     out = WORK / "parts" / f"{n:04d}.mp4"
     intro_collage([get(p) for p in intro["collage"]], out, intro["title"], intro["subtitle"], intro.get("collage_sec", 4.6))
     for p in intro["collage"]:
@@ -301,9 +378,13 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             dur = float(it["dur"])
             try:
                 if "photos" in it:
-                    still_part(collage([get(p) for p in it["photos"]]), out, dur)
+                    still_part(collage([get(p) for p in it["photos"]], tones=tones), out, dur)
                     for p in it["photos"]:
                         drop(p)
+                elif "clips" in it:
+                    clips_part([(get(f), s) for f, s in it["clips"]], out, dur)
+                    for f, _ in it["clips"]:
+                        drop(f)
                 else:
                     video_part(get(it["file"]), out, float(it.get("start", 0)), dur, rotate=it.get("rotate", ""))
                     drop(it["file"])
@@ -318,7 +399,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             except RuntimeError as e:
                 print(f"⚠️ 건너뜀 {it}: {str(e)[:200]}")
                 continue
-            label = it.get("file") or "+".join(it["photos"])
+            label = it.get("file") or "+".join(it.get("photos") or [f for f, _ in it["clips"]])
             print(f"  [{sec['chapter'][:8]}] {dur:5.1f}s {label}")
             add(out, dur)
         if plan.get("topright"):
@@ -352,17 +433,25 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     sp_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
     end_fade = float(plan.get("end_fade", 7))
     fs = max(total - end_fade, 0)
-    graph = (f"[0:v]subtitles='{ass}',fade=out:st={fs:.2f}:d={end_fade}[v];"
-             f"[0:a]volume='if({sp_on},{plan.get('voice_gain', 1.7)},{plan.get('ambient_gain', 0.45)})':eval=frame[orig];"
-             f"[1:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-             f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,"
-             f"afade=out:st={max(total - float(plan.get('music_fade', end_fade)), 0):.2f}:d={float(plan.get('music_fade', end_fade))}[m];"
-             f"[orig][m]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]")
+    mf = float(plan.get("music_fade", end_fade))
+    # 소리는 영상과 따로 만든다. 이어 붙인 영상에서 바로 섞으면 조각 이음매마다 음악이 24ms씩 끊긴다.
+    ambient, song, mixed = WORK / "ambient.wav", WORK / "song.wav", WORK / "mixed.wav"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-vn", "-af",      # ① 현장 소리를 한 줄로
+         f"aresample=48000:async=1:first_pts=0,aformat=channel_layouts=stereo,apad,atrim=0:{total:.2f},"
+         f"volume='if({sp_on},{plan.get('voice_gain', 1.7)},{plan.get('ambient_gain', 0.45)})':eval=frame", str(ambient)])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-vn", "-af",       # ② 음악은 처음부터 끝까지 통째로
+         f"aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
+         f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), "-i", str(ambient), "-filter_complex",   # ③ 둘을 섞기
+         "[0:a][1:a]amix=inputs=2:normalize=0:duration=first:dropout_transition=0,"
+         "alimiter=limit=0.95:level=false[a]", "-map", "[a]", str(mixed)])
     final = WORK / "final.mp4"
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(music), "-filter_complex", graph,
-         "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-movflags", "+faststart",
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(mixed), "-filter_complex",
+         f"[0:v]subtitles='{ass}',fade=out:st={fs:.2f}:d={end_fade}[v]",
+         "-map", "[v]", "-map", "1:a", "-t", f"{total:.2f}", "-movflags", "+faststart",
          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "192k", str(final)])
+    check_music(final, music, total, mv, parts_at)
     print(f"완성: {final} ({final.stat().st_size / 1e6:.0f}MB, {total:.1f}초)")
     check_sheets(final, total, ROOT / "vlog_sheets" / folder / "final_check")
     if not upload:
