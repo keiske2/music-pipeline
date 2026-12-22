@@ -256,16 +256,8 @@
      "dur": 6
     },
     {
-     "clips": [
-      [
-       "IMG_6324.MOV",
-       52
-      ],
-      [
-       "IMG_6324.MOV",
-       79
-      ]
-     ],
+     "file": "IMG_6324.MOV",
+     "start": 52,
      "dur": 7
     }
    ]
@@ -302,16 +294,8 @@
      "dur": 5.5
     },
     {
-     "clips": [
-      [
-       "IMG_6349.MOV",
-       21
-      ],
-      [
-       "IMG_6349.MOV",
-       1.5
-      ]
-     ],
+     "file": "IMG_6349.MOV",
+     "start": 21,
      "dur": 6.5
     },
     {
@@ -322,29 +306,13 @@
      "dur": 6
     },
     {
-     "clips": [
-      [
-       "IMG_6346.MOV",
-       13
-      ],
-      [
-       "IMG_6346.MOV",
-       33
-      ]
-     ],
+     "file": "IMG_6346.MOV",
+     "start": 13,
      "dur": 6
     },
     {
-     "clips": [
-      [
-       "IMG_6346.MOV",
-       165.5
-      ],
-      [
-       "IMG_6346.MOV",
-       172.5
-      ]
-     ],
+     "file": "IMG_6346.MOV",
+     "start": 165.5,
      "dur": 6.5
     },
     {
@@ -372,29 +340,13 @@
    ],
    "items": [
     {
-     "clips": [
-      [
-       "IMG_6350.MOV",
-       0
-      ],
-      [
-       "IMG_6350.MOV",
-       14
-      ]
-     ],
+     "file": "IMG_6350.MOV",
+     "start": 0,
      "dur": 6
     },
     {
-     "clips": [
-      [
-       "IMG_6357.MOV",
-       0
-      ],
-      [
-       "IMG_6357.MOV",
-       13
-      ]
-     ],
+     "file": "IMG_6357.MOV",
+     "start": 0,
      "dur": 8
     }
    ]
@@ -420,55 +372,23 @@
    ],
    "items": [
     {
-     "clips": [
-      [
-       "IMG_6361.MOV",
-       0
-      ],
-      [
-       "IMG_6361.MOV",
-       31
-      ]
-     ],
+     "file": "IMG_6361.MOV",
+     "start": 0,
      "dur": 7
     },
     {
-     "clips": [
-      [
-       "IMG_6364.MOV",
-       6
-      ],
-      [
-       "IMG_6364.MOV",
-       18
-      ]
-     ],
+     "file": "IMG_6364.MOV",
+     "start": 6,
      "dur": 6.5
     },
     {
-     "clips": [
-      [
-       "IMG_6369.MOV",
-       8
-      ],
-      [
-       "IMG_6369.MOV",
-       22.5
-      ]
-     ],
+     "file": "IMG_6369.MOV",
+     "start": 8,
      "dur": 6.5
     },
     {
-     "clips": [
-      [
-       "IMG_6374.MOV",
-       0
-      ],
-      [
-       "IMG_6374.MOV",
-       9
-      ]
-     ],
+     "file": "IMG_6374.MOV",
+     "start": 0,
      "dur": 7
     }
    ]
@@ -511,16 +431,8 @@
      "dur": 5.5
     },
     {
-     "clips": [
-      [
-       "IMG_6407.MOV",
-       0
-      ],
-      [
-       "IMG_6407.MOV",
-       14.5
-      ]
-     ],
+     "file": "IMG_6407.MOV",
+     "start": 0,
      "dur": 7
     },
     {

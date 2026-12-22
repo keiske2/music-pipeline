@@ -368,6 +368,15 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     add(out, intro.get("collage_sec", 4.6))
     intro_end = t
 
+    # 화면 나누기 규칙 (사용자 지침): 같은 영상을 한 화면에 두 번 넣지 않는다. 나눈 화면은 본편 장면의 25% 이하.
+    body = [it for sec in plan["sections"] for it in sec["items"]]
+    for it in body:
+        if "clips" in it and len({f for f, _ in it["clips"]}) < len(it["clips"]):
+            raise RuntimeError(f"같은 영상을 한 화면에 두 번 넣음: {it['clips']} — 한 영상만 크게 쓰거나 다른 영상과 짝지을 것")
+    splits = sum(1 for it in body if "clips" in it or len(it.get("photos", [])) > 1)
+    if body and splits / len(body) > float(plan.get("max_split_ratio", 0.25)):
+        raise RuntimeError(f"나눈 화면이 너무 많음: {splits}/{len(body)} — 대부분은 한 화면에 하나만")
+
     # 2) 장별 장면
     for sec in plan["sections"]:
         s0 = t
