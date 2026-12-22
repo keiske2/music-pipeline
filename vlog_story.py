@@ -445,6 +445,8 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
 
     # 3) 소리: 음악은 쭉 잔잔하게, 내 말이 나올 때만 부드럽게 조금 낮춤. 현장 소리는 말할 때만 크게
     mv, ml = float(plan.get("music_volume", 0.45)), float(plan.get("music_under_speech", 0.22))
+    if not (0 < ml and ml >= mv * 0.5):      # 목소리 때도 노래는 끊기지 않게: 줄이기만, 평소의 절반 아래로는 안 내림
+        raise RuntimeError(f"목소리 때 음악({ml})이 너무 작음 — 평소({mv})의 절반 이상이어야 노래가 끊겨 들리지 않음")
     sp_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
     end_fade = float(plan.get("end_fade", 7))
     fs = max(total - end_fade, 0)
