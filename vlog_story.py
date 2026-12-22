@@ -370,9 +370,9 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
 
     # 화면 나누기 규칙 (사용자 지침): 같은 영상을 한 화면에 두 번 넣지 않는다. 나눈 화면은 본편 장면의 25% 이하.
     body = [it for sec in plan["sections"] for it in sec["items"]]
-    for it in body:
-        if "clips" in it and len({f for f, _ in it["clips"]}) < len(it["clips"]):
-            raise RuntimeError(f"같은 영상을 한 화면에 두 번 넣음: {it['clips']} — 한 영상만 크게 쓰거나 다른 영상과 짝지을 것")
+    for it in body:                                   # 같은 영상 두 번이면 전반부 하나 + 후반부 하나여야 함 (길이는 받은 뒤 확인)
+        if "clips" in it and len({f for f, _ in it["clips"]}) < len(it["clips"]) - 1:
+            raise RuntimeError(f"같은 영상을 세 번 이상 한 화면에: {it['clips']}")
     splits = sum(1 for it in body if "clips" in it or len(it.get("photos", [])) > 1)
     if body and splits / len(body) > float(plan.get("max_split_ratio", 0.25)):
         raise RuntimeError(f"나눈 화면이 너무 많음: {splits}/{len(body)} — 대부분은 한 화면에 하나만")
@@ -391,6 +391,12 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                     for p in it["photos"]:
                         drop(p)
                 elif "clips" in it:
+                    same = [f for f, _ in it["clips"] if [g for g, _ in it["clips"]].count(f) > 1]
+                    if same:
+                        length = float(probe(get(same[0]))["format"]["duration"])
+                        st = sorted(s for f, s in it["clips"] if f == same[0])
+                        if not (st[0] < length / 2 <= st[1]):
+                            raise RuntimeError(f"같은 영상 {same[0]}({length:.0f}초)을 나란히 쓸 때는 전반부·후반부로 나눠야 함: {st}")
                     clips_part([(get(f), s) for f, s in it["clips"]], out, dur)
                     for f, _ in it["clips"]:
                         drop(f)
