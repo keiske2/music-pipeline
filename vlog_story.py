@@ -304,8 +304,10 @@ def check_music(final: Path, music: Path, total: float, vol: float, cuts: list):
     bad = [(t, round(float(c[lag - 8:lag + 9].max()), 2)) for t, c in rows if c[lag - 8:lag + 9].max() < 0.6]
     print(f"음악 이어짐 검사: {len(rows)}칸 중 어긋난 칸 {len(bad)}개 (일정한 지연 {(lag - pad) / sr * 1000:.0f}ms, "
           f"장면 전환 {len(cuts)}번)")
-    if len(bad) > len(rows) * 0.02:
-        raise RuntimeError(f"음악이 끊기는 곳 발견: {bad[:10]}")
+    ok = len(bad) <= len(rows) * 0.02
+    if not ok:
+        print(f"⚠️ 음악이 끊기는 곳 발견: {bad[:10]}")
+    return ok, len(bad), len(rows)
 
 
 def build(name: str, plan_path: Path, privacy: str, upload: bool):
@@ -452,23 +454,37 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     fs = max(total - end_fade, 0)
     mf = float(plan.get("music_fade", end_fade))
     # 소리는 영상과 따로 만든다. 이어 붙인 영상에서 바로 섞으면 조각 이음매마다 음악이 24ms씩 끊긴다.
-    ambient, song, mixed = WORK / "ambient.wav", WORK / "song.wav", WORK / "mixed.wav"
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-vn", "-af",      # ① 현장 소리를 한 줄로
-         f"aresample=48000:async=1:first_pts=0,aformat=channel_layouts=stereo,apad,atrim=0:{total:.2f},"
-         f"volume='if({sp_on},{plan.get('voice_gain', 1.7)},{plan.get('ambient_gain', 0.45)})':eval=frame", str(ambient)])
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-vn", "-af",       # ② 음악은 처음부터 끝까지 통째로
-         f"aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-         f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), "-i", str(ambient), "-filter_complex",   # ③ 둘을 섞기
-         "[0:a][1:a]amix=inputs=2:normalize=0:duration=first:dropout_transition=0,"
-         "alimiter=limit=0.95:level=false[a]", "-map", "[a]", str(mixed)])
-    final = WORK / "final.mp4"
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(mixed), "-filter_complex",
-         f"[0:v]subtitles='{ass}',fade=out:st={fs:.2f}:d={end_fade}[v]",
-         "-map", "[v]", "-map", "1:a", "-t", f"{total:.2f}", "-movflags", "+faststart",
-         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "192k", str(final)])
-    check_music(final, music, total, mv, parts_at)
+    # 노래 끊김 검수: 끊기면 소리를 처음부터 다시 만들어 최대 3번 시도. 3번 다 끊겨도 올리고 결과를 기록한다.
+    music_check = []
+    for attempt in range(1, 4):
+        for f in WORK.glob("*.wav"):
+            f.unlink()
+        ambient, song, mixed = WORK / "ambient.wav", WORK / "song.wav", WORK / "mixed.wav"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-vn", "-af",      # ① 현장 소리를 한 줄로
+             f"aresample=48000:async=1:first_pts=0,aformat=channel_layouts=stereo,apad,atrim=0:{total:.2f},"
+             f"volume='if({sp_on},{plan.get('voice_gain', 1.7)},{plan.get('ambient_gain', 0.45)})':eval=frame", str(ambient)])
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-vn", "-af",       # ② 음악은 처음부터 끝까지 통째로
+             f"aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
+             f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), "-i", str(ambient), "-filter_complex",   # ③ 둘을 섞기
+             "[0:a][1:a]amix=inputs=2:normalize=0:duration=first:dropout_transition=0,"
+             "alimiter=limit=0.95:level=false[a]", "-map", "[a]", str(mixed)])
+        final = WORK / "final.mp4"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(mixed), "-filter_complex",
+             f"[0:v]subtitles='{ass}',fade=out:st={fs:.2f}:d={end_fade}[v]",
+             "-map", "[v]", "-map", "1:a", "-t", f"{total:.2f}", "-movflags", "+faststart",
+             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-b:a", "192k", str(final)])
+        ok, nbad, nrows = check_music(final, music, total, mv, parts_at)
+        music_check.append({"시도": attempt, "통과": ok, "어긋난 칸": nbad, "전체 칸": nrows})
+        print(f"음악 검수 {attempt}번째: {'통과' if ok else '끊김 있음'} ({nbad}/{nrows})")
+        if ok:
+            break
+    else:
+        print("⚠️ 3번 다시 만들어도 음악 끊김이 남음 — 그래도 올린다(사용자 지시)")
+    (ROOT / "vlog_sheets" / folder).mkdir(parents=True, exist_ok=True)
+    (ROOT / "vlog_sheets" / folder / "music_check.json").write_text(
+        json.dumps(music_check, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"완성: {final} ({final.stat().st_size / 1e6:.0f}MB, {total:.1f}초)")
     check_sheets(final, total, ROOT / "vlog_sheets" / folder / "final_check")
     if not upload:
