@@ -235,9 +235,11 @@ def find_voice(src: Path, start: float, dur: float) -> list:
     if not _WHISPER:
         _WHISPER.append(WhisperModel("small", device="cpu", compute_type="int8"))
     wav = WORK / "voice_probe.wav"
-    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
-         "-vn", "-ac", "1", "-ar", "16000", str(wav)])
+    if not any(x["codec_type"] == "audio" for x in probe(src)["streams"]):   # 소리 없는 영상
+        return []
     try:
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
+             "-vn", "-ac", "1", "-ar", "16000", str(wav)])
         segs, _ = _WHISPER[0].transcribe(str(wav), language=None, vad_filter=True, beam_size=1,
                                          vad_parameters={"threshold": 0.5, "min_silence_duration_ms": 400},
                                          condition_on_previous_text=False)
@@ -438,7 +440,11 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                 else:
                     video_part(get(it["file"]), out, float(it.get("start", 0)), dur, rotate=it.get("rotate", ""))
                     if not it.get("say") and plan.get("auto_voice", True):     # 말소리 자동 찾기 → 그 구간 음악 줄이기
-                        found = find_voice(get(it["file"]), float(it.get("start", 0)), dur)
+                        try:
+                            found = find_voice(get(it["file"]), float(it.get("start", 0)), dur)
+                        except Exception as e:                  # 찾기 실패해도 장면은 절대 빼지 않는다
+                            print(f"    (말소리 찾기 실패 {it['file']}: {str(e)[:80]})")
+                            found = []
                         if found:
                             it["say"] = [[a, b, ""] for a, b in found]
                             print(f"    말소리 자동 발견 {it['file']}: " + ", ".join(f"{a:.1f}~{b:.1f}" for a, b in found))
