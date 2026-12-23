@@ -2,7 +2,7 @@
  "music": "Hasta el Último Faro.mp3",
  "music_full": true,
  "music_volume": 0.42,
- "music_under_speech": 0.27,
+ "music_under_speech": 0.13,
  "music_fade": 8,
  "end_fade": 7,
  "voice_gain": 1.6,

@@ -2,7 +2,7 @@
  "music": "Se_Abrio_el_Cielo.mp3",
  "music_full": true,
  "music_volume": 0.75,
- "music_under_speech": 0.6,
+ "music_under_speech": 0.22,
  "music_fade": 3,
  "end_fade": 3.5,
  "voice_gain": 1.0,

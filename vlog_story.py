@@ -225,6 +225,32 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     out.write_text(head + "\n".join(ev) + "\n", encoding="utf-8")
 
 
+_WHISPER = []
+
+
+def find_voice(src: Path, start: float, dur: float) -> list:
+    """영상 구간에서 사람 말소리가 나는 곳을 자동으로 찾는다 (영상 기준 시각). 자막용이 아니라 음악 줄이기용."""
+    from faster_whisper import WhisperModel
+    from vlog_edit import HALLUCINATIONS
+    if not _WHISPER:
+        _WHISPER.append(WhisperModel("small", device="cpu", compute_type="int8"))
+    wav = WORK / "voice_probe.wav"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src),
+         "-vn", "-ac", "1", "-ar", "16000", str(wav)])
+    try:
+        segs, _ = _WHISPER[0].transcribe(str(wav), language=None, vad_filter=True, beam_size=1,
+                                         vad_parameters={"threshold": 0.5, "min_silence_duration_ms": 400},
+                                         condition_on_previous_text=False)
+        spans = [(start + g.start, start + g.end) for g in segs
+                 if g.no_speech_prob < 0.6 and g.avg_logprob > -1.0 and len(g.text.strip()) >= 2
+                 and not any(h in g.text for h in HALLUCINATIONS)]
+    except Exception as e:                      # 소리가 없는 영상 등
+        print(f"    (말소리 찾기 실패: {str(e)[:80]})")
+        spans = []
+    wav.unlink(missing_ok=True)
+    return spans
+
+
 def duck_expr(spans: list, base: float, low: float, ramp: float = 0.6) -> str:
     """말소리 구간에서 base → low 로 부드럽게 (앞뒤 ramp초 동안 서서히)."""
     if not spans:
@@ -279,7 +305,7 @@ def check_sheets(video: Path, total: float, out: Path, every: float = 4.0):
         fp.unlink()
 
 
-def check_music(final: Path, music: Path, total: float, vol: float, cuts: list):
+def check_music(final: Path, music: Path, total: float, vol: float, cuts: list, skip: list = (), tol: float = 0.02):
     """완성본의 음악이 원곡과 같은 시각으로 끝까지 이어지는지 확인. 어긋나거나 비면 올리지 않고 멈춘다."""
     import subprocess
     import numpy as np
@@ -293,10 +319,14 @@ def check_music(final: Path, music: Path, total: float, vol: float, cuts: list):
     a, b = pcm(final), pcm(music) * vol
     w, pad = sr // 4, sr // 10                # 0.25초씩, 앞뒤 0.1초 안에서 맞춰 봄
     n = min(len(a), len(b)) // w
-    rows = []
+    rows, gaps = [], []
     for i in range(8, n - 16):
         x, seg = a[i * w:(i + 1) * w], b[i * w - pad:(i + 1) * w + pad]
-        if np.sqrt((x ** 2).mean()) < 0.01:                 # 원곡 자체가 조용한 곳
+        if np.sqrt((b[i * w:(i + 1) * w] ** 2).mean()) < 0.01:   # 원곡 자체가 조용한 곳 (완성본이 조용하면 끊김이므로 검사함)
+            continue
+        if np.sqrt((x ** 2).mean()) < 0.1 * np.sqrt((b[i * w:(i + 1) * w] ** 2).mean()):   # 소리가 뚝 빔 = 끊김
+            gaps.append(i / 4)
+        if any(s0 - 1.5 < i / 4 + 0.25 and i / 4 < s1 + 1.5 for s0, s1 in skip):   # 음악을 줄인 곳(목소리·자연 소리가 큼)은 비교 제외
             continue
         e = np.sqrt(np.convolve(seg ** 2, np.ones(w), "valid") * (x ** 2).sum()) + 1e-9
         rows.append((i / 4, np.correlate(seg, x, "valid") / e))
@@ -304,7 +334,9 @@ def check_music(final: Path, music: Path, total: float, vol: float, cuts: list):
     bad = [(t, round(float(c[lag - 8:lag + 9].max()), 2)) for t, c in rows if c[lag - 8:lag + 9].max() < 0.6]
     print(f"음악 이어짐 검사: {len(rows)}칸 중 어긋난 칸 {len(bad)}개 (일정한 지연 {(lag - pad) / sr * 1000:.0f}ms, "
           f"장면 전환 {len(cuts)}번)")
-    ok = len(bad) <= len(rows) * 0.02
+    ok = len(bad) <= len(rows) * tol and not gaps
+    if gaps:
+        print(f"⚠️ 소리가 비는 곳(끊김): {gaps[:10]}")
     if not ok:
         print(f"⚠️ 음악이 끊기는 곳 발견: {bad[:10]}")
     return ok, len(bad), len(rows)
@@ -405,6 +437,11 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                         drop(f)
                 else:
                     video_part(get(it["file"]), out, float(it.get("start", 0)), dur, rotate=it.get("rotate", ""))
+                    if not it.get("say") and plan.get("auto_voice", True):     # 말소리 자동 찾기 → 그 구간 음악 줄이기
+                        found = find_voice(get(it["file"]), float(it.get("start", 0)), dur)
+                        if found:
+                            it["say"] = [[a, b, ""] for a, b in found]
+                            print(f"    말소리 자동 발견 {it['file']}: " + ", ".join(f"{a:.1f}~{b:.1f}" for a, b in found))
                     drop(it["file"])
                     nat = it.get("nature")                    # true = 이 장면 전체, 또는 [[시작, 끝], ...] (영상 기준 시각)
                     for a, b in ([[it.get("start", 0), it.get("start", 0) + dur]] if nat is True else nat or []):
@@ -453,11 +490,12 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
 
     # 3) 소리: 음악은 쭉 잔잔하게, 내 말이 나올 때만 부드럽게 조금 낮춤. 현장 소리는 말할 때만 크게
     mv, ml = float(plan.get("music_volume", 0.45)), float(plan.get("music_under_speech", 0.22))
-    if not (0 < ml and ml >= mv * 0.5):      # 목소리 때도 노래는 끊기지 않게: 줄이기만, 평소의 절반 아래로는 안 내림
-        raise RuntimeError(f"목소리 때 음악({ml})이 너무 작음 — 평소({mv})의 절반 이상이어야 노래가 끊겨 들리지 않음")
-    mn = float(plan.get("music_under_nature", round(mv * 0.6, 3)))
-    if not (mn >= mv * 0.5):                 # 자연의 소리 때도 노래는 끊기지 않게: 줄이기만, 평소의 절반 이상
-        raise RuntimeError(f"자연의 소리 때 음악({mn})이 너무 작음 — 평소({mv})의 절반 이상")
+    # 목소리·자연의 소리 때 음악은 확실히 작게(평소의 15~45%), 그래도 0은 아니게 → 줄어든 게 들리고 노래는 안 끊김
+    if not (mv * 0.15 <= ml <= mv * 0.45):
+        raise RuntimeError(f"목소리 때 음악({ml})은 평소({mv})의 15~45% 사이여야 함 (차이가 들리게, 끊기지 않게)")
+    mn = float(plan.get("music_under_nature", round(mv * 0.35, 3)))
+    if not (mv * 0.15 <= mn <= mv * 0.45):
+        raise RuntimeError(f"자연의 소리 때 음악({mn})은 평소({mv})의 15~45% 사이여야 함")
     sp_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
     na_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in nature) or "0"
     if nature:
@@ -487,7 +525,10 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
              "-map", "[v]", "-map", "1:a", "-t", f"{total:.2f}", "-movflags", "+faststart",
              "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", str(final)])
-        ok, nbad, nrows = check_music(final, music, total, mv, parts_at)
+        tail = [(max(total - mf, 0), total)]                 # 끝 페이드아웃은 일부러 작아지는 곳
+        ok, nbad, nrows = check_music(final, music, total, mv, parts_at, speech + nature + tail)
+        if not check_music(song, music, total, mv, [], tail, tol=0)[0]:   # 줄인 구간 포함, 음악 줄 자체가 한 칸도 안 끊기는지
+            ok = False
         music_check.append({"시도": attempt, "통과": ok, "어긋난 칸": nbad, "전체 칸": nrows})
         print(f"음악 검수 {attempt}번째: {'통과' if ok else '끊김 있음'} ({nbad}/{nrows})")
         if ok:
