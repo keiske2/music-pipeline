@@ -338,6 +338,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     parts, t, n = [], 0.0, 0
     parts_at = []                      # 장면이 바뀌는 시각
     speech, says, lowers, story, chapters = [], [], [], [], []
+    nature = []                                     # 폭포·파도·새소리 같은 멋진 자연의 소리 구간
 
     def add(path: Path, dur: float):
         nonlocal t, n
@@ -405,6 +406,11 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                 else:
                     video_part(get(it["file"]), out, float(it.get("start", 0)), dur, rotate=it.get("rotate", ""))
                     drop(it["file"])
+                    nat = it.get("nature")                    # true = 이 장면 전체, 또는 [[시작, 끝], ...] (영상 기준 시각)
+                    for a, b in ([[it.get("start", 0), it.get("start", 0) + dur]] if nat is True else nat or []):
+                        ga, gb = t + a - it.get("start", 0), t + b - it.get("start", 0)
+                        if gb > t and ga < t + dur:
+                            nature.append((max(ga, t), min(gb, t + dur)))
                     for a, b, text in it.get("say", []):      # 영상 속 내 말 (영상 기준 시각)
                         ga, gb = t + a - it.get("start", 0), t + b - it.get("start", 0)
                         if gb > t and ga < t + dur:
@@ -449,7 +455,13 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     mv, ml = float(plan.get("music_volume", 0.45)), float(plan.get("music_under_speech", 0.22))
     if not (0 < ml and ml >= mv * 0.5):      # 목소리 때도 노래는 끊기지 않게: 줄이기만, 평소의 절반 아래로는 안 내림
         raise RuntimeError(f"목소리 때 음악({ml})이 너무 작음 — 평소({mv})의 절반 이상이어야 노래가 끊겨 들리지 않음")
+    mn = float(plan.get("music_under_nature", round(mv * 0.6, 3)))
+    if not (mn >= mv * 0.5):                 # 자연의 소리 때도 노래는 끊기지 않게: 줄이기만, 평소의 절반 이상
+        raise RuntimeError(f"자연의 소리 때 음악({mn})이 너무 작음 — 평소({mv})의 절반 이상")
     sp_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
+    na_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in nature) or "0"
+    if nature:
+        print(f"자연의 소리 구간 {len(nature)}개: 음악 {mv} → {mn}, 현장 소리 {plan.get('nature_gain', 1.0)}")
     end_fade = float(plan.get("end_fade", 7))
     fs = max(total - end_fade, 0)
     mf = float(plan.get("music_fade", end_fade))
@@ -462,10 +474,10 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
         ambient, song, mixed = WORK / "ambient.wav", WORK / "song.wav", WORK / "mixed.wav"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-vn", "-af",      # ① 현장 소리를 한 줄로
              f"aresample=48000:async=1:first_pts=0,aformat=channel_layouts=stereo,apad,atrim=0:{total:.2f},"
-             f"volume='if({sp_on},{plan.get('voice_gain', 1.7)},{plan.get('ambient_gain', 0.45)})':eval=frame", str(ambient)])
+             f"volume='if({sp_on},{plan.get('voice_gain', 1.7)},if({na_on},{plan.get('nature_gain', 1.0)},{plan.get('ambient_gain', 0.45)}))':eval=frame", str(ambient)])
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-vn", "-af",       # ② 음악은 처음부터 끝까지 통째로
              f"aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-             f"volume='{duck_expr(speech, mv, ml)}':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
+             f"volume='min({duck_expr(speech, mv, ml)},{duck_expr(nature, mv, mn, 1.2)})':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), "-i", str(ambient), "-filter_complex",   # ③ 둘을 섞기
              "[0:a][1:a]amix=inputs=2:normalize=0:duration=first:dropout_transition=0,"
              "alimiter=limit=0.95:level=false[a]", "-map", "[a]", str(mixed)])
