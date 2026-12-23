@@ -300,7 +300,6 @@
     },
     {
      "photos": [
-      "IMG_6343.jpeg",
       "IMG_6345.jpeg"
      ],
      "dur": 6
@@ -347,7 +346,8 @@
     {
      "file": "IMG_6357.MOV",
      "start": 0,
-     "dur": 8
+     "dur": 8,
+     "nature": true
     }
    ]
   },

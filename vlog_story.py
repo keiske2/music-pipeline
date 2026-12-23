@@ -494,6 +494,18 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             break
     else:
         print("⚠️ 3번 다시 만들어도 음악 끊김이 남음 — 그래도 올린다(사용자 지시)")
+    for a, b in nature:                       # 자연의 소리 구간이 정말 물소리 같은지(바람 같은 낮은 소리만인지) 기록
+        import subprocess
+        import numpy as np
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{a:.2f}", "-t", f"{b - a:.2f}", "-i", str(ambient),
+                              "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(raw, np.float32)
+        if len(x):
+            f = np.abs(np.fft.rfft(x)) ** 2
+            hz = np.fft.rfftfreq(len(x), 1 / 16000)
+            hi = f[(hz >= 1000) & (hz <= 8000)].sum() / max(f.sum(), 1e-12)
+            rms = 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
+            print(f"자연의 소리 {a:.1f}~{b:.1f}초: 크기 {rms:.1f}dB, 1~8kHz 비율 {hi:.0%} (물소리는 높고, 바람만이면 낮음)")
     (ROOT / "vlog_sheets" / folder).mkdir(parents=True, exist_ok=True)
     (ROOT / "vlog_sheets" / folder / "music_check.json").write_text(
         json.dumps(music_check, ensure_ascii=False, indent=1), encoding="utf-8")
