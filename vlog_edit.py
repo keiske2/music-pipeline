@@ -232,7 +232,9 @@ def speech_report(name: str):
 def cmd_voicetest():
     out = ROOT / "vlog_sheets" / "voicetest"
     out.mkdir(parents=True, exist_ok=True)
-    text = "안녕하세요. 오늘은 칠레 북부, 안토파가스타에서 아타카마 거인을 지나 이키케까지 달려 보겠습니다."
+    sample = ROOT / "prompts" / "voice_sample.txt"          # 시험할 문장 (없으면 기본 문장)
+    text = sample.read_text(encoding="utf-8").strip() if sample.exists() else \
+        "안녕하세요. 오늘은 칠레 북부, 안토파가스타에서 아타카마 거인을 지나 이키케까지 달려 보겠습니다."
     wav = out / "voice.wav"
     dur = tts(text, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "128k", str(out / "voice.mp3")])
