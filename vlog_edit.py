@@ -271,7 +271,9 @@ def cmd_voicetest():
     if os.environ.get("GOOGLE_TTS_API_KEY"):             # 구글 열쇠가 있으면 한국어 고급 목소리들을 하나씩 들어볼 수 있게
         voices = google_voices()
         print(f"구글 한국어 Chirp 3 HD 목소리 {len(voices)}개: " + ", ".join(f"{n}({g})" for n, g in voices))
-        pick = [v for v in voices if v[1] == "FEMALE"][:3] + [v for v in voices if v[1] == "MALE"][:3]
+        want = os.environ.get("VOICE_PICK", "").split()          # 들어볼 목소리 이름 일부(예: "Kore Puck"); 없으면 앞에서 3+3
+        pick = ([v for v in voices if any(v[0].endswith("-" + w) for w in want)] if want else
+                [v for v in voices if v[1] == "FEMALE"][:3] + [v for v in voices if v[1] == "MALE"][:3])
         for name, g in pick:
             wav = out / f"{name}.wav"
             d = google_tts(text, wav, name)

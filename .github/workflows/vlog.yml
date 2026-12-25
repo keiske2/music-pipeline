@@ -22,6 +22,10 @@ on:
         type: choice
         options: [public, unlisted, private]
         default: public
+      voices:
+        description: "voicetest 때 들어볼 구글 목소리 (예: Kore Puck)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -56,6 +60,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          VOICE_PICK: ${{ inputs.voices }}
           MODE: ${{ inputs.mode }}
           FOLDER: ${{ inputs.folder }}
           PLAN: ${{ inputs.plan }}
