@@ -373,6 +373,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     parts_at = []                      # 장면이 바뀌는 시각
     speech, says, lowers, story, chapters = [], [], [], [], []
     nature = []                                     # 폭포·파도·새소리 같은 멋진 자연의 소리 구간
+    narr = []                                       # 나레이션: (시작, 끝, wav) — 그 장면에 맞춰 읽고 자막도 같이
 
     def add(path: Path, dur: float):
         nonlocal t, n
@@ -422,6 +423,18 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
         for it in sec["items"]:
             out = WORK / "parts" / f"{n:04d}.mp4"
             dur = float(it["dur"])
+            if it.get("narration"):                   # 이 장면에서 읽을 나레이션 → 목소리 길이에 맞춰 장면을 늘림
+                from vlog_edit import tts
+                (WORK / "narr").mkdir(exist_ok=True)
+                nw = WORK / "narr" / f"{len(narr):03d}.wav"
+                nd = tts(it["narration"], nw, float(plan.get("narration_speed", 1.0)))
+                lead = float(it.get("narration_at", 0.4))
+                if nd + lead + 0.6 > dur:
+                    print(f"    장면 늘림 {dur:.1f} → {nd + lead + 0.6:.1f}초 (나레이션 {nd:.1f}초)")
+                    dur = nd + lead + 0.6
+                narr.append((t + lead, t + lead + nd, nw))
+                says.append((t + lead, t + lead + nd, it["narration"]))
+                busy.append((t + lead, t + lead + nd))
             try:
                 if "photos" in it:
                     still_part(collage([get(p) for p in it["photos"]], tones=tones), out, dur)
@@ -502,6 +515,8 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     mn = float(plan.get("music_under_nature", round(mv * 0.35, 3)))
     if not (mv * 0.15 <= mn <= mv * 0.45):
         raise RuntimeError(f"자연의 소리 때 음악({mn})은 평소({mv})의 15~45% 사이여야 함")
+    nr_spans = [(a, b) for a, b, _ in narr]
+    nr_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in nr_spans) or "0"
     sp_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in speech) or "0"
     na_on = "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in nature) or "0"
     if nature:
@@ -518,12 +533,18 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
         ambient, song, mixed = WORK / "ambient.wav", WORK / "song.wav", WORK / "mixed.wav"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-vn", "-af",      # ① 현장 소리를 한 줄로
              f"aresample=48000:async=1:first_pts=0,aformat=channel_layouts=stereo,apad,atrim=0:{total:.2f},"
-             f"volume='if({sp_on},{plan.get('voice_gain', 1.7)},if({na_on},{plan.get('nature_gain', 1.0)},{plan.get('ambient_gain', 0.45)}))':eval=frame", str(ambient)])
+             f"volume='if({nr_on},{float(plan.get('ambient_gain', 0.45)) * 0.5},if({sp_on},{plan.get('voice_gain', 1.7)},if({na_on},{plan.get('nature_gain', 1.0)},{plan.get('ambient_gain', 0.45)})))':eval=frame", str(ambient)])
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(music), "-vn", "-af",       # ② 음악은 처음부터 끝까지 통째로
              f"aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.2f},"
-             f"volume='min({duck_expr(speech, mv, ml)},{duck_expr(nature, mv, mn, 1.2)})':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), "-i", str(ambient), "-filter_complex",   # ③ 둘을 섞기
-             "[0:a][1:a]amix=inputs=2:normalize=0:duration=first:dropout_transition=0,"
+             f"volume='min({duck_expr(speech + nr_spans, mv, ml)},{duck_expr(nature, mv, mn, 1.2)})':eval=frame,afade=in:d=1.5,afade=out:st={max(total - mf, 0):.2f}:d={mf}", str(song)])
+        n_in, extra_in, chain = 2, [], ""
+        for k, (a, _, w) in enumerate(narr):          # 나레이션 목소리를 제 장면 시각에 놓기
+            extra_in += ["-i", str(w)]
+            chain += f"[{k + 2}:a]volume={plan.get('narration_gain', 1.0)},adelay={int(a * 1000)}:all=1[n{k}];"
+        labels = "".join(f"[n{k}]" for k in range(len(narr)))
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(song), "-i", str(ambient), *extra_in,
+             "-filter_complex", chain +                                                     # ③ 섞기
+             f"[0:a][1:a]{labels}amix=inputs={n_in + len(narr)}:normalize=0:duration=first:dropout_transition=0,"
              "alimiter=limit=0.95:level=false[a]", "-map", "[a]", str(mixed)])
         final = WORK / "final.mp4"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(mixed), "-filter_complex",
@@ -532,7 +553,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
              "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", str(final)])
         tail = [(max(total - mf, 0), total)]                 # 끝 페이드아웃은 일부러 작아지는 곳
-        ok, nbad, nrows = check_music(final, music, total, mv, parts_at, speech + nature + tail)
+        ok, nbad, nrows = check_music(final, music, total, mv, parts_at, speech + nature + nr_spans + tail)
         if not check_music(song, music, total, mv, [], tail, tol=0)[0]:   # 줄인 구간 포함, 음악 줄 자체가 한 칸도 안 끊기는지
             ok = False
         music_check.append({"시도": attempt, "통과": ok, "어긋난 칸": nbad, "전체 칸": nrows})

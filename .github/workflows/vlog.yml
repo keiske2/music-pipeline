@@ -45,7 +45,7 @@ jobs:
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fonts-dejavu-core
           pip install -q requests numpy pillow pillow-heif faster-whisper
       - name: 내레이션 목소리 엔진 (MeloTTS 한국어)
-        if: inputs.mode == 'voicetest' || inputs.mode == 'build'
+        if: inputs.mode == 'voicetest' || inputs.mode == 'build' || inputs.mode == 'story'
         run: |
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q git+https://github.com/myshell-ai/MeloTTS.git
