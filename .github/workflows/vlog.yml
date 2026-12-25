@@ -47,7 +47,7 @@ jobs:
       - name: 내레이션 목소리 엔진 (MeloTTS 한국어)
         if: inputs.mode == 'voicetest' || inputs.mode == 'build' || inputs.mode == 'story'
         run: |
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
           pip install -q git+https://github.com/myshell-ai/MeloTTS.git
           python -m unidic download
       - name: 실행
