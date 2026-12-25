@@ -427,7 +427,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                 from vlog_edit import tts
                 (WORK / "narr").mkdir(exist_ok=True)
                 nw = WORK / "narr" / f"{len(narr):03d}.wav"
-                nd = tts(it["narration"], nw, float(plan.get("narration_speed", 1.0)))
+                nd = tts(it["narration"], nw, float(plan.get("narration_speed", 1.0)), plan.get("narration_voice", ""))
                 lead = float(it.get("narration_at", 0.4))
                 if nd + lead + 0.6 > dur:
                     print(f"    장면 늘림 {dur:.1f} → {nd + lead + 0.6:.1f}초 (나레이션 {nd:.1f}초)")

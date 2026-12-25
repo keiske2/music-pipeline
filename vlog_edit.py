@@ -164,8 +164,41 @@ def cmd_analyze(name: str):
 _tts = None
 
 
-def tts(text: str, out: Path, speed: float = 1.05) -> float:
-    """MeloTTS 한국어 목소리로 읽어 wav 저장, 길이(초) 반환."""
+GTTS = "https://texttospeech.googleapis.com/v1"
+
+
+def google_voices(lang: str = "ko-KR", kind: str = "Chirp3-HD") -> list:
+    """구글 음성 목록에서 한국어 Chirp 3 HD 목소리 이름과 성별 (실제 목록을 받아 씀)."""
+    import requests
+    r = requests.get(f"{GTTS}/voices", params={"languageCode": lang},
+                     headers={"X-Goog-Api-Key": os.environ["GOOGLE_TTS_API_KEY"]}, timeout=60)
+    r.raise_for_status()
+    return sorted((v["name"], v.get("ssmlGender", "")) for v in r.json().get("voices", []) if kind in v["name"])
+
+
+def google_tts(text: str, out: Path, voice: str, speed: float = 1.0) -> float:
+    """구글 Chirp 3 HD 목소리로 읽어 wav 저장, 길이(초) 반환."""
+    import base64
+    import requests
+    body = {"input": {"text": text}, "voice": {"languageCode": voice[:5], "name": voice},
+            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 48000, "speakingRate": speed}}
+    r = requests.post(f"{GTTS}/text:synthesize", json=body,
+                      headers={"X-Goog-Api-Key": os.environ["GOOGLE_TTS_API_KEY"]}, timeout=120)
+    if r.status_code != 200:
+        raise RuntimeError(f"구글 음성 실패 {r.status_code}: {r.text[:300]}")
+    raw = out.with_suffix(".raw.wav")
+    raw.write_bytes(base64.b64decode(r.json()["audioContent"]))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw),
+         "-af", "highpass=f=70,loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=stereo", str(out)])
+    raw.unlink(missing_ok=True)
+    return float(probe(out)["format"]["duration"])
+
+
+def tts(text: str, out: Path, speed: float = 1.05, voice: str = "") -> float:
+    """나레이션 읽기. voice 가 'ko-KR-Chirp3-HD-…' 면 구글, 비어 있으면 무료 MeloTTS. wav 저장, 길이(초) 반환."""
+    voice = voice or os.environ.get("NARRATION_VOICE", "")
+    if voice:
+        return google_tts(text, out, voice, speed)
     global _tts
     from melo.api import TTS
     if _tts is None:
@@ -235,6 +268,17 @@ def cmd_voicetest():
     sample = ROOT / "prompts" / "voice_sample.txt"          # 시험할 문장 (없으면 기본 문장)
     text = sample.read_text(encoding="utf-8").strip() if sample.exists() else \
         "안녕하세요. 오늘은 칠레 북부, 안토파가스타에서 아타카마 거인을 지나 이키케까지 달려 보겠습니다."
+    if os.environ.get("GOOGLE_TTS_API_KEY"):             # 구글 열쇠가 있으면 한국어 고급 목소리들을 하나씩 들어볼 수 있게
+        voices = google_voices()
+        print(f"구글 한국어 Chirp 3 HD 목소리 {len(voices)}개: " + ", ".join(f"{n}({g})" for n, g in voices))
+        pick = [v for v in voices if v[1] == "FEMALE"][:3] + [v for v in voices if v[1] == "MALE"][:3]
+        for name, g in pick:
+            wav = out / f"{name}.wav"
+            d = google_tts(text, wav, name)
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "128k", str(out / f"{name}_{g}.mp3")])
+            wav.unlink()
+            print(f"  {name} ({g}): {d:.1f}초")
+        return
     wav = out / "voice.wav"
     dur = tts(text, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "128k", str(out / "voice.mp3")])
