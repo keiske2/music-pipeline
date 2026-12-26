@@ -1,0 +1,518 @@
+[
+ {
+  "name": "IMG_6158.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:25:52.234Z",
+  "size_mb": 34.3,
+  "duration": 14.665,
+  "has_audio": true,
+  "gps": [
+   -53.1626,
+   -70.9102
+  ],
+  "time": "2026-11-17T13:46:11-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6158.MOV.jpg"
+ },
+ {
+  "name": "IMG_6174.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:26:03.790Z",
+  "size_mb": 2.8,
+  "duration": 1.951667,
+  "has_audio": true,
+  "gps": [
+   -53.7853,
+   -70.9753
+  ],
+  "time": "2026-11-17T19:49:57-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6174.MOV.jpg"
+ },
+ {
+  "name": "IMG_6158.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:44:20.320Z",
+  "size_mb": 34.3,
+  "duration": 14.665,
+  "has_audio": true,
+  "gps": [
+   -53.1626,
+   -70.9102
+  ],
+  "time": "2026-11-17T13:46:11-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6158.MOV.jpg"
+ },
+ {
+  "name": "IMG_6174.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:44:31.044Z",
+  "size_mb": 2.8,
+  "duration": 1.951667,
+  "has_audio": true,
+  "gps": [
+   -53.7853,
+   -70.9753
+  ],
+  "time": "2026-11-17T19:49:57-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6174.MOV.jpg"
+ },
+ {
+  "name": "IMG_6164.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:46:11.136Z",
+  "size_mb": 71.5,
+  "duration": 31.505,
+  "has_audio": true,
+  "gps": [
+   -53.7443,
+   -70.9692
+  ],
+  "time": "2026-11-17T18:01:11-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6164.MOV.jpg"
+ },
+ {
+  "name": "IMG_6160.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:46:34.296Z",
+  "size_mb": 81.8,
+  "duration": 36.948333,
+  "has_audio": true,
+  "gps": [
+   -53.45,
+   -70.9742
+  ],
+  "time": "2026-11-17T16:41:02-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6160.MOV.jpg"
+ },
+ {
+  "name": "IMG_6153.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:46:36.921Z",
+  "size_mb": 83.6,
+  "duration": 38.72,
+  "has_audio": true,
+  "gps": [
+   -33.4553,
+   -70.6919
+  ],
+  "time": "2026-11-16T21:40:28-0300",
+  "place": "Santiago, Región Metropolitana de Santiago",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6153.MOV.jpg"
+ },
+ {
+  "name": "IMG_6162.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:46:52.176Z",
+  "size_mb": 87.3,
+  "duration": 51.7,
+  "has_audio": true,
+  "gps": [
+   -53.7422,
+   -70.9702
+  ],
+  "time": "2026-11-17T17:53:27-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6162.MOV.jpg"
+ },
+ {
+  "name": "IMG_6176.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:47:03.435Z",
+  "size_mb": 53.0,
+  "duration": 29.12,
+  "has_audio": true,
+  "gps": [
+   -53.7852,
+   -70.9753
+  ],
+  "time": "2026-11-17T19:50:12-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6176.MOV.jpg"
+ },
+ {
+  "name": "IMG_6155.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:47:23.205Z",
+  "size_mb": 104.7,
+  "duration": 53.846667,
+  "has_audio": true,
+  "gps": [
+   -53.0052,
+   -70.8432
+  ],
+  "time": "2026-11-17T12:04:57-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6155.MOV.jpg"
+ },
+ {
+  "name": "IMG_6192.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:47:23.786Z",
+  "size_mb": 30.7,
+  "duration": 36.781667,
+  "has_audio": true,
+  "gps": [
+   -53.7155,
+   -70.9665
+  ],
+  "time": "2026-11-17T22:03:21-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6192.MOV.jpg"
+ },
+ {
+  "name": "IMG_6171.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:47:33.036Z",
+  "size_mb": 111.0,
+  "duration": 38.343333,
+  "has_audio": true,
+  "gps": [
+   -53.7458,
+   -70.9705
+  ],
+  "time": "2026-11-17T18:05:31-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6171.MOV.jpg"
+ },
+ {
+  "name": "IMG_6156.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:47:48.371Z",
+  "size_mb": 128.2,
+  "duration": 63.595,
+  "has_audio": true,
+  "gps": [
+   -53.1628,
+   -70.9084
+  ],
+  "time": "2026-11-17T13:33:01-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6156.MOV.jpg"
+ },
+ {
+  "name": "IMG_6163.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:49:56.479Z",
+  "size_mb": 276.9,
+  "duration": 124.841667,
+  "has_audio": true,
+  "gps": [
+   -53.7426,
+   -70.9701
+  ],
+  "time": "2026-11-17T17:56:04-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6163.MOV.jpg"
+ },
+ {
+  "name": "IMG_6173.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-12T02:53:58.983Z",
+  "size_mb": 552.2,
+  "duration": 209.395,
+  "has_audio": true,
+  "gps": [
+   -53.7823,
+   -70.9743
+  ],
+  "time": "2026-11-17T19:42:44-0300",
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6173.MOV.jpg"
+ },
+ {
+  "name": "Hasta el Último Faro.mp3",
+  "kind": "audio",
+  "subfolder": "",
+  "created": "2026-12-12T12:49:03.120Z",
+  "size_mb": 8.3,
+  "thumb": ""
+ },
+ {
+  "name": "IMG_6157.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:00.160Z",
+  "size_mb": 3.4,
+  "time": "2026:11:17 13:35:10",
+  "gps": [
+   -53.162838888888885,
+   -70.90740833333334
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6157.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6159.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:05:56.991Z",
+  "size_mb": 1.8,
+  "time": "2026:11:17 15:16:08",
+  "gps": [
+   -53.16372222222222,
+   -70.91005000000001
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6159.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6167.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:01.736Z",
+  "size_mb": 4.9,
+  "time": "2026:11:17 18:03:54",
+  "gps": [
+   -53.745125,
+   -70.97038333333333
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6167.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6169.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:00.960Z",
+  "size_mb": 4.9,
+  "time": "2026:11:17 18:03:58",
+  "gps": [
+   -53.745133333333335,
+   -70.97039166666667
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6169.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6170.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:05:58.568Z",
+  "size_mb": 2.4,
+  "time": "2026:11:17 18:04:09",
+  "gps": [
+   -53.745155555555556,
+   -70.97044444444445
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6170.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6172.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:05:57.609Z",
+  "size_mb": 2.7,
+  "time": "2026:11:17 19:37:46",
+  "gps": [
+   -53.781638888888885,
+   -70.97439444444444
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6172.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6177.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:05:56.253Z",
+  "size_mb": 1.3,
+  "time": "2026:11:17 19:52:58",
+  "gps": [
+   -53.78511388888889,
+   -70.97457222222222
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6177.HEIC.jpg"
+ },
+ {
+  "name": "output.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:00.067Z",
+  "size_mb": 3.4,
+  "time": "2026:11:17 19:53:35",
+  "gps": [
+   -53.785075,
+   -70.97454166666667
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/output.JPG.jpg"
+ },
+ {
+  "name": "IMG_6181.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:05:58.407Z",
+  "size_mb": 2.7,
+  "time": "2026:11:17 19:58:04",
+  "gps": [
+   -53.78498888888889,
+   -70.97530277777778
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6181.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6183.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:05:55.588Z",
+  "size_mb": 1.3,
+  "time": "2026:11:17 19:58:27",
+  "gps": [
+   -53.78500833333333,
+   -70.97537222222222
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6183.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6185.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:05.175Z",
+  "size_mb": 5.7,
+  "time": "2026:11:17 19:58:40",
+  "gps": [
+   -53.78502777777778,
+   -70.97531944444445
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6185.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6190.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:03.478Z",
+  "size_mb": 3.3,
+  "time": "2026:11:17 20:08:05",
+  "gps": [
+   -53.781641666666665,
+   -70.97436388888889
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6190.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6191.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:01.879Z",
+  "size_mb": 1.4,
+  "time": "2026:11:17 21:48:34",
+  "gps": [
+   -53.74238611111111,
+   -70.97007777777777
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6191.HEIC.jpg"
+ },
+ {
+  "name": "504d211f-77f0-49a2-8aae-0931591b3533.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:04.522Z",
+  "size_mb": 0.3,
+  "time": "2026:11:17 22:14:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/504d211f-77f0-49a2-8aae-0931591b3533.JPG.jpg"
+ },
+ {
+  "name": "ca1c819c-9adc-41ba-ab1b-069d457ede5e.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:04.675Z",
+  "size_mb": 0.3,
+  "time": "2026:11:17 22:14:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/ca1c819c-9adc-41ba-ab1b-069d457ede5e.JPG.jpg"
+ },
+ {
+  "name": "d885e1e0-b692-455a-a7d3-d758354df18b.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:04.615Z",
+  "size_mb": 0.3,
+  "time": "2026:11:17 22:14:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/d885e1e0-b692-455a-a7d3-d758354df18b.JPG.jpg"
+ },
+ {
+  "name": "ef91640a-c3a3-4b46-94f9-41afc6e9d98d.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:02.717Z",
+  "size_mb": 0.3,
+  "time": "2026:11:17 22:14:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/ef91640a-c3a3-4b46-94f9-41afc6e9d98d.JPG.jpg"
+ },
+ {
+  "name": "8639e06f-1100-4bfd-84a6-5893da169a55.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:02.195Z",
+  "size_mb": 0.4,
+  "time": "2026:11:17 22:14:26",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/8639e06f-1100-4bfd-84a6-5893da169a55.JPG.jpg"
+ },
+ {
+  "name": "024638c7-7bdf-40e2-b76a-83b9ff0b5b0b.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:07.579Z",
+  "size_mb": 2.1,
+  "time": "2026:11:17 22:14:27",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/024638c7-7bdf-40e2-b76a-83b9ff0b5b0b.jpg.jpg"
+ },
+ {
+  "name": "e0c3efbc-78b1-4f4a-abe0-89047b0895a8.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:05.982Z",
+  "size_mb": 2.3,
+  "time": "2026:11:17 22:14:27",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/e0c3efbc-78b1-4f4a-abe0-89047b0895a8.jpg.jpg"
+ },
+ {
+  "name": "ef96138b-6ba2-4d4f-8774-6095bd833740.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:01.324Z",
+  "size_mb": 0.2,
+  "time": "2026:11:17 22:14:27",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/ef96138b-6ba2-4d4f-8774-6095bd833740.JPG.jpg"
+ },
+ {
+  "name": "IMG_6204.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-12T02:06:11.374Z",
+  "size_mb": 3.7,
+  "time": "2026:11:18 11:51:50",
+  "gps": [
+   -52.987255555555556,
+   -70.81283611111111
+  ],
+  "place": "Punta Arenas, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/Patagonia_día1/thumbs/IMG_6204.HEIC.jpg"
+ }
+]
