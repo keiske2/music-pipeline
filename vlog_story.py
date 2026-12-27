@@ -137,6 +137,102 @@ def clips_part(clips: list, out: Path, dur: float, punch: bool = False):
          "-t", f"{dur:.2f}", *ENC, str(out)])
 
 
+def shown_size(src: Path) -> tuple:
+    """화면에 보이는 가로·세로 (세로로 찍은 영상의 회전 정보 반영)."""
+    v = next(x for x in probe(src)["streams"] if x["codec_type"] == "video")
+    w0, h0 = int(v["width"]), int(v["height"])
+    if any(abs(int(d.get("rotation", 0))) % 180 == 90 for d in v.get("side_data_list", [])):
+        w0, h0 = h0, w0
+    return w0, h0
+
+
+def split_part(photos: list, src: Path, out: Path, start: float, dur: float, tones: dict | None = None,
+               each: float = 3.0, cross: float = 0.6):
+    """왼쪽: 사진이 each초마다 스르르 바뀜 / 오른쪽: 세로 영상이 계속 재생. 사진도 영상도 자르지 않는다."""
+    from PIL import Image, ImageOps
+    gap = 24
+    w0, h0 = shown_size(src)
+    k = min((W * 0.5) / w0, H / h0)
+    vw, vh = round(w0 * k / 2) * 2, round(h0 * k / 2) * 2
+    room = W - vw - gap * 3                                          # 사진이 쓸 수 있는 폭
+    fit = []
+    for p in photos:
+        im = open_image(p)
+        if p.name in (tones or {}):
+            im = tone(im, tones[p.name])
+        fit.append(ImageOps.contain(im, (room, H), Image.LANCZOS))
+    pw = max(im.width for im in fit) // 2 * 2
+    x0 = (W - pw - gap - vw) // 2 // 2 * 2                           # 사진+영상 묶음을 가운데로
+    n = min(len(fit), max(1, int((dur + 0.5) // each)))              # 한 장이 each초보다 짧아지지 않게
+    if n < len(fit):
+        print(f"    ⚠️ 장면이 짧아 사진 {len(fit)}장 중 {n}장만 사용")
+    step = dur / n
+    ins, vf = [], ""
+    for i, im in enumerate(fit[:n]):
+        card = Image.new("RGB", (pw, H), "black")
+        card.paste(im, ((pw - im.width) // 2, (H - im.height) // 2))
+        jpg = out.with_name(f"{out.stem}_{i}.jpg")
+        card.save(jpg, quality=95)
+        ins += ["-loop", "1", "-framerate", str(FPS), "-t", f"{step + cross:.3f}", "-i", str(jpg)]
+        vf += f"[{i}:v]fps={FPS},format=yuv420p,setsar=1,settb=AVTB[p{i}];"
+    last = "p0"
+    for i in range(1, n):
+        vf += f"[{last}][p{i}]xfade=transition=fade:duration={cross}:offset={step * i:.3f}[q{i}];"
+        last = f"q{i}"
+    ins += ["-ss", f"{start:.2f}", "-t", f"{dur:.2f}", "-i", str(src)]
+    vf += (f"[{n}:v]scale={vw}:{vh},setsar=1,fps={FPS},format=yuv420p,tpad=stop_mode=clone:stop_duration=2[r];"
+           f"color=black:s={W}x{H}:r={FPS}:d={dur:.2f}[b];[b][{last}]overlay={x0}:0:eof_action=repeat[b1];"
+           f"[b1][r]overlay={x0 + pw + gap}:{(H - vh) // 2}:eof_action=repeat,"
+           f"fade=in:d=0.35,fade=out:st={dur - 0.35:.2f}:d=0.35,format=yuv420p,setsar=1[v];")
+    if any(x["codec_type"] == "audio" for x in probe(src)["streams"]):
+        vf += (f"[{n}:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=130,afftdn=nr=12:nf=-35,"
+               f"afade=in:d=0.25,afade=out:st={dur - 0.25:.2f}:d=0.25,apad[a]")
+    else:
+        vf += "anullsrc=r=48000:cl=stereo[a]"
+    run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", vf, "-map", "[v]", "-map", "[a]",
+         "-t", f"{dur:.2f}", *ENC, str(out)])
+    for i in range(n):
+        out.with_name(f"{out.stem}_{i}.jpg").unlink(missing_ok=True)
+
+
+def say_chunks(text: str, a: float, b: float, size: int = 38) -> list:
+    """긴 나레이션 자막을 문장 단위로 나눠 목소리 흐름에 맞춰 차례로 띄운다(글자 수 비율로 시간 배분)."""
+    import re
+    out = []
+    for x in re.findall(r"[^.?!…]+[.?!…]*\s*", text) or [text]:
+        x = x.strip()
+        if out and len(out[-1]) + len(x) < size:
+            out[-1] += " " + x
+        elif x:
+            out.append(x)
+    total, t, res = sum(len(x) + 4 for x in out), a, []
+    for x in out:
+        d = (b - a) * (len(x) + 4) / total
+        res.append((t, t + d, x))
+        t += d
+    return res
+
+
+def fit_items(items: list, needs: list, target: float) -> list:
+    """장면 길이 합을 target에 맞춘다. 나레이션보다 짧아지지 않고, 장면의 max(쓸 수 있는 영상 길이)를 넘지 않게."""
+    lo = [max(n, float(it.get("min", 3.5))) for it, n in zip(items, needs)]
+    hi = [max(float(it.get("max", 1e9 if "photos" in it else float(it["dur"]) * 1.4)), l) for it, l in zip(items, lo)]
+    d = [min(max(float(it["dur"]), l), h) for it, l, h in zip(items, lo, hi)]
+    for _ in range(60):
+        diff = target - sum(d)
+        if abs(diff) < 0.02:
+            break
+        room = [(h - x if diff > 0 else x - l) for x, l, h in zip(d, lo, hi)]
+        room = [min(r, x * 0.25) for r, x in zip(room, d)]              # 한 장면만 길어지지 않게 고르게
+        if sum(room) < 0.01:
+            break
+        k = min(1.0, abs(diff) / sum(room))
+        d = [x + (r * k if diff > 0 else -r * k) for x, r in zip(d, room)]
+    if abs(target - sum(d)) > 3:
+        raise RuntimeError(f"장면 길이를 노래에 맞출 수 없음: 필요 {target:.1f}초, 가능 {sum(lo):.1f}초 이상 / 지금 {sum(d):.1f}초")
+    return [round(x, 2) for x in d]
+
+
 def tone(im, amount: float):
     """빛·색만 자연스럽게 보정(어두운 곳 밝게, 색 조금 선명하게). 얼굴·몸 모양은 바꾸지 않는다."""
     from PIL import ImageEnhance
@@ -415,6 +511,22 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     if body and splits / len(body) > float(plan.get("max_split_ratio", 0.25)):
         raise RuntimeError(f"나눈 화면이 너무 많음: {splits}/{len(body)} — 대부분은 한 화면에 하나만")
 
+    # 나레이션을 먼저 모두 읽어 길이를 알고, 장면 길이를 노래 길이에 맞춘다 (fit_to_music = 노래보다 몇 초 먼저 끝낼지)
+    voices = {}
+    for k, it in enumerate(body):
+        if it.get("narration"):
+            from vlog_edit import tts
+            (WORK / "narr").mkdir(exist_ok=True)
+            nw = WORK / "narr" / f"{k:03d}.wav"
+            nd = tts(it["narration"], nw, float(plan.get("narration_speed", 1.0)), plan.get("narration_voice", ""))
+            voices[id(it)] = (nw, nd)
+            print(f"  나레이션 {nd:4.1f}초: {it['narration'][:40]}")
+    if plan.get("fit_to_music") is not None:
+        needs = [voices[id(it)][1] + float(it.get("narration_at", 0.4)) + 0.6 if id(it) in voices else 0 for it in body]
+        goal = float(probe(music)["format"]["duration"]) - float(plan["fit_to_music"]) - intro_end
+        for it, x in zip(body, fit_items(body, needs, goal)):
+            it["dur"] = x
+
     # 2) 장별 장면
     for sec in plan["sections"]:
         s0 = t
@@ -424,19 +536,23 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             out = WORK / "parts" / f"{n:04d}.mp4"
             dur = float(it["dur"])
             if it.get("narration"):                   # 이 장면에서 읽을 나레이션 → 목소리 길이에 맞춰 장면을 늘림
-                from vlog_edit import tts
-                (WORK / "narr").mkdir(exist_ok=True)
-                nw = WORK / "narr" / f"{len(narr):03d}.wav"
-                nd = tts(it["narration"], nw, float(plan.get("narration_speed", 1.0)), plan.get("narration_voice", ""))
+                nw, nd = voices[id(it)]
                 lead = float(it.get("narration_at", 0.4))
-                if nd + lead + 0.6 > dur:
+                if nd + lead + 0.6 > dur + 0.02:
                     print(f"    장면 늘림 {dur:.1f} → {nd + lead + 0.6:.1f}초 (나레이션 {nd:.1f}초)")
                     dur = nd + lead + 0.6
                 narr.append((t + lead, t + lead + nd, nw))
-                says.append((t + lead, t + lead + nd, it["narration"]))
+                says += say_chunks(it["narration"], t + lead, t + lead + nd)
                 busy.append((t + lead, t + lead + nd))
+            if it.get("caption"):                     # 이 장면의 장소·시간 자막 (오른쪽 위)
+                story.append((t + 0.4, t + min(dur - 0.3, float(plan.get("story_sec", 6.5))), f"{sec['chapter']}\n{it['caption']}"))
             try:
-                if "photos" in it:
+                if "side" in it:                      # 왼쪽 사진(3초마다 바뀜) + 오른쪽 세로 영상
+                    split_part([get(p) for p in it["side"]], get(it["file"]), out, float(it.get("start", 0)), dur,
+                               tones, float(plan.get("side_sec", 3.0)))
+                    for p in [*it["side"], it["file"]]:
+                        drop(p)
+                elif "photos" in it:
                     still_part(collage([get(p) for p in it["photos"]], tones=tones), out, dur)
                     for p in it["photos"]:
                         drop(p)
@@ -505,6 +621,8 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
         raise RuntimeError(f"영상 길이({total:.1f})가 음악 길이({music_len:.1f})보다 0~10초 짧아야 함")
     ass = WORK / "subs.ass"
     lyr = [tuple(x) for x in plan.get("lyrics", [])]
+    if narr:                                          # 나레이션 자막이 뜰 때는 가사 자막을 쉬게 해서 글이 겹치지 않게
+        lyr = [x for x in lyr if not any(x[0] < b + 0.2 and x[1] > a - 0.2 for a, b, _ in narr)]
     write_ass(ass, lowers, story, says, lyr, bool(plan.get("topright")))
 
     # 3) 소리: 음악은 쭉 잔잔하게, 내 말이 나올 때만 부드럽게 조금 낮춤. 현장 소리는 말할 때만 크게
@@ -528,7 +646,7 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     # 노래 끊김 검수: 끊기면 소리를 처음부터 다시 만들어 최대 3번 시도. 3번 다 끊겨도 올리고 결과를 기록한다.
     music_check = []
     for attempt in range(1, 4):
-        for f in WORK.glob("*.wav"):
+        for f in WORK.glob("*.wav"):                  # (나레이션은 narr 폴더에 있어 지워지지 않음)
             f.unlink()
         ambient, song, mixed = WORK / "ambient.wav", WORK / "song.wav", WORK / "mixed.wav"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-vn", "-af",      # ① 현장 소리를 한 줄로

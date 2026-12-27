@@ -1,0 +1,511 @@
+{
+ "music": "Hielo_que_Navega.mp3",
+ "music_full": true,
+ "fit_to_music": 3.5,
+ "music_volume": 0.6,
+ "music_under_speech": 0.18,
+ "music_fade": 3,
+ "end_fade": 3.5,
+ "voice_gain": 1.0,
+ "ambient_gain": 0.12,
+ "auto_voice": false,
+ "topright": true,
+ "story_sec": 6.5,
+ "side_sec": 3.0,
+ "max_split_ratio": 0.25,
+ "narration_voice": "ko-KR-Chirp3-HD-Algieba",
+ "narration_speed": 1.0,
+ "narration_gain": 1.0,
+ "youtube_title": "빙하 보러 갔다가 길을 잃었다 | 그레이 호수 빙하 · 라구나 아술 차박 · 토레스 델 파이네 | 칠레 파타고니아 여행 Vlog",
+ "youtube_description": "보트가 만석이라 걸어서 보러 간 그레이 호수의 푸른 얼음 조각.\n호수 앞에서 차박을 하고, 다음 날엔 길을 잘못 들어 세 시간 넘게 걸었습니다.\n그런데 그 길의 풍경이 더 좋았어요.\n\nTorres del Paine, Chile: Cerro Castillo → Lago Grey → Río Paine → Laguna Azul.\n\n🎙 이야기는 AI 목소리로 읽었습니다.\n🎵 Hielo que Navega (떠다니는 얼음) — 잔잔한 라틴 어쿠스틱 팝.",
+ "hashtags": "#칠레여행 #파타고니아 #토레스델파이네 #빙하 #그레이호수 #차박 #여행브이로그 #Chile #Patagonia #TorresDelPaine #LagoGrey #LagunaAzul #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "파타고니아",
+  "토레스 델 파이네",
+  "빙하",
+  "그레이 호수",
+  "라구나 아술",
+  "차박",
+  "남미 여행",
+  "여행 브이로그",
+  "Torres del Paine",
+  "Patagonia",
+  "Lago Grey",
+  "Glaciar Grey",
+  "Laguna Azul",
+  "Chile travel"
+ ],
+ "intro": {
+  "title": "떠다니는 빙하, 잘못 든 길",
+  "subtitle": "Torres del Paine, Chile",
+  "collage_sec": 3.9,
+  "cuts": [
+   {
+    "file": "edcd1bac-4591-452c-8eb4-da02697147ca.mov",
+    "start": 95,
+    "dur": 0.9
+   },
+   {
+    "file": "848e26b6-842e-43be-ad94-7d6817b383d6.jpg",
+    "start": 0,
+    "dur": 0.9
+   },
+   {
+    "file": "ce536f6d-dc45-4381-a2b2-4645c5426378.MP4",
+    "start": 62.5,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6530.HEIC",
+    "start": 0,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6626.MOV",
+    "start": 87.5,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_4100.HEIC",
+    "start": 0,
+    "dur": 0.9
+   },
+   {
+    "file": "dccd2928-bdce-44f1-9d24-6f58b843dbc1.MP4",
+    "start": 7.6,
+    "dur": 0.9
+   }
+  ],
+  "collage": [
+   "025cedfe-ce17-4143-838d-babd84e6f2ae.jpg",
+   "043872fd-b361-45ac-9c26-0d1d015f545e.jpg",
+   "IMG_4097.HEIC",
+   "IMG_4107.HEIC",
+   "IMG_4122.HEIC",
+   "a00cc883-2ae4-49d3-9c14-ef861b7a14e5.jpg",
+   "624bc0b7-4159-4581-a763-d31a28ba9452.jpg",
+   "IMG_6629.HEIC"
+  ]
+ },
+ "tone": {
+  "6142e773-51e7-43c5-ae1a-e5a23f8ce344.jpg": 0.15,
+  "df9176d9-78e1-4af3-8439-76e53d3284c8.jpg": 0.12,
+  "79dffb7e-d645-49ab-92c3-2a26aa03966c.jpg": 0.06
+ },
+ "sections": [
+  {
+   "chapter": "빙하 보러 가는 길",
+   "items": [
+    {
+     "clips": [
+      [
+       "IMG_6445.MOV",
+       3
+      ],
+      [
+       "21417e30-41d5-451d-8f70-7d0c42cbd017.MP4",
+       26.5
+      ]
+     ],
+     "max": 10,
+     "dur": 6.5,
+     "narration": "자, 드디어 빙하 보러 간다! 근데 가는 길부터 난리야. 저기 봐봐, 타조처럼 생긴 애들이 막 걸어 다녀.",
+     "caption": "11월 19일, 들판의 냔두(Ñandú)와\n언덕의 과나코(Guanaco)"
+    },
+    {
+     "clips": [
+      [
+       "IMG_6446.MOV",
+       0
+      ],
+      [
+       "IMG_6446.MOV",
+       8.0
+      ]
+     ],
+     "max": 7.65,
+     "dur": 5.5,
+     "narration": "가게에 들어갔더니… 소파 위에 새끼 양이 있네? 아니, 네가 왜 거기 있어.",
+     "caption": "세로 카스티요(Cerro Castillo)의 새끼 양"
+    }
+   ]
+  },
+  {
+   "chapter": "그레이 호수",
+   "items": [
+    {
+     "file": "f0c4f934-a935-4952-9054-a781d07333e1.MP4",
+     "start": 11.5,
+     "max": 31.85,
+     "dur": 6,
+     "narration": "다음 날. 숲길을 지나서 호수로 들어가는데, 공기부터 달라. 진짜.",
+     "caption": "11월 20일, 그레이 호수(Lago Grey) 가는 숲길"
+    },
+    {
+     "file": "cc53f42d-4c3b-491e-924e-60e9e35a2440.MP4",
+     "start": 0,
+     "max": 10.75,
+     "dur": 6,
+     "narration": "근데 보트가 예약제였던 거지. 자리가 다 찼대. 아… 진짜 아쉽더라.",
+     "caption": "호숫가의 넓은 자갈밭"
+    },
+    {
+     "file": "edcd1bac-4591-452c-8eb4-da02697147ca.mov",
+     "start": 83.6,
+     "max": 7.6,
+     "dur": 7,
+     "narration": "그래서 그냥 걸어서 보러 가기로 했어. 길 끝까지 가 보자, 하고 갔는데…"
+    },
+    {
+     "file": "edcd1bac-4591-452c-8eb4-da02697147ca.mov",
+     "start": 92.8,
+     "max": 8.95,
+     "dur": 7,
+     "narration": "와, 저기 봐봐. 빙하 조각이 둥둥 떠다녀."
+    },
+    {
+     "side": [
+      "1b8815e8-fb8a-47af-9751-e8999e4e3607.jpg",
+      "dcf87c57-ea22-4619-873c-037d58add342.jpg",
+      "79dffb7e-d645-49ab-92c3-2a26aa03966c.jpg"
+     ],
+     "file": "cd5ab6fc-e004-41d2-a002-99cf0530c6bb.mov",
+     "start": 11.2,
+     "max": 12.5,
+     "dur": 9,
+     "narration": "색깔 봐. 파란색이 말이 안 돼. 겁나 멋있다, 진짜.",
+     "caption": "호수에 떠 있는 푸른 얼음"
+    },
+    {
+     "side": [
+      "7945a49f-6737-4654-a4f3-201910c000d9.jpg",
+      "74191a0c-6bd1-4dd0-bd17-ee72b490e17f.jpg"
+     ],
+     "file": "cd5ab6fc-e004-41d2-a002-99cf0530c6bb.mov",
+     "start": 28.4,
+     "max": 9.6,
+     "dur": 7,
+     "narration": "저 뒤에 하얀 게 그레이 빙하야. 저 큰 얼음에서 떨어져 나온 거지.",
+     "caption": "그레이 빙하(Glaciar Grey)"
+    },
+    {
+     "photos": [
+      "6142e773-51e7-43c5-ae1a-e5a23f8ce344.jpg"
+     ],
+     "max": 8,
+     "dur": 5,
+     "narration": "근데 완전 추웠어. 바람 때문에 이렇게 꽁꽁 싸맸다니까."
+    },
+    {
+     "photos": [
+      "df9176d9-78e1-4af3-8439-76e53d3284c8.jpg"
+     ],
+     "max": 5,
+     "dur": 3.6
+    }
+   ]
+  },
+  {
+   "chapter": "더 안쪽으로",
+   "items": [
+    {
+     "side": [
+      "IMG_4092.HEIC",
+      "IMG_4095.HEIC",
+      "IMG_4098.HEIC"
+     ],
+     "file": "IMG_6529.MOV",
+     "start": 9.5,
+     "max": 14,
+     "dur": 9,
+     "narration": "다음 날은 더 안쪽으로. 가다가 과나코를 또 만났는데, 도망도 안 가. 그냥 쳐다봐.",
+     "caption": "11월 21일 낮 12시 24분, 길가의 과나코"
+    },
+    {
+     "file": "IMG_4103.MOV",
+     "start": 28.6,
+     "max": 9.0,
+     "dur": 8.6,
+     "narration": "그러다가 갑자기… 세 개의 탑이 딱! 와, 이건 좀 반칙이지.",
+     "caption": "언덕 너머로 나타난 세 개의 탑"
+    },
+    {
+     "file": "IMG_4111.MOV",
+     "start": 0,
+     "max": 9,
+     "dur": 5,
+     "caption": "파이네강(Río Paine)을 따라"
+    },
+    {
+     "file": "IMG_4129 (1).MOV",
+     "start": 9.8,
+     "max": 9.2,
+     "dur": 8,
+     "narration": "저녁엔 호수 앞에 차를 세웠어. 오늘 밤은 차박! 대충 뭐 좀 먹고… 별거 없는데, 그게 또 좋더라.",
+     "caption": "오후 5시 30분, 라구나 아술(Laguna Azul)"
+    }
+   ]
+  },
+  {
+   "chapter": "길을 잘못 든 날",
+   "items": [
+    {
+     "photos": [
+      "IMG_6619.HEIC"
+     ],
+     "max": 8,
+     "dur": 5.5,
+     "narration": "아침에 눈을 떴더니, 이런 게 보이는 거야.",
+     "caption": "11월 22일 오전 8시 48분"
+    },
+    {
+     "clips": [
+      [
+       "IMG_6622.MOV",
+       0.3
+      ],
+      [
+       "IMG_6622.MOV",
+       44
+      ]
+     ],
+     "max": 10,
+     "dur": 7,
+     "narration": "그리고 산길로 들어갔어. 처음엔 신났지. 숲도 좋고, 공기도 좋고.",
+     "caption": "오전 11시 3분, 숲길로"
+    },
+    {
+     "clips": [
+      [
+       "IMG_6623.MOV",
+       5
+      ],
+      [
+       "IMG_6624.MOV",
+       15
+      ]
+     ],
+     "max": 8.75,
+     "dur": 7,
+     "narration": "근데 걸어도 걸어도 끝이 없어. 세 시간 넘게 걸었는데 뭔가 이상한 거야.",
+     "caption": "낮 12시 13분, 아직도 걷는 중"
+    },
+    {
+     "side": [
+      "IMG_6628.HEIC",
+      "IMG_6630.HEIC",
+      "IMG_6632.HEIC"
+     ],
+     "file": "IMG_6626.MOV",
+     "start": 62,
+     "max": 20,
+     "dur": 12,
+     "narration": "지나가던 사람들이 그러더라고. 여기는 며칠씩 캠핑하면서 도는 코스라고. 전체가 사십 킬로래. 그러니까… 길을 잘못 든 거야.",
+     "caption": "오후 1시 47분, 산 위에서 본 강"
+    },
+    {
+     "side": [
+      "IMG_6631.HEIC",
+      "IMG_6633.HEIC"
+     ],
+     "file": "IMG_6634.MOV",
+     "start": 37.6,
+     "max": 11,
+     "dur": 8,
+     "narration": "아, 처음엔 진짜 화났지. 근데 웃긴 게 뭔지 알아? 풍경이 엄청 더 좋더라."
+    },
+    {
+     "side": [
+      "IMG_6635.HEIC",
+      "IMG_6638.HEIC"
+     ],
+     "file": "IMG_6637.MOV",
+     "start": 3.5,
+     "max": 16,
+     "dur": 9,
+     "narration": "떠다니는 빙하도, 잘못 든 길도. 지나고 보니까 다 오길 잘했어.",
+     "caption": "오후 3시 30분, 돌아가는 길"
+    },
+    {
+     "photos": [
+      "IMG_6627.HEIC"
+     ],
+     "max": 9.5,
+     "dur": 8,
+     "narration": "길을 잃는 것도 여행이니까. 자, 다음엔 또 어디로 가 볼까?"
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  [
+   13.5,
+   14.989999999999998,
+   "Mmm... hielo que navega",
+   "음… 떠다니는 얼음"
+  ],
+  [
+   15.04,
+   22.1,
+   "Salimos temprano, el frío en la cara",
+   "아침 일찍 나섰어, 얼굴에 닿는 찬 바람"
+  ],
+  [
+   22.22,
+   26.31,
+   "El mapa en la mano, la ruta callada",
+   "손에는 지도, 조용한 길"
+  ],
+  [
+   26.36,
+   31.2,
+   "El barco lleno, no quedaba lugar",
+   "배는 꽉 차서 자리가 없었고"
+  ],
+  [
+   31.88,
+   36.04,
+   "Nos fuimos a la orilla a ver el agua pasar",
+   "우린 물가로 가서 흐르는 물을 봤지"
+  ],
+  [
+   36.36,
+   41.290000000000006,
+   "Y de pronto un pedazo de cielo",
+   "그때 갑자기 하늘 한 조각이"
+  ],
+  [
+   41.34,
+   46.86,
+   "Se soltó del gigante de hielo",
+   "얼음 거인에게서 떨어져 나왔어"
+  ],
+  [
+   47.02,
+   51.21,
+   "Hielo que navega, hielo que se va",
+   "떠다니는 얼음, 떠나가는 얼음"
+  ],
+  [
+   51.26,
+   56.66,
+   "Azul que se despide y no vuelve más",
+   "작별하고 다시 오지 않는 파랑"
+  ],
+  [
+   57.42,
+   60.77,
+   "Hielo que navega, despacito va",
+   "떠다니는 얼음, 천천히 가네"
+  ],
+  [
+   60.82,
+   67.76,
+   "Y yo me quedo aquí, mirando nada más",
+   "난 여기 남아 그저 바라볼 뿐"
+  ],
+  [
+   74.16,
+   78.55,
+   "Dormimos en el auto, la noche cerrada",
+   "차에서 잤어, 깜깜한 밤"
+  ],
+  [
+   78.6,
+   83.47,
+   "Un poco de pan y la risa cansada",
+   "빵 조금과 지친 웃음"
+  ],
+  [
+   83.52,
+   88.01,
+   "Al alba el camino nos quiso engañar",
+   "새벽에 길이 우릴 속였고"
+  ],
+  [
+   88.06,
+   92.48,
+   "Tres horas perdidos sin saber dónde estar",
+   "세 시간을 헤맸어, 어딘지도 모르고"
+  ],
+  [
+   92.54,
+   97.87,
+   "Pero el campo verde nos dijo que sí",
+   "그래도 푸른 들판이 괜찮다고 했어"
+  ],
+  [
+   97.92,
+   103.78,
+   "Que el camino perdido nos trajo hasta aquí",
+   "잃어버린 길이 우릴 여기로 데려왔다고"
+  ],
+  [
+   104.86,
+   108.13000000000001,
+   "Hielo que navega, hielo que se va",
+   "떠다니는 얼음, 떠나가는 얼음"
+  ],
+  [
+   108.18,
+   113.34,
+   "Azul que se despide y no vuelve más",
+   "작별하고 다시 오지 않는 파랑"
+  ],
+  [
+   114.32,
+   117.65,
+   "Hielo que navega, despacito va",
+   "떠다니는 얼음, 천천히 가네"
+  ],
+  [
+   117.7,
+   124.2,
+   "Y yo me quedo aquí, mirando nada más",
+   "난 여기 남아 그저 바라볼 뿐"
+  ],
+  [
+   141.42,
+   149.2,
+   "No todo lo que se pierde se va",
+   "잃어버린 게 다 사라지는 건 아니야"
+  ],
+  [
+   152.32,
+   161.47,
+   "A veces perderse es llegar",
+   "가끔은 길을 잃는 게 도착하는 거야"
+  ],
+  [
+   161.52,
+   164.70999999999998,
+   "Hielo que navega, hielo que se va",
+   "떠다니는 얼음, 떠나가는 얼음"
+  ],
+  [
+   164.76,
+   170.14,
+   "Azul que se despide y no vuelve más",
+   "작별하고 다시 오지 않는 파랑"
+  ],
+  [
+   170.92,
+   174.26999999999998,
+   "Hielo que navega, despacito va",
+   "떠다니는 얼음, 천천히 가네"
+  ],
+  [
+   174.32,
+   178.66,
+   "Y yo me quedo aquí, mirando nada más",
+   "난 여기 남아 그저 바라볼 뿐"
+  ],
+  [
+   183.8,
+   190.22,
+   "Hielo que navega... y yo con él",
+   "떠다니는 얼음… 그리고 나도 함께"
+  ]
+ ]
+}
