@@ -18,6 +18,7 @@ vlog_story.py — 스토리형 여행 브이로그 (훅 인트로 + 장면 계�
 import argparse
 import json
 import math
+import re
 import sys
 import time
 from pathlib import Path
@@ -453,6 +454,24 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
     if nfc(plan["music"]) not in audio:
         raise RuntimeError(f"배경음악 없음: {plan['music']} (폴더 안 음악: {list(audio)})")
     music = drive_fetch.download(audio[nfc(plan["music"])]["id"], WORK / "music.mp3")
+    # 계획에 적힌 사진·영상이 폴더에 다 있는지 먼저 본다(목소리·편집을 한참 한 뒤에 멈추지 않게).
+    # 이름 뒤 (1)은 컴퓨터가 붙여 보여 주는 것이라 드라이브에는 없을 수 있다 → 원래 이름으로 찾는다.
+    def names(x):
+        if isinstance(x, dict):
+            return [n for k, v in x.items() if k != "music" for n in names(v)]
+        if isinstance(x, list):
+            return [n for v in x for n in names(v)]
+        return [x] if isinstance(x, str) and re.search(r"\.(mov|mp4|m4v|jpe?g|png|heic|webp)$", x, re.I) else []
+
+    lost = []
+    for f in sorted(set(names(plan))):
+        base = re.sub(r" \(\d+\)(?=\.\w+$)", "", f)
+        if f not in by_name and base in by_name:
+            by_name[f] = by_name[base]
+        elif f not in by_name:
+            lost.append(f)
+    if lost:
+        raise RuntimeError(f"폴더에 없는 파일: {lost}")
     cache = {}
 
     def get(fname: str) -> Path:
