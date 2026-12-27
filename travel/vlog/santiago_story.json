@@ -1,0 +1,555 @@
+{
+ "music": "Santiago_sin_Plan.mp3",
+ "music_full": true,
+ "fit_to_music": 3.5,
+ "music_volume": 0.6,
+ "music_under_speech": 0.18,
+ "music_fade": 3,
+ "end_fade": 3.5,
+ "voice_gain": 1.0,
+ "ambient_gain": 0.12,
+ "auto_voice": false,
+ "topright": true,
+ "story_sec": 6.5,
+ "side_sec": 3.0,
+ "max_split_ratio": 0.25,
+ "narration_voice": "ko-KR-Chirp3-HD-Algieba",
+ "narration_speed": 1.0,
+ "narration_gain": 1.0,
+ "youtube_title": "한여름에 산타? 계획 없이 걸은 산티아고 하루 | 국립미술관 · 아르마스 광장 · 모테 콘 우에시요 | 칠레 여행 Vlog",
+ "youtube_description": "빙하 앞에서 떨다가 며칠 만에 한여름 도시로.\n계획 없이 걸은 산티아고의 하루입니다.\n전통 음료 한 잔, 공짜로 들어간 미술관, 야자수 광장, 그리고 해 질 녘 분홍빛 안데스.\n\nSantiago, Chile: Centro → Museo Nacional de Bellas Artes → Plaza de Armas → Independencia.\n\n🎙 이야기는 AI 목소리로 읽었습니다.\n🎵 Santiago sin Plan (계획 없는 산티아고)",
+ "hashtags": "#칠레여행 #산티아고 #산티아고여행 #남미여행 #아르마스광장 #모테콘우에시요 #여행브이로그 #Chile #Santiago #PlazaDeArmas #BellasArtes #MoteConHuesillo #TravelVlog",
+ "tags": [
+  "칠레 여행",
+  "산티아고",
+  "산티아고 여행",
+  "아르마스 광장",
+  "국립미술관",
+  "모테 콘 우에시요",
+  "남미 여행",
+  "여행 브이로그",
+  "Santiago de Chile",
+  "Plaza de Armas",
+  "Museo Nacional de Bellas Artes",
+  "mote con huesillo",
+  "Chile travel"
+ ],
+ "intro": {
+  "title": "계획 없이 산티아고",
+  "subtitle": "Santiago, Chile",
+  "collage_sec": 3.9,
+  "cuts": [
+   {
+    "file": "IMG_6730.MOV",
+    "start": 176,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6692.MOV",
+    "start": 14.2,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6693.MOV",
+    "start": 3.6,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6733.MOV",
+    "start": 64,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6727.MOV",
+    "start": 5,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6733.MOV",
+    "start": 190,
+    "dur": 0.9
+   },
+   {
+    "file": "IMG_6730.MOV",
+    "start": 58,
+    "dur": 0.9
+   }
+  ],
+  "collage": [
+   "IMG_6717.HEIC",
+   "IMG_6721.HEIC",
+   "IMG_6724.HEIC",
+   "IMG_6710.HEIC"
+  ]
+ },
+ "tone": {
+  "IMG_6729.HEIC": 0.12,
+  "IMG_6684.HEIC": 0.06
+ },
+ "sections": [
+  {
+   "chapter": "시내로 가는 길",
+   "items": [
+    {
+     "file": "IMG_6682.MOV",
+     "start": 0,
+     "max": 3.65,
+     "dur": 3.5,
+     "caption": "11월 25일 낮 12시 41분, 지하철역"
+    },
+    {
+     "photos": [
+      "IMG_6684.HEIC"
+     ],
+     "max": 7.5,
+     "dur": 6.5,
+     "narration": "오늘은 산티아고야. 지하철 타고, 일단 시내로 나가 보는 중. 계획? 없어.",
+     "caption": "산티아고 지하철 안에서"
+    }
+   ]
+  },
+  {
+   "chapter": "산티아고 시내",
+   "items": [
+    {
+     "file": "IMG_6692.MOV",
+     "start": 0,
+     "max": 10.8,
+     "dur": 7,
+     "narration": "와, 덥다. 며칠 전만 해도 빙하 앞에서 덜덜 떨었는데, 여기는 완전 여름이야.",
+     "caption": "오후 3시 48분, 시내 보행자 거리"
+    },
+    {
+     "file": "IMG_6692.MOV",
+     "start": 11.2,
+     "max": 5.2,
+     "dur": 5,
+     "narration": "근데 저기 봐봐. 이렇게 더운데… 산타가 있어!"
+    },
+    {
+     "side": [
+      "IMG_6695.HEIC",
+      "IMG_6696.HEIC"
+     ],
+     "file": "IMG_6692.MOV",
+     "start": 44,
+     "max": 12.5,
+     "dur": 9,
+     "narration": "길 한가운데 나무가 이렇게 커. 하늘도 예쁘고, 건물도 예쁘고. 그냥 걷기만 해도 좋더라.",
+     "caption": "나무 그늘이 이어지는 길"
+    },
+    {
+     "file": "IMG_6692.MOV",
+     "start": 100.8,
+     "max": 8.6,
+     "dur": 7,
+     "narration": "걷다 보니까 노란 수레가 하나 있어. 칠레 전통 음료래. 이건 마셔 봐야지.",
+     "caption": "모테 콘 우에시요(Mote con huesillo) 수레"
+    },
+    {
+     "file": "IMG_6693.MOV",
+     "start": 0,
+     "max": 5.25,
+     "dur": 5.1,
+     "narration": "밑에 깔린 게 밀알이고, 위에는 복숭아 국물이야."
+    }
+   ]
+  },
+  {
+   "chapter": "국립미술관",
+   "items": [
+    {
+     "photos": [
+      "IMG_6728.HEIC"
+     ],
+     "max": 7.5,
+     "dur": 6.5,
+     "narration": "그리고 미술관. 건물부터 멋있는데, 입장료가 공짜래. 그럼 들어가야지.",
+     "caption": "국립미술관(Museo Nacional de Bellas Artes)"
+    },
+    {
+     "photos": [
+      "IMG_6707.HEIC"
+     ],
+     "max": 6,
+     "dur": 5
+    },
+    {
+     "photos": [
+      "IMG_6706.HEIC"
+     ],
+     "max": 6.5,
+     "dur": 5.5,
+     "narration": "얘는 표정이 왜 이래. 추운가 봐. 나도 며칠 전에 딱 저랬어."
+    },
+    {
+     "photos": [
+      "IMG_6718.HEIC",
+      "IMG_6719.HEIC"
+     ],
+     "max": 8,
+     "dur": 7,
+     "narration": "이건 가까이서 봐야 돼. 멀리서는 그냥 숲인데, 다가가면 나뭇잎이 금색이야.",
+     "caption": "숲 그림과 가까이서 본 나뭇잎"
+    },
+    {
+     "photos": [
+      "IMG_6715.HEIC",
+      "IMG_6716.HEIC"
+     ],
+     "max": 6.5,
+     "dur": 5
+    },
+    {
+     "photos": [
+      "IMG_6708.HEIC",
+      "IMG_6709.HEIC"
+     ],
+     "max": 7.5,
+     "dur": 6.5,
+     "narration": "이건 물감을 얼마나 두껍게 발랐는지, 거의 산이야 산.",
+     "caption": "가까이서 보면 물감이 솟아 있다"
+    },
+    {
+     "photos": [
+      "IMG_6723.HEIC"
+     ],
+     "max": 7,
+     "dur": 6,
+     "narration": "그러다가 갑자기 분위기가 확 바뀌어. 코가 긴 아이들이 나와.",
+     "caption": "만화처럼 생긴 그림들"
+    },
+    {
+     "photos": [
+      "IMG_6722.HEIC"
+     ],
+     "max": 6,
+     "dur": 4.5
+    },
+    {
+     "photos": [
+      "IMG_6726.HEIC"
+     ],
+     "max": 6.5,
+     "dur": 5.5,
+     "narration": "무슨 뜻인지는 모르겠는데, 자꾸 보게 되더라."
+    }
+   ]
+  },
+  {
+   "chapter": "미술관 앞 공원",
+   "items": [
+    {
+     "file": "IMG_6727.MOV",
+     "start": 0,
+     "max": 8.8,
+     "dur": 7,
+     "narration": "나왔는데도 아직 이렇게 환해. 저녁 여섯 시가 다 됐는데 말이야.",
+     "caption": "오후 5시 52분, 미술관 앞"
+    },
+    {
+     "clips": [
+      [
+       "IMG_6727.MOV",
+       11
+      ],
+      [
+       "IMG_6727.MOV",
+       19
+      ]
+     ],
+     "max": 10,
+     "dur": 5.5
+    }
+   ]
+  },
+  {
+   "chapter": "아르마스 광장",
+   "items": [
+    {
+     "file": "IMG_6730.MOV",
+     "start": 15.8,
+     "max": 9,
+     "dur": 7,
+     "narration": "여기는 광장. 야자수가 있으니까 도시인데 휴양지 같아.",
+     "caption": "오후 7시 47분, 아르마스 광장(Plaza de Armas)"
+    },
+    {
+     "clips": [
+      [
+       "IMG_6730.MOV",
+       54
+      ],
+      [
+       "IMG_6730.MOV",
+       148
+      ]
+     ],
+     "max": 10,
+     "dur": 6
+    },
+    {
+     "photos": [
+      "IMG_6729.HEIC"
+     ],
+     "max": 7,
+     "dur": 6,
+     "narration": "다들 더우니까 이렇게 나와서 쉬고 있네. 벤치에 앉아서, 아무것도 안 하고.",
+     "caption": "햇빛이 마지막으로 닿는 시간"
+    },
+    {
+     "file": "IMG_6730.MOV",
+     "start": 168,
+     "max": 11,
+     "dur": 7.5,
+     "narration": "오래된 성당 옆에 유리 빌딩. 이게 산티아고지.",
+     "caption": "산티아고 대성당(Catedral Metropolitana)"
+    }
+   ]
+  },
+  {
+   "chapter": "해 질 녘 거리",
+   "items": [
+    {
+     "file": "IMG_6732.MOV",
+     "start": 1.2,
+     "max": 9,
+     "dur": 6.5,
+     "narration": "해가 지니까 거리가 더 바빠져.",
+     "caption": "오후 8시 4분, 강 쪽으로 걷는 길"
+    },
+    {
+     "clips": [
+      [
+       "IMG_6732.MOV",
+       87
+      ],
+      [
+       "IMG_6732.MOV",
+       136
+      ]
+     ],
+     "max": 10,
+     "dur": 6.5,
+     "narration": "바닥에 천을 깔고, 옷도 팔고 신발도 팔고. 없는 게 없어."
+    },
+    {
+     "file": "IMG_6733.MOV",
+     "start": 64.5,
+     "max": 3.6,
+     "dur": 3.5,
+     "narration": "과일 봐. 엄청 싸.",
+     "caption": "오후 8시 11분, 길가의 과일 가게"
+    },
+    {
+     "file": "IMG_6733.MOV",
+     "start": 72.3,
+     "max": 3.7,
+     "dur": 3.5,
+     "narration": "체리가 산더미야."
+    },
+    {
+     "file": "IMG_6733.MOV",
+     "start": 186.5,
+     "max": 8.5,
+     "dur": 6,
+     "narration": "저기 언덕 위에만 햇빛이 남았어.",
+     "caption": "벽화와 노을 진 언덕"
+    },
+    {
+     "file": "IMG_6733.MOV",
+     "start": 241.5,
+     "max": 7,
+     "dur": 5.5,
+     "narration": "그리고 길 끝에… 안데스가 분홍색이야.",
+     "caption": "도로 끝에 보이는 안데스 산맥"
+    },
+    {
+     "photos": [
+      "IMG_6734.HEIC"
+     ],
+     "max": 10,
+     "dur": 8,
+     "narration": "계획 없이 나왔는데, 하루가 꽉 찼어. 자, 내일은 또 어디로 가 볼까?",
+     "caption": "오후 8시 24분, 오늘의 마지막 장면"
+    }
+   ]
+  }
+ ],
+ "lyrics": [
+  [
+   17.62,
+   23.15,
+   "Me bajo del metro, me pega el calor",
+   "지하철에서 내리니 더위가 훅"
+  ],
+  [
+   23.2,
+   28.14,
+   "La calle me lleva, no llevo reloj",
+   "길이 이끄는 대로, 시계도 없이"
+  ],
+  [
+   28.24,
+   32.650000000000006,
+   "Un viejo pascuero detrás del cristal",
+   "유리창 너머 산타 할아버지"
+  ],
+  [
+   32.7,
+   37.56,
+   "Y yo en manga corta mirándolo igual",
+   "나는 반팔로 그걸 바라보고"
+  ],
+  [
+   38.23,
+   42.550000000000004,
+   "Un vaso de mote, durazno y sol",
+   "모테 한 잔, 복숭아와 햇살"
+  ],
+  [
+   42.6,
+   48.1,
+   "Y el día se pinta de otro color",
+   "하루가 다른 색으로 물들어"
+  ],
+  [
+   48.49,
+   52.510000000000005,
+   "Santiago sin plan, Santiago sin prisa",
+   "계획 없는 산티아고, 서두르지 않는 산티아고"
+  ],
+  [
+   52.56,
+   57.31,
+   "Me pierdo en tus calles y me da risa",
+   "네 거리에서 길을 잃고 웃음이 나"
+  ],
+  [
+   57.36,
+   61.95,
+   "Santiago sin plan, déjame andar",
+   "계획 없는 산티아고, 그냥 걷게 해 줘"
+  ],
+  [
+   62.0,
+   67.3,
+   "Que donde me pierda me voy a quedar",
+   "길을 잃은 그곳에 머물 테니까"
+  ],
+  [
+   77.12,
+   81.38,
+   "En Bellas Artes me quedo a mirar",
+   "미술관에 멈춰 서서 바라봐"
+  ],
+  [
+   81.82,
+   86.98,
+   "Un bosque dorado que quiere hablar",
+   "말을 걸 것 같은 금빛 숲"
+  ],
+  [
+   88.26,
+   91.71000000000001,
+   "Salgo a la tarde, no quiere caer",
+   "밖은 아직 저물 생각이 없는 오후"
+  ],
+  [
+   91.76,
+   96.03,
+   "Las palmas se estiran queriéndolo ver",
+   "야자수도 보려고 몸을 뻗어"
+  ],
+  [
+   96.08,
+   100.93,
+   "Un banco en la plaza, un viejo violín",
+   "광장의 벤치, 오래된 바이올린"
+  ],
+  [
+   100.98,
+   106.0,
+   "Y nadie pregunta si hay algo por fin",
+   "아무도 할 일을 묻지 않아"
+  ],
+  [
+   106.52,
+   110.71000000000001,
+   "Santiago sin plan, Santiago sin prisa",
+   "계획 없는 산티아고, 서두르지 않는 산티아고"
+  ],
+  [
+   110.76,
+   115.63000000000001,
+   "Me pierdo en tus calles y me da risa",
+   "네 거리에서 길을 잃고 웃음이 나"
+  ],
+  [
+   115.68,
+   120.54,
+   "Santiago sin plan, déjame andar",
+   "계획 없는 산티아고, 그냥 걷게 해 줘"
+  ],
+  [
+   120.65,
+   124.98,
+   "Que donde me pierda me voy a quedar",
+   "길을 잃은 그곳에 머물 테니까"
+  ],
+  [
+   126.12,
+   130.53,
+   "Fruta en la vereda, voces al pasar",
+   "길가의 과일, 스쳐 가는 목소리"
+  ],
+  [
+   130.58,
+   135.67,
+   "Cerca del Mapocho empieza a refrescar",
+   "마포초 강 근처, 선선해지는 바람"
+  ],
+  [
+   135.72,
+   140.6,
+   "Y allá en la cordillera, rosada la luz",
+   "저 멀리 산맥엔 분홍빛"
+  ],
+  [
+   140.72,
+   146.62,
+   "Hoy no tengo mapa, mi mapa eres tú",
+   "오늘은 지도가 없어, 네가 내 지도야"
+  ],
+  [
+   148.96,
+   153.42999999999998,
+   "Santiago sin plan, Santiago sin prisa",
+   "계획 없는 산티아고, 서두르지 않는 산티아고"
+  ],
+  [
+   153.48,
+   158.35,
+   "Me pierdo en tus calles y me da risa",
+   "네 거리에서 길을 잃고 웃음이 나"
+  ],
+  [
+   158.4,
+   162.92999999999998,
+   "Santiago sin plan, déjame andar",
+   "계획 없는 산티아고, 그냥 걷게 해 줘"
+  ],
+  [
+   162.98,
+   168.58,
+   "Que donde me pierda me voy a quedar",
+   "길을 잃은 그곳에 머물 테니까"
+  ],
+  [
+   178.24,
+   190.32,
+   "Santiago sin plan... mmm Déjame andar",
+   "계획 없는 산티아고… 그냥 걷게 해 줘"
+  ]
+ ]
+}
