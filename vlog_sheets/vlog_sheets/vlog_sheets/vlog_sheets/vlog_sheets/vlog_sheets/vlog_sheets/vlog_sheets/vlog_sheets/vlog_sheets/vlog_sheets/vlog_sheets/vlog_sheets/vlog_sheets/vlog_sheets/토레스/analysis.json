@@ -1,0 +1,3590 @@
+[
+ {
+  "name": "IMG_4116.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:19.321Z",
+  "size_mb": 1.5,
+  "duration": 0.133333,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8651
+  ],
+  "time": "2026-11-21T14:38:35-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": ""
+ },
+ {
+  "name": "IMG_4104.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:21.560Z",
+  "size_mb": 3.7,
+  "duration": 1.131667,
+  "has_audio": true,
+  "gps": [
+   -50.9413,
+   -72.7908
+  ],
+  "time": "2026-11-21T12:35:41-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4104.MOV.jpg"
+ },
+ {
+  "name": "IMG_4118.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:23.557Z",
+  "size_mb": 2.0,
+  "duration": 1.1,
+  "has_audio": true,
+  "gps": [
+   -50.9656,
+   -72.8655
+  ],
+  "time": "2026-11-21T14:39:32-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4118.MOV.jpg"
+ },
+ {
+  "name": "IMG_4118.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:28.580Z",
+  "size_mb": 2.0,
+  "duration": 1.1,
+  "has_audio": true,
+  "gps": [
+   -50.9656,
+   -72.8655
+  ],
+  "time": "2026-11-21T14:39:32-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4118.MOV.jpg"
+ },
+ {
+  "name": "IMG_4116.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:35.685Z",
+  "size_mb": 1.5,
+  "duration": 0.133333,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8651
+  ],
+  "time": "2026-11-21T14:38:35-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": ""
+ },
+ {
+  "name": "IMG_4126.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:41.988Z",
+  "size_mb": 7.2,
+  "duration": 2.766667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.869
+  ],
+  "time": "2026-11-21T14:55:47-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4126.MOV.jpg"
+ },
+ {
+  "name": "IMG_4104.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:56.176Z",
+  "size_mb": 3.7,
+  "duration": 1.131667,
+  "has_audio": true,
+  "gps": [
+   -50.9413,
+   -72.7908
+  ],
+  "time": "2026-11-21T12:35:41-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4104.MOV.jpg"
+ },
+ {
+  "name": "3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:48:02.317Z",
+  "size_mb": 34.2,
+  "duration": 17.868333,
+  "has_audio": true,
+  "gps": null,
+  "time": "2026-11-21T17:49:44-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4.jpg"
+ },
+ {
+  "name": "IMG_4127.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:48:17.374Z",
+  "size_mb": 38.2,
+  "duration": 24.976667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.8681
+  ],
+  "time": "2026-11-21T14:55:56-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4127.MOV.jpg"
+ },
+ {
+  "name": "IMG_4127.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:48:19.437Z",
+  "size_mb": 38.2,
+  "duration": 24.976667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.8681
+  ],
+  "time": "2026-11-21T14:55:56-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4127.MOV.jpg"
+ },
+ {
+  "name": "IMG_4090.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:49:04.608Z",
+  "size_mb": 15.2,
+  "duration": 6.031667,
+  "has_audio": true,
+  "gps": [
+   -50.9437,
+   -72.7135
+  ],
+  "time": "2026-11-21T12:23:52-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4090.MOV.jpg"
+ },
+ {
+  "name": "IMG_4129.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:49:23.439Z",
+  "size_mb": 56.6,
+  "duration": 20.401667,
+  "has_audio": true,
+  "gps": [
+   -50.8731,
+   -72.7386
+  ],
+  "time": "2026-11-21T17:29:55-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4129.MOV.jpg"
+ },
+ {
+  "name": "IMG_4111.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:49:38.207Z",
+  "size_mb": 66.6,
+  "duration": 37.546667,
+  "has_audio": true,
+  "gps": [
+   -50.9755,
+   -72.7897
+  ],
+  "time": "2026-11-21T12:44:31-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4111.MOV.jpg"
+ },
+ {
+  "name": "IMG_4126.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:49:48.046Z",
+  "size_mb": 7.2,
+  "duration": 2.766667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.869
+  ],
+  "time": "2026-11-21T14:55:47-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4126.MOV.jpg"
+ },
+ {
+  "name": "IMG_4117.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:04.013Z",
+  "size_mb": 67.8,
+  "duration": 39.381667,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8652
+  ],
+  "time": "2026-11-21T14:38:42-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4117.MOV.jpg"
+ },
+ {
+  "name": "IMG_4117.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:14.940Z",
+  "size_mb": 67.8,
+  "duration": 39.381667,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8652
+  ],
+  "time": "2026-11-21T14:38:42-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4117.MOV.jpg"
+ },
+ {
+  "name": "3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:19.573Z",
+  "size_mb": 34.2,
+  "duration": 17.868333,
+  "has_audio": true,
+  "gps": null,
+  "time": "2026-11-21T17:49:44-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4.jpg"
+ },
+ {
+  "name": "IMG_4102.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:35.769Z",
+  "size_mb": 107.7,
+  "duration": 36.27,
+  "has_audio": true,
+  "gps": [
+   -50.9337,
+   -72.7671
+  ],
+  "time": "2026-11-21T12:32:48-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4102.MOV.jpg"
+ },
+ {
+  "name": "IMG_4129.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:28.782Z",
+  "size_mb": 56.6,
+  "duration": 20.401667,
+  "has_audio": true,
+  "gps": [
+   -50.8731,
+   -72.7386
+  ],
+  "time": "2026-11-21T17:29:55-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4129.MOV.jpg"
+ },
+ {
+  "name": "IMG_4111.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:31.999Z",
+  "size_mb": 66.6,
+  "duration": 37.546667,
+  "has_audio": true,
+  "gps": [
+   -50.9755,
+   -72.7897
+  ],
+  "time": "2026-11-21T12:44:31-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4111.MOV.jpg"
+ },
+ {
+  "name": "IMG_4103.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:53.253Z",
+  "size_mb": 144.1,
+  "duration": 117.041667,
+  "has_audio": true,
+  "gps": [
+   -50.933,
+   -72.7754
+  ],
+  "time": "2026-11-21T12:33:38-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4103.MOV.jpg"
+ },
+ {
+  "name": "IMG_4102.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:53:02.231Z",
+  "size_mb": 107.7,
+  "duration": 36.27,
+  "has_audio": true,
+  "gps": [
+   -50.9337,
+   -72.7671
+  ],
+  "time": "2026-11-21T12:32:48-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4102.MOV.jpg"
+ },
+ {
+  "name": "IMG_4103.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T06:53:21.822Z",
+  "size_mb": 144.1,
+  "duration": 117.041667,
+  "has_audio": true,
+  "gps": [
+   -50.933,
+   -72.7754
+  ],
+  "time": "2026-11-21T12:33:38-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4103.MOV.jpg"
+ },
+ {
+  "name": "93683150-de26-4d08-b289-36b2a3546f3d.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:08.963Z",
+  "size_mb": 1.4,
+  "duration": 8.166667,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T18:20:46-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/93683150-de26-4d08-b289-36b2a3546f3d.MP4.jpg"
+ },
+ {
+  "name": "29034777-10a2-4d3c-afad-087c226930b0.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:10.214Z",
+  "size_mb": 2.5,
+  "duration": 15.366667,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T09:47:14-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/29034777-10a2-4d3c-afad-087c226930b0.MP4.jpg"
+ },
+ {
+  "name": "533b24ef-3507-488a-bb7f-c80cff14d81d.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:16.931Z",
+  "size_mb": 4.2,
+  "duration": 37.366667,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T09:52:48-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/533b24ef-3507-488a-bb7f-c80cff14d81d.MP4.jpg"
+ },
+ {
+  "name": "92917103-f834-4d99-b6c6-89589af83eb6.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:19.375Z",
+  "size_mb": 5.1,
+  "duration": 31.413333,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T09:46:52-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/92917103-f834-4d99-b6c6-89589af83eb6.MP4.jpg"
+ },
+ {
+  "name": "IMG_6460.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:20.126Z",
+  "size_mb": 2.3,
+  "duration": 1.633333,
+  "has_audio": true,
+  "gps": [
+   -51.1975,
+   -72.9738
+  ],
+  "time": "2026-11-20T18:59:03-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6460.MOV.jpg"
+ },
+ {
+  "name": "21417e30-41d5-451d-8f70-7d0c42cbd017.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:23.010Z",
+  "size_mb": 5.3,
+  "duration": 46.366667,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T18:21:18-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/21417e30-41d5-451d-8f70-7d0c42cbd017.MP4.jpg"
+ },
+ {
+  "name": "5256bf73-3d46-4999-a285-b34ddff0ec91.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:23.119Z",
+  "size_mb": 6.2,
+  "duration": 54.561667,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T11:58:21-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/5256bf73-3d46-4999-a285-b34ddff0ec91.MP4.jpg"
+ },
+ {
+  "name": "a1c437bb-48d4-46c3-bc8e-6f602fd3e226.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:32.641Z",
+  "size_mb": 11.6,
+  "duration": 102.885,
+  "has_audio": false,
+  "gps": null,
+  "time": "2026-11-19T11:58:54-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/a1c437bb-48d4-46c3-bc8e-6f602fd3e226.MP4.jpg"
+ },
+ {
+  "name": "IMG_6446.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:48.620Z",
+  "size_mb": 27.8,
+  "duration": 15.846667,
+  "has_audio": true,
+  "gps": [
+   -51.2591,
+   -72.3449
+  ],
+  "time": "2026-11-19T18:40:35-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6446.MOV.jpg"
+ },
+ {
+  "name": "IMG_6445.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:50.346Z",
+  "size_mb": 29.0,
+  "duration": 13.808333,
+  "has_audio": true,
+  "gps": [
+   -51.0448,
+   -72.5651
+  ],
+  "time": "2026-11-19T17:57:08-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6445.MOV.jpg"
+ },
+ {
+  "name": "IMG_6459.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:03:22.784Z",
+  "size_mb": 64.7,
+  "duration": 34.348333,
+  "has_audio": true,
+  "gps": [
+   -51.1671,
+   -73.056
+  ],
+  "time": "2026-11-20T14:04:28-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6459.MOV.jpg"
+ },
+ {
+  "name": "IMG_4116.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:36.451Z",
+  "size_mb": 1.5,
+  "duration": 0.133333,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8651
+  ],
+  "time": "2026-11-21T14:38:35-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": ""
+ },
+ {
+  "name": "IMG_4118.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:36.864Z",
+  "size_mb": 2.0,
+  "duration": 1.1,
+  "has_audio": true,
+  "gps": [
+   -50.9656,
+   -72.8655
+  ],
+  "time": "2026-11-21T14:39:32-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4118.MOV.jpg"
+ },
+ {
+  "name": "IMG_4104.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:39.033Z",
+  "size_mb": 3.7,
+  "duration": 1.131667,
+  "has_audio": true,
+  "gps": [
+   -50.9413,
+   -72.7908
+  ],
+  "time": "2026-11-21T12:35:41-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4104.MOV.jpg"
+ },
+ {
+  "name": "IMG_4126.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:40.699Z",
+  "size_mb": 7.2,
+  "duration": 2.766667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.869
+  ],
+  "time": "2026-11-21T14:55:47-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4126.MOV.jpg"
+ },
+ {
+  "name": "3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:04.578Z",
+  "size_mb": 34.2,
+  "duration": 17.868333,
+  "has_audio": true,
+  "gps": null,
+  "time": "2026-11-21T17:49:44-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4.jpg"
+ },
+ {
+  "name": "IMG_4127.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:04.771Z",
+  "size_mb": 38.2,
+  "duration": 24.976667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.8681
+  ],
+  "time": "2026-11-21T14:55:56-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4127.MOV.jpg"
+ },
+ {
+  "name": "IMG_4129.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:21.564Z",
+  "size_mb": 56.6,
+  "duration": 20.401667,
+  "has_audio": true,
+  "gps": [
+   -50.8731,
+   -72.7386
+  ],
+  "time": "2026-11-21T17:29:55-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4129.MOV.jpg"
+ },
+ {
+  "name": "IMG_4111.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:26.118Z",
+  "size_mb": 66.6,
+  "duration": 37.546667,
+  "has_audio": true,
+  "gps": [
+   -50.9755,
+   -72.7897
+  ],
+  "time": "2026-11-21T12:44:31-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4111.MOV.jpg"
+ },
+ {
+  "name": "IMG_4117.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:26.319Z",
+  "size_mb": 67.8,
+  "duration": 39.381667,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8652
+  ],
+  "time": "2026-11-21T14:38:42-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4117.MOV.jpg"
+ },
+ {
+  "name": "IMG_4103.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:33:57.328Z",
+  "size_mb": 144.1,
+  "duration": 117.041667,
+  "has_audio": true,
+  "gps": [
+   -50.933,
+   -72.7754
+  ],
+  "time": "2026-11-21T12:33:38-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4103.MOV.jpg"
+ },
+ {
+  "name": "IMG_4104.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:10.565Z",
+  "size_mb": 3.7,
+  "duration": 1.131667,
+  "has_audio": true,
+  "gps": [
+   -50.9413,
+   -72.7908
+  ],
+  "time": "2026-11-21T12:35:41-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4104.MOV.jpg"
+ },
+ {
+  "name": "IMG_4116.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:11.062Z",
+  "size_mb": 1.5,
+  "duration": 0.133333,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8651
+  ],
+  "time": "2026-11-21T14:38:35-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": ""
+ },
+ {
+  "name": "IMG_4118.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:13.155Z",
+  "size_mb": 2.0,
+  "duration": 1.1,
+  "has_audio": true,
+  "gps": [
+   -50.9656,
+   -72.8655
+  ],
+  "time": "2026-11-21T14:39:32-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4118.MOV.jpg"
+ },
+ {
+  "name": "IMG_4126.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:17.536Z",
+  "size_mb": 7.2,
+  "duration": 2.766667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.869
+  ],
+  "time": "2026-11-21T14:55:47-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4126.MOV.jpg"
+ },
+ {
+  "name": "IMG_4090.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:19.409Z",
+  "size_mb": 15.2,
+  "duration": 6.031667,
+  "has_audio": true,
+  "gps": [
+   -50.9437,
+   -72.7135
+  ],
+  "time": "2026-11-21T12:23:52-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4090.MOV.jpg"
+ },
+ {
+  "name": "3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:40.144Z",
+  "size_mb": 34.2,
+  "duration": 17.868333,
+  "has_audio": true,
+  "gps": null,
+  "time": "2026-11-21T17:49:44-03:00",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/3E479224-4FB8-4DB1-8363-2A8438E87A65.MP4.jpg"
+ },
+ {
+  "name": "IMG_4127.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:40.877Z",
+  "size_mb": 38.2,
+  "duration": 24.976667,
+  "has_audio": true,
+  "gps": [
+   -50.9661,
+   -72.8681
+  ],
+  "time": "2026-11-21T14:55:56-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4127.MOV.jpg"
+ },
+ {
+  "name": "IMG_4129.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:54.754Z",
+  "size_mb": 56.6,
+  "duration": 20.401667,
+  "has_audio": true,
+  "gps": [
+   -50.8731,
+   -72.7386
+  ],
+  "time": "2026-11-21T17:29:55-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4129.MOV.jpg"
+ },
+ {
+  "name": "IMG_4111.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:57.951Z",
+  "size_mb": 66.6,
+  "duration": 37.546667,
+  "has_audio": true,
+  "gps": [
+   -50.9755,
+   -72.7897
+  ],
+  "time": "2026-11-21T12:44:31-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4111.MOV.jpg"
+ },
+ {
+  "name": "IMG_4117.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:46:02.676Z",
+  "size_mb": 67.8,
+  "duration": 39.381667,
+  "has_audio": true,
+  "gps": [
+   -50.9658,
+   -72.8652
+  ],
+  "time": "2026-11-21T14:38:42-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4117.MOV.jpg"
+ },
+ {
+  "name": "IMG_4102.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:46:40.082Z",
+  "size_mb": 107.7,
+  "duration": 36.27,
+  "has_audio": true,
+  "gps": [
+   -50.9337,
+   -72.7671
+  ],
+  "time": "2026-11-21T12:32:48-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4102.MOV.jpg"
+ },
+ {
+  "name": "IMG_4103.MOV",
+  "kind": "video",
+  "subfolder": "",
+  "created": "2026-12-20T07:48:17.968Z",
+  "size_mb": 144.1,
+  "duration": 117.041667,
+  "has_audio": true,
+  "gps": [
+   -50.933,
+   -72.7754
+  ],
+  "time": "2026-11-21T12:33:38-0300",
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4103.MOV.jpg"
+ },
+ {
+  "name": "00c65b21-6e63-4e44-a0cb-f3b157358645.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:47.478Z",
+  "size_mb": 0.5,
+  "time": "2026:11:19 09:53:59",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/00c65b21-6e63-4e44-a0cb-f3b157358645.JPG.jpg"
+ },
+ {
+  "name": "c25b112f-4a31-40a7-a20f-68eb98390511.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:53.237Z",
+  "size_mb": 2.3,
+  "time": "2026:11:19 09:54:10",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/c25b112f-4a31-40a7-a20f-68eb98390511.jpg.jpg"
+ },
+ {
+  "name": "337dadb8-23ee-488b-904a-0b8683c415ac.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:53.368Z",
+  "size_mb": 2.6,
+  "time": "2026:11:19 09:54:26",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/337dadb8-23ee-488b-904a-0b8683c415ac.jpg.jpg"
+ },
+ {
+  "name": "0905ff2a-ca7a-4769-9c25-b7605102d986.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:51.735Z",
+  "size_mb": 1.7,
+  "time": "2026:11:19 10:18:55",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/0905ff2a-ca7a-4769-9c25-b7605102d986.jpg.jpg"
+ },
+ {
+  "name": "897925bd-7369-45a9-a5a8-4e56a4fe5ab8.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:50.441Z",
+  "size_mb": 1.3,
+  "time": "2026:11:19 10:19:07",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/897925bd-7369-45a9-a5a8-4e56a4fe5ab8.jpg.jpg"
+ },
+ {
+  "name": "IMG_6442.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:52.766Z",
+  "size_mb": 2.2,
+  "time": "2026:11:19 17:32:38",
+  "gps": [
+   -51.01703333333333,
+   -72.73773055555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6442.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6442.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:49:59.203Z",
+  "size_mb": 2.2,
+  "time": "2026:11:19 17:32:38",
+  "gps": [
+   -51.01703333333333,
+   -72.73773055555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6442.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6443.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:51.554Z",
+  "size_mb": 1.4,
+  "time": "2026:11:19 17:42:29",
+  "gps": [
+   -50.98074444444445,
+   -72.63953333333335
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6443.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6443.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:07.693Z",
+  "size_mb": 1.4,
+  "time": "2026:11:19 17:42:29",
+  "gps": [
+   -50.98074444444445,
+   -72.63953333333335
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6443.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6444.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:48.466Z",
+  "size_mb": 0.7,
+  "time": "2026:11:19 17:57:01",
+  "gps": [
+   -51.04476111111111,
+   -72.56508611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6444.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6444.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:08.521Z",
+  "size_mb": 0.7,
+  "time": "2026:11:19 17:57:01",
+  "gps": [
+   -51.04476111111111,
+   -72.56508611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6444.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6461.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:51.269Z",
+  "size_mb": 1.9,
+  "time": "2026:11:20 18:59:11",
+  "gps": [
+   -51.19819722222222,
+   -72.97394444444444
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6461.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6461.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:17.852Z",
+  "size_mb": 1.9,
+  "time": "2026:11:20 18:59:11",
+  "gps": [
+   -51.19819722222222,
+   -72.97394444444444
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6461.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6462.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:48.466Z",
+  "size_mb": 0.6,
+  "time": "2026:11:20 18:59:14",
+  "gps": [
+   -51.19860833333333,
+   -72.97406111111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6462.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6462.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:15.273Z",
+  "size_mb": 0.6,
+  "time": "2026:11:20 18:59:14",
+  "gps": [
+   -51.19860833333333,
+   -72.97406111111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6462.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6463.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:54.026Z",
+  "size_mb": 0.7,
+  "time": "2026:11:20 18:59:18",
+  "gps": [
+   -51.198902777777775,
+   -72.97413611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6463.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6463.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:19.312Z",
+  "size_mb": 0.7,
+  "time": "2026:11:20 18:59:18",
+  "gps": [
+   -51.198902777777775,
+   -72.97413611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6463.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6464.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:52.623Z",
+  "size_mb": 0.7,
+  "time": "2026:11:20 18:59:22",
+  "gps": [
+   -51.19942777777777,
+   -72.97426666666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6464.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6464.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:19.994Z",
+  "size_mb": 0.7,
+  "time": "2026:11:20 18:59:22",
+  "gps": [
+   -51.19942777777777,
+   -72.97426666666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6464.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6465.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:53.503Z",
+  "size_mb": 1.1,
+  "time": "2026:11:20 18:59:30",
+  "gps": [
+   -51.20030277777778,
+   -72.97448055555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6465.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6465.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:27.516Z",
+  "size_mb": 1.1,
+  "time": "2026:11:20 18:59:30",
+  "gps": [
+   -51.20030277777778,
+   -72.97448055555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6465.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6466.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:53.692Z",
+  "size_mb": 1.0,
+  "time": "2026:11:20 18:59:35",
+  "gps": [
+   -51.200725000000006,
+   -72.97459444444445
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6466.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6466.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:23.909Z",
+  "size_mb": 1.0,
+  "time": "2026:11:20 18:59:35",
+  "gps": [
+   -51.200725000000006,
+   -72.97459444444445
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6466.HEIC.jpg"
+ },
+ {
+  "name": "24a5ed4a-0b14-4889-92d3-f87cb66a8655.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:59.218Z",
+  "size_mb": 2.6,
+  "time": "2026:11:20 22:21:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/24a5ed4a-0b14-4889-92d3-f87cb66a8655.jpg.jpg"
+ },
+ {
+  "name": "a2084545-7eb9-43e7-aac3-6b1c8feef9f5.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:01.521Z",
+  "size_mb": 2.7,
+  "time": "2026:11:20 22:21:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/a2084545-7eb9-43e7-aac3-6b1c8feef9f5.jpg.jpg"
+ },
+ {
+  "name": "e412a426-7316-49dc-8c86-0e390ffd8444.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:01.864Z",
+  "size_mb": 1.8,
+  "time": "2026:11:20 22:21:13",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/e412a426-7316-49dc-8c86-0e390ffd8444.jpg.jpg"
+ },
+ {
+  "name": "6142e773-51e7-43c5-ae1a-e5a23f8ce344.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:59.865Z",
+  "size_mb": 1.5,
+  "time": "2026:11:20 22:21:14",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/6142e773-51e7-43c5-ae1a-e5a23f8ce344.jpg.jpg"
+ },
+ {
+  "name": "72b763e3-9ae1-4a15-a441-49356a2284c5.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:59.874Z",
+  "size_mb": 1.7,
+  "time": "2026:11:20 22:21:14",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/72b763e3-9ae1-4a15-a441-49356a2284c5.jpg.jpg"
+ },
+ {
+  "name": "df9176d9-78e1-4af3-8439-76e53d3284c8.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:57.709Z",
+  "size_mb": 1.6,
+  "time": "2026:11:20 22:21:14",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/df9176d9-78e1-4af3-8439-76e53d3284c8.jpg.jpg"
+ },
+ {
+  "name": "f2984ee7-18fc-45d1-a94e-cd79bfaff227.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:00.708Z",
+  "size_mb": 2.0,
+  "time": "2026:11:20 22:21:14",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/f2984ee7-18fc-45d1-a94e-cd79bfaff227.jpg.jpg"
+ },
+ {
+  "name": "043872fd-b361-45ac-9c26-0d1d015f545e.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:58.643Z",
+  "size_mb": 0.9,
+  "time": "2026:11:20 22:21:15",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/043872fd-b361-45ac-9c26-0d1d015f545e.jpg.jpg"
+ },
+ {
+  "name": "7945a49f-6737-4654-a4f3-201910c000d9.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:01.348Z",
+  "size_mb": 0.7,
+  "time": "2026:11:20 22:21:15",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/7945a49f-6737-4654-a4f3-201910c000d9.jpg.jpg"
+ },
+ {
+  "name": "79dffb7e-d645-49ab-92c3-2a26aa03966c.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:55.346Z",
+  "size_mb": 0.9,
+  "time": "2026:11:20 22:21:15",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/79dffb7e-d645-49ab-92c3-2a26aa03966c.jpg.jpg"
+ },
+ {
+  "name": "848e26b6-842e-43be-ad94-7d6817b383d6.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:03.524Z",
+  "size_mb": 1.4,
+  "time": "2026:11:20 22:21:15",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/848e26b6-842e-43be-ad94-7d6817b383d6.jpg.jpg"
+ },
+ {
+  "name": "dadc2b8c-8974-48dc-bcb4-83cd524b8541.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:01:59.015Z",
+  "size_mb": 1.0,
+  "time": "2026:11:20 22:21:15",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/dadc2b8c-8974-48dc-bcb4-83cd524b8541.jpg.jpg"
+ },
+ {
+  "name": "025cedfe-ce17-4143-838d-babd84e6f2ae.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:02.059Z",
+  "size_mb": 1.0,
+  "time": "2026:11:20 22:21:16",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/025cedfe-ce17-4143-838d-babd84e6f2ae.jpg.jpg"
+ },
+ {
+  "name": "1b8815e8-fb8a-47af-9751-e8999e4e3607.jpg",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:00.972Z",
+  "size_mb": 1.7,
+  "time": "2026:11:20 22:21:17",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/1b8815e8-fb8a-47af-9751-e8999e4e3607.jpg.jpg"
+ },
+ {
+  "name": "IMG_6503.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:46.508Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:46:07",
+  "gps": [
+   -51.00888888888889,
+   -72.59139166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6503.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6503.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:02:09.743Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:46:07",
+  "gps": [
+   -51.00888888888889,
+   -72.59139166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6503.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6503.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:45.325Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:46:07",
+  "gps": [
+   -51.00888888888889,
+   -72.59139166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6503.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6504.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:46.158Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 11:46:43",
+  "gps": [
+   -51.00888888888889,
+   -72.5913861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6504.heic.jpg"
+ },
+ {
+  "name": "IMG_6504.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:41.636Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 11:46:43",
+  "gps": [
+   -51.00888888888889,
+   -72.5913861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6504.heic.jpg"
+ },
+ {
+  "name": "IMG_6505.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:46.199Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 11:46:46",
+  "gps": [
+   -51.00888333333333,
+   -72.5913861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6505.heic.jpg"
+ },
+ {
+  "name": "IMG_6505.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:39.050Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 11:46:46",
+  "gps": [
+   -51.00888333333333,
+   -72.5913861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6505.heic.jpg"
+ },
+ {
+  "name": "IMG_6506.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:46.808Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 11:47:03",
+  "gps": [
+   -51.00888333333333,
+   -72.5913861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6506.heic.jpg"
+ },
+ {
+  "name": "IMG_6506.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:43.338Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 11:47:03",
+  "gps": [
+   -51.00888333333333,
+   -72.5913861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6506.heic.jpg"
+ },
+ {
+  "name": "IMG_6508.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:52.145Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:47:47",
+  "gps": [
+   -51.008719444444445,
+   -72.59133888888888
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6508.heic.jpg"
+ },
+ {
+  "name": "IMG_6508.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:55.907Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:47:47",
+  "gps": [
+   -51.008719444444445,
+   -72.59133888888888
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6508.heic.jpg"
+ },
+ {
+  "name": "IMG_6509.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:52.657Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:47:49",
+  "gps": [
+   -51.008725,
+   -72.59133888888888
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6509.heic.jpg"
+ },
+ {
+  "name": "IMG_6509.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:59.590Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:47:49",
+  "gps": [
+   -51.008725,
+   -72.59133888888888
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6509.heic.jpg"
+ },
+ {
+  "name": "IMG_6510.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:52.503Z",
+  "size_mb": 3.6,
+  "time": "2026:11:21 11:47:50",
+  "gps": [
+   -51.008725,
+   -72.59133888888888
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6510.heic.jpg"
+ },
+ {
+  "name": "IMG_6510.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:50:58.893Z",
+  "size_mb": 3.6,
+  "time": "2026:11:21 11:47:50",
+  "gps": [
+   -51.008725,
+   -72.59133888888888
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6510.heic.jpg"
+ },
+ {
+  "name": "IMG_6511.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:52.958Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:47:53",
+  "gps": [
+   -51.008719444444445,
+   -72.59134722222221
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6511.heic.jpg"
+ },
+ {
+  "name": "IMG_6511.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:02.091Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:47:53",
+  "gps": [
+   -51.008719444444445,
+   -72.59134722222221
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6511.heic.jpg"
+ },
+ {
+  "name": "IMG_6512.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:58.052Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:47:56",
+  "gps": [
+   -51.008725,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6512.heic.jpg"
+ },
+ {
+  "name": "IMG_6512.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:11.112Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:47:56",
+  "gps": [
+   -51.008725,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6512.heic.jpg"
+ },
+ {
+  "name": "IMG_6513.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:58.333Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 11:47:58",
+  "gps": [
+   -51.008725,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6513.heic.jpg"
+ },
+ {
+  "name": "IMG_6513.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:12.412Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 11:47:58",
+  "gps": [
+   -51.008725,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6513.heic.jpg"
+ },
+ {
+  "name": "IMG_6514.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:58.625Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:48:05",
+  "gps": [
+   -51.00873611111111,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6514.heic.jpg"
+ },
+ {
+  "name": "IMG_6514.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:13.976Z",
+  "size_mb": 4.1,
+  "time": "2026:11:21 11:48:05",
+  "gps": [
+   -51.00873611111111,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6514.heic.jpg"
+ },
+ {
+  "name": "IMG_6515.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:59.260Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:07",
+  "gps": [
+   -51.00873611111111,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6515.heic.jpg"
+ },
+ {
+  "name": "IMG_6515.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:17.634Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:07",
+  "gps": [
+   -51.00873611111111,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6515.heic.jpg"
+ },
+ {
+  "name": "IMG_6516.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:03.529Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:08",
+  "gps": [
+   -51.00873611111111,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6516.heic.jpg"
+ },
+ {
+  "name": "IMG_6516.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:24.038Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:08",
+  "gps": [
+   -51.00873611111111,
+   -72.59135555555555
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6516.heic.jpg"
+ },
+ {
+  "name": "IMG_6517.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:04.031Z",
+  "size_mb": 3.7,
+  "time": "2026:11:21 11:48:26",
+  "gps": [
+   -51.00878888888889,
+   -72.59131666666666
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6517.heic.jpg"
+ },
+ {
+  "name": "IMG_6517.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:25.600Z",
+  "size_mb": 3.7,
+  "time": "2026:11:21 11:48:26",
+  "gps": [
+   -51.00878888888889,
+   -72.59131666666666
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6517.heic.jpg"
+ },
+ {
+  "name": "IMG_6518.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:04.571Z",
+  "size_mb": 3.7,
+  "time": "2026:11:21 11:48:27",
+  "gps": [
+   -51.00878888888889,
+   -72.59131666666666
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6518.heic.jpg"
+ },
+ {
+  "name": "IMG_6518.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:26.388Z",
+  "size_mb": 3.7,
+  "time": "2026:11:21 11:48:27",
+  "gps": [
+   -51.00878888888889,
+   -72.59131666666666
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6518.heic.jpg"
+ },
+ {
+  "name": "IMG_6519.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:04.941Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:48:30",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6519.heic.jpg"
+ },
+ {
+  "name": "IMG_6519.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:33.138Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:48:30",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6519.heic.jpg"
+ },
+ {
+  "name": "IMG_6520.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:08.890Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:48:31",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6520.heic.jpg"
+ },
+ {
+  "name": "IMG_6520.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:36.953Z",
+  "size_mb": 3.8,
+  "time": "2026:11:21 11:48:31",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6520.heic.jpg"
+ },
+ {
+  "name": "IMG_6521.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:09.186Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:36",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6521.heic.jpg"
+ },
+ {
+  "name": "IMG_6521.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:41.460Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:36",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6521.heic.jpg"
+ },
+ {
+  "name": "IMG_6522.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:09.430Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:38",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6522.heic.jpg"
+ },
+ {
+  "name": "IMG_6522.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:44.303Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:38",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6522.heic.jpg"
+ },
+ {
+  "name": "IMG_6523.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:09.660Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:39",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6523.heic.jpg"
+ },
+ {
+  "name": "IMG_6523.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:46.939Z",
+  "size_mb": 4.0,
+  "time": "2026:11:21 11:48:39",
+  "gps": [
+   -51.00878888888889,
+   -72.591325
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6523.heic.jpg"
+ },
+ {
+  "name": "IMG_6524.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:08.507Z",
+  "size_mb": 1.4,
+  "time": "2026:11:21 11:51:17",
+  "gps": [
+   -50.99993888888889,
+   -72.59795277777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6524.heic.jpg"
+ },
+ {
+  "name": "IMG_6524.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:42.077Z",
+  "size_mb": 1.4,
+  "time": "2026:11:21 11:51:17",
+  "gps": [
+   -50.99993888888889,
+   -72.59795277777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6524.heic.jpg"
+ },
+ {
+  "name": "IMG_6525.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:08.986Z",
+  "size_mb": 1.5,
+  "time": "2026:11:21 11:51:18",
+  "gps": [
+   -50.99986388888889,
+   -72.59822777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6525.heic.jpg"
+ },
+ {
+  "name": "IMG_6525.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:43.722Z",
+  "size_mb": 1.5,
+  "time": "2026:11:21 11:51:18",
+  "gps": [
+   -50.99986388888889,
+   -72.59822777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6525.heic.jpg"
+ },
+ {
+  "name": "IMG_6526.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:12.761Z",
+  "size_mb": 1.5,
+  "time": "2026:11:21 11:51:20",
+  "gps": [
+   -50.99978333333333,
+   -72.59850277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6526.heic.jpg"
+ },
+ {
+  "name": "IMG_6526.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:48.075Z",
+  "size_mb": 1.5,
+  "time": "2026:11:21 11:51:20",
+  "gps": [
+   -50.99978333333333,
+   -72.59850277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6526.heic.jpg"
+ },
+ {
+  "name": "IMG_6527.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:12.938Z",
+  "size_mb": 1.4,
+  "time": "2026:11:21 11:51:21",
+  "gps": [
+   -50.99970277777778,
+   -72.59878611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6527.heic.jpg"
+ },
+ {
+  "name": "IMG_6527.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:49.290Z",
+  "size_mb": 1.4,
+  "time": "2026:11:21 11:51:21",
+  "gps": [
+   -50.99970277777778,
+   -72.59878611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6527.heic.jpg"
+ },
+ {
+  "name": "IMG_6528.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:12.642Z",
+  "size_mb": 1.5,
+  "time": "2026:11:21 11:51:22",
+  "gps": [
+   -50.99953333333333,
+   -72.59940277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6528.heic.jpg"
+ },
+ {
+  "name": "IMG_6528.heic",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:50.200Z",
+  "size_mb": 1.5,
+  "time": "2026:11:21 11:51:22",
+  "gps": [
+   -50.99953333333333,
+   -72.59940277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6528.heic.jpg"
+ },
+ {
+  "name": "IMG_4091.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:17.965Z",
+  "size_mb": 2.1,
+  "time": "2026:11:21 12:24:10",
+  "gps": [
+   -50.94201388888889,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4091.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4091.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:00.051Z",
+  "size_mb": 2.1,
+  "time": "2026:11:21 12:24:10",
+  "gps": [
+   -50.94201388888889,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4091.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4091.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:48.436Z",
+  "size_mb": 2.1,
+  "time": "2026:11:21 12:24:10",
+  "gps": [
+   -50.94201388888889,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4091.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4092.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:09.376Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:24:15",
+  "gps": [
+   -50.94201666666666,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4092.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4092.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:21.425Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:24:15",
+  "gps": [
+   -50.94201666666666,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4092.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4092.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:31:37.816Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:24:15",
+  "gps": [
+   -50.94201666666666,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4092.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4092.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:01.317Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:24:15",
+  "gps": [
+   -50.94201666666666,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4092.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4092.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:50.287Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:24:15",
+  "gps": [
+   -50.94201666666666,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4092.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4093.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:20.681Z",
+  "size_mb": 0.7,
+  "time": "2026:11:21 12:24:27",
+  "gps": [
+   -50.94201944444444,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4093.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4093.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:57.534Z",
+  "size_mb": 0.7,
+  "time": "2026:11:21 12:24:27",
+  "gps": [
+   -50.94201944444444,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4093.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4093.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:43.300Z",
+  "size_mb": 0.7,
+  "time": "2026:11:21 12:24:27",
+  "gps": [
+   -50.94201944444444,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4093.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4094.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:21.107Z",
+  "size_mb": 0.8,
+  "time": "2026:11:21 12:24:29",
+  "gps": [
+   -50.94201944444444,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4094.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4094.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:01.723Z",
+  "size_mb": 0.8,
+  "time": "2026:11:21 12:24:29",
+  "gps": [
+   -50.94201944444444,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4094.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4094.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:52.972Z",
+  "size_mb": 0.8,
+  "time": "2026:11:21 12:24:29",
+  "gps": [
+   -50.94201944444444,
+   -72.71447777777779
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4094.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4095.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:22.185Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:24:35",
+  "gps": [
+   -50.94201944444444,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4095.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4095.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:04.438Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:24:35",
+  "gps": [
+   -50.94201944444444,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4095.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4095.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:48.257Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:24:35",
+  "gps": [
+   -50.94201944444444,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4095.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4096.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:22.308Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:36",
+  "gps": [
+   -50.94201944444444,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4096.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4096.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:08.772Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:36",
+  "gps": [
+   -50.94201944444444,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4096.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4096.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:08.594Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:36",
+  "gps": [
+   -50.94201944444444,
+   -72.71448611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4096.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4097.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:24.191Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:41",
+  "gps": [
+   -50.94200833333333,
+   -72.71449166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4097.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4097.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:10.232Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:41",
+  "gps": [
+   -50.94200833333333,
+   -72.71449166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4097.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4097.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:07.567Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:41",
+  "gps": [
+   -50.94200833333333,
+   -72.71449166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4097.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4098.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:24.730Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:43",
+  "gps": [
+   -50.94201388888889,
+   -72.71449166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4098.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4098.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:10.321Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:43",
+  "gps": [
+   -50.94201388888889,
+   -72.71449166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4098.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4098.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:06.291Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 12:24:43",
+  "gps": [
+   -50.94201388888889,
+   -72.71449166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4098.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6530.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:03.181Z",
+  "size_mb": 0.9,
+  "time": "2026:11:21 12:32:27",
+  "gps": [
+   -50.933625,
+   -72.76443611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6530.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6530.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:12.234Z",
+  "size_mb": 0.9,
+  "time": "2026:11:21 12:32:27",
+  "gps": [
+   -50.933625,
+   -72.76443611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6530.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6530.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:49.187Z",
+  "size_mb": 0.9,
+  "time": "2026:11:21 12:32:27",
+  "gps": [
+   -50.933625,
+   -72.76443611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6530.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6531.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:02.811Z",
+  "size_mb": 1.3,
+  "time": "2026:11:21 12:32:29",
+  "gps": [
+   -50.93365,
+   -72.76455555555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6531.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6531.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:13.177Z",
+  "size_mb": 1.3,
+  "time": "2026:11:21 12:32:29",
+  "gps": [
+   -50.93365,
+   -72.76455555555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6531.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6531.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:52.744Z",
+  "size_mb": 1.3,
+  "time": "2026:11:21 12:32:29",
+  "gps": [
+   -50.93365,
+   -72.76455555555556
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6531.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4099.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:25.225Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 12:32:40",
+  "gps": [
+   -50.93365833333333,
+   -72.7655861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4099.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4099.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:11.160Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 12:32:40",
+  "gps": [
+   -50.93365833333333,
+   -72.7655861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4099.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4099.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:07.065Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 12:32:40",
+  "gps": [
+   -50.93365833333333,
+   -72.7655861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4099.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4100.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:25.686Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:32:41",
+  "gps": [
+   -50.93365,
+   -72.76588333333333
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4100.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4100.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:13.448Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:32:41",
+  "gps": [
+   -50.93365,
+   -72.76588333333333
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4100.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4100.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:09.091Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:32:41",
+  "gps": [
+   -50.93365,
+   -72.76588333333333
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4100.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4101.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:26.513Z",
+  "size_mb": 2.4,
+  "time": "2026:11:21 12:32:43",
+  "gps": [
+   -50.93365833333333,
+   -72.76618888888889
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4101.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4101.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:19.379Z",
+  "size_mb": 2.4,
+  "time": "2026:11:21 12:32:43",
+  "gps": [
+   -50.93365833333333,
+   -72.76618888888889
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4101.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4101.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:05.702Z",
+  "size_mb": 2.4,
+  "time": "2026:11:21 12:32:43",
+  "gps": [
+   -50.93365833333333,
+   -72.76618888888889
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4101.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4105.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:27.016Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 12:35:45",
+  "gps": [
+   -50.94153333333333,
+   -72.7907861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4105.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4105.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:24.126Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 12:35:45",
+  "gps": [
+   -50.94153333333333,
+   -72.7907861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4105.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4105.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:09.668Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 12:35:45",
+  "gps": [
+   -50.94153333333333,
+   -72.7907861111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4105.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4106.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:27.086Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 12:35:47",
+  "gps": [
+   -50.94165833333333,
+   -72.79077777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4106.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4106.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:24.215Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 12:35:47",
+  "gps": [
+   -50.94165833333333,
+   -72.79077777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4106.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4106.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:08.965Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 12:35:47",
+  "gps": [
+   -50.94165833333333,
+   -72.79077777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4106.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4107.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:28.375Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 12:35:49",
+  "gps": [
+   -50.941936111111104,
+   -72.79077777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4107.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4107.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:25.303Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 12:35:49",
+  "gps": [
+   -50.941936111111104,
+   -72.79077777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4107.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4107.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:03.532Z",
+  "size_mb": 3.0,
+  "time": "2026:11:21 12:35:49",
+  "gps": [
+   -50.941936111111104,
+   -72.79077777777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4107.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4108.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:29.409Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:35:53",
+  "gps": [
+   -50.94231666666666,
+   -72.79080277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4108.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4108.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:32.278Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:35:53",
+  "gps": [
+   -50.94231666666666,
+   -72.79080277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4108.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4108.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:00.763Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 12:35:53",
+  "gps": [
+   -50.94231666666666,
+   -72.79080277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4108.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4109.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:03.848Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:35:59",
+  "gps": [
+   -50.942816666666666,
+   -72.79086944444444
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4109.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4109.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:29.559Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:35:59",
+  "gps": [
+   -50.942816666666666,
+   -72.79086944444444
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4109.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4109.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:36.551Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:35:59",
+  "gps": [
+   -50.942816666666666,
+   -72.79086944444444
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4109.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4109.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:10.673Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 12:35:59",
+  "gps": [
+   -50.942816666666666,
+   -72.79086944444444
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4109.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4110.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:03.770Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:44:21",
+  "gps": [
+   -50.975461111111116,
+   -72.78839166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4110.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4110.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:29.672Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:44:21",
+  "gps": [
+   -50.975461111111116,
+   -72.78839166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4110.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4110.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:33.802Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:44:21",
+  "gps": [
+   -50.975461111111116,
+   -72.78839166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4110.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4110.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:59.211Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 12:44:21",
+  "gps": [
+   -50.975461111111116,
+   -72.78839166666667
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4110.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6532.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:03.977Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 13:41:36",
+  "gps": [
+   -50.98489722222222,
+   -72.80674722222221
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6532.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6532.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:13.941Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 13:41:36",
+  "gps": [
+   -50.98489722222222,
+   -72.80674722222221
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6532.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6532.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:51:57.628Z",
+  "size_mb": 2.2,
+  "time": "2026:11:21 13:41:36",
+  "gps": [
+   -50.98489722222222,
+   -72.80674722222221
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6532.HEIC.jpg"
+ },
+ {
+  "name": "9F99D621-2F19-4CFA-AB7C-3FAA4ED383B4.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:03.829Z",
+  "size_mb": 1.6,
+  "time": "2026:11:21 14:28:07",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/9F99D621-2F19-4CFA-AB7C-3FAA4ED383B4.JPG.jpg"
+ },
+ {
+  "name": "9F99D621-2F19-4CFA-AB7C-3FAA4ED383B4.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:57.948Z",
+  "size_mb": 1.6,
+  "time": "2026:11:21 14:28:07",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/9F99D621-2F19-4CFA-AB7C-3FAA4ED383B4.JPG.jpg"
+ },
+ {
+  "name": "6EAAEE08-E68E-4971-B0A2-0BB7ECF96C2C.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:05.120Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 14:28:19",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/6EAAEE08-E68E-4971-B0A2-0BB7ECF96C2C.JPG.jpg"
+ },
+ {
+  "name": "6EAAEE08-E68E-4971-B0A2-0BB7ECF96C2C.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:01.862Z",
+  "size_mb": 3.2,
+  "time": "2026:11:21 14:28:19",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/6EAAEE08-E68E-4971-B0A2-0BB7ECF96C2C.JPG.jpg"
+ },
+ {
+  "name": "IMG_6533.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:17.857Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 14:35:30",
+  "gps": [
+   -50.96530833333333,
+   -72.86340277777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6533.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6533.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:00.896Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 14:35:30",
+  "gps": [
+   -50.96530833333333,
+   -72.86340277777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6533.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4119.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:04.216Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:39:35",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4119.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4119.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:30.415Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:39:35",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4119.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4119.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:34.727Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:39:35",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4119.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4119.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:58.824Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:39:35",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4119.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4120.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:04.467Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 14:39:36",
+  "gps": [
+   -50.965561111111114,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4120.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4120.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:30.835Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 14:39:36",
+  "gps": [
+   -50.965561111111114,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4120.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4120.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:36.279Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 14:39:36",
+  "gps": [
+   -50.965561111111114,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4120.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4120.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:58.336Z",
+  "size_mb": 2.6,
+  "time": "2026:11:21 14:39:36",
+  "gps": [
+   -50.965561111111114,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4120.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4121.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:04.041Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 14:39:40",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4121.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4121.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:31.076Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 14:39:40",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4121.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4121.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:35.952Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 14:39:40",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4121.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4121.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:59.522Z",
+  "size_mb": 2.3,
+  "time": "2026:11:21 14:39:40",
+  "gps": [
+   -50.965558333333334,
+   -72.86552499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4121.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4122.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:07.592Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:42:28",
+  "gps": [
+   -50.965630555555556,
+   -72.866225
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4122.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4122.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:31.349Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:42:28",
+  "gps": [
+   -50.965630555555556,
+   -72.866225
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4122.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4122.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:39.941Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:42:28",
+  "gps": [
+   -50.965630555555556,
+   -72.866225
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4122.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4122.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:57.619Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 14:42:28",
+  "gps": [
+   -50.965630555555556,
+   -72.866225
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4122.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4123.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:07.478Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 14:42:29",
+  "gps": [
+   -50.96570277777778,
+   -72.86614999999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4123.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4123.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:31.841Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 14:42:29",
+  "gps": [
+   -50.96570277777778,
+   -72.86614999999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4123.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4123.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:40.397Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 14:42:29",
+  "gps": [
+   -50.96570277777778,
+   -72.86614999999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4123.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4123.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:56.193Z",
+  "size_mb": 2.8,
+  "time": "2026:11:21 14:42:29",
+  "gps": [
+   -50.96570277777778,
+   -72.86614999999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4123.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4124.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:08.913Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 14:42:30",
+  "gps": [
+   -50.96568333333334,
+   -72.86617222222222
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4124.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4124.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:33.808Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 14:42:30",
+  "gps": [
+   -50.96568333333334,
+   -72.86617222222222
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4124.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4124.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:43.798Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 14:42:30",
+  "gps": [
+   -50.96568333333334,
+   -72.86617222222222
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4124.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4124.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:58.538Z",
+  "size_mb": 3.5,
+  "time": "2026:11:21 14:42:30",
+  "gps": [
+   -50.96568333333334,
+   -72.86617222222222
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4124.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4125.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:08.538Z",
+  "size_mb": 2.9,
+  "time": "2026:11:21 14:42:47",
+  "gps": [
+   -50.965605555555555,
+   -72.86620277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4125.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4125.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:33.905Z",
+  "size_mb": 2.9,
+  "time": "2026:11:21 14:42:47",
+  "gps": [
+   -50.965605555555555,
+   -72.86620277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4125.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4125.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:52:43.491Z",
+  "size_mb": 2.9,
+  "time": "2026:11:21 14:42:47",
+  "gps": [
+   -50.965605555555555,
+   -72.86620277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4125.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4125.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:51.082Z",
+  "size_mb": 2.9,
+  "time": "2026:11:21 14:42:47",
+  "gps": [
+   -50.965605555555555,
+   -72.86620277777777
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4125.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4128.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:45:08.830Z",
+  "size_mb": 3.1,
+  "time": "2026:11:21 14:57:39",
+  "gps": [
+   -50.96615555555556,
+   -72.86977499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4128.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4128.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:33.944Z",
+  "size_mb": 3.1,
+  "time": "2026:11:21 14:57:39",
+  "gps": [
+   -50.96615555555556,
+   -72.86977499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4128.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4128.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:50.007Z",
+  "size_mb": 3.1,
+  "time": "2026:11:21 14:57:39",
+  "gps": [
+   -50.96615555555556,
+   -72.86977499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4128.HEIC.jpg"
+ },
+ {
+  "name": "IMG_4128.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:49.165Z",
+  "size_mb": 3.1,
+  "time": "2026:11:21 14:57:39",
+  "gps": [
+   -50.96615555555556,
+   -72.86977499999999
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_4128.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6534.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:16.394Z",
+  "size_mb": 1.7,
+  "time": "2026:11:21 15:50:13",
+  "gps": [
+   -50.96528333333334,
+   -72.86345
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6534.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6534.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:49.377Z",
+  "size_mb": 1.7,
+  "time": "2026:11:21 15:50:13",
+  "gps": [
+   -50.96528333333334,
+   -72.86345
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6534.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6535.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:17.495Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 17:30:38",
+  "gps": [
+   -50.87318888888889,
+   -72.73931944444445
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6535.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6535.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:49.729Z",
+  "size_mb": 2.7,
+  "time": "2026:11:21 17:30:38",
+  "gps": [
+   -50.87318888888889,
+   -72.73931944444445
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6535.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6536.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:16.993Z",
+  "size_mb": 1.8,
+  "time": "2026:11:21 17:30:44",
+  "gps": [
+   -50.87320277777778,
+   -72.7392888888889
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6536.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6536.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:48.592Z",
+  "size_mb": 1.8,
+  "time": "2026:11:21 17:30:44",
+  "gps": [
+   -50.87320277777778,
+   -72.7392888888889
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6536.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6537.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T07:32:17.569Z",
+  "size_mb": 2.0,
+  "time": "2026:11:21 17:30:53",
+  "gps": [
+   -50.873194444444444,
+   -72.73929722222222
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6537.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6537.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:45:50.733Z",
+  "size_mb": 2.0,
+  "time": "2026:11:21 17:30:53",
+  "gps": [
+   -50.873194444444444,
+   -72.73929722222222
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6537.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6616.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:13.353Z",
+  "size_mb": 3.3,
+  "time": "2026:11:22 07:22:12",
+  "gps": [
+   -50.8732,
+   -72.73930277777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6616.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6617.PNG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:14.436Z",
+  "size_mb": 2.9,
+  "time": "2026:11:22 07:22:28",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6617.PNG.jpg"
+ },
+ {
+  "name": "output.JPG",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:19.086Z",
+  "size_mb": 4.1,
+  "time": "2026:11:22 07:23:00",
+  "gps": [
+   -50.8732,
+   -72.7392888888889
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/output.JPG.jpg"
+ },
+ {
+  "name": "IMG_6619.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:13.366Z",
+  "size_mb": 1.6,
+  "time": "2026:11:22 08:48:45",
+  "gps": [
+   -50.8744,
+   -72.73443611111111
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6619.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6620.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:12.194Z",
+  "size_mb": 0.8,
+  "time": "2026:11:22 09:00:52",
+  "gps": [
+   -50.898291666666665,
+   -72.72615
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6620.HEIC.jpg"
+ },
+ {
+  "name": "IMG_6621.HEIC",
+  "kind": "photo",
+  "subfolder": "",
+  "created": "2026-12-20T06:46:13.050Z",
+  "size_mb": 0.9,
+  "time": "2026:11:22 09:07:07",
+  "gps": [
+   -50.90121388888889,
+   -72.72820277777778
+  ],
+  "place": "Torres del Paine, Región de Magallanes y de la Antártica Chilena",
+  "thumb": "/home/runner/work/music-pipeline/music-pipeline/vlog_sheets/토레스/thumbs/IMG_6621.HEIC.jpg"
+ }
+]
