@@ -6,9 +6,9 @@
  "music_under_speech": 0.18,
  "music_fade": 3,
  "end_fade": 3.5,
- "voice_gain": 1.0,
- "ambient_gain": 0.12,
- "auto_voice": false,
+ "voice_gain": 1.8,
+ "ambient_gain": 0.45,
+ "auto_voice": true,
  "topright": true,
  "story_sec": 6.5,
  "side_sec": 3.0,
@@ -101,9 +101,9 @@
      "photos": [
       "IMG_6684.HEIC"
      ],
-     "max": 7.5,
-     "dur": 6.5,
-     "narration": "오늘은 산티아고야. 지하철 타고, 일단 시내로 나가 보는 중. 계획? 없어.",
+     "max": 9,
+     "dur": 7.5,
+     "narration": "오늘은 산티아고야. 며칠 전만 해도 빙하 앞에서 덜덜 떨었는데, 오늘은 완전 여름이야. 계획? 없어.",
      "caption": "산티아고 지하철 안에서"
     }
    ]
@@ -114,44 +114,40 @@
     {
      "file": "IMG_6692.MOV",
      "start": 0,
-     "max": 10.8,
-     "dur": 7,
-     "narration": "와, 덥다. 며칠 전만 해도 빙하 앞에서 덜덜 떨었는데, 여기는 완전 여름이야.",
+     "dur": 20.5,
+     "min": 20.5,
+     "max": 20.5,
      "caption": "오후 3시 48분, 시내 보행자 거리"
     },
     {
      "file": "IMG_6692.MOV",
-     "start": 11.2,
-     "max": 5.2,
-     "dur": 5,
-     "narration": "근데 저기 봐봐. 이렇게 더운데… 산타가 있어!"
-    },
-    {
-     "side": [
-      "IMG_6695.HEIC",
-      "IMG_6696.HEIC"
-     ],
-     "file": "IMG_6692.MOV",
      "start": 44,
-     "max": 12.5,
-     "dur": 9,
-     "narration": "길 한가운데 나무가 이렇게 커. 하늘도 예쁘고, 건물도 예쁘고. 그냥 걷기만 해도 좋더라.",
+     "dur": 12,
+     "min": 12,
+     "max": 12,
      "caption": "나무 그늘이 이어지는 길"
     },
     {
      "file": "IMG_6692.MOV",
-     "start": 100.8,
-     "max": 8.6,
-     "dur": 7,
-     "narration": "걷다 보니까 노란 수레가 하나 있어. 칠레 전통 음료래. 이건 마셔 봐야지.",
+     "start": 99.5,
+     "dur": 10,
+     "min": 10,
+     "max": 10,
      "caption": "모테 콘 우에시요(Mote con huesillo) 수레"
     },
     {
      "file": "IMG_6693.MOV",
      "start": 0,
-     "max": 5.25,
      "dur": 5.1,
-     "narration": "밑에 깔린 게 밀알이고, 위에는 복숭아 국물이야."
+     "min": 5.1,
+     "max": 5.1,
+     "say": [
+      [
+       2.3,
+       4.3,
+       "여기서 먹었습니다"
+      ]
+     ]
     }
    ]
   },
@@ -166,13 +162,6 @@
      "dur": 6.5,
      "narration": "그리고 미술관. 건물부터 멋있는데, 입장료가 공짜래. 그럼 들어가야지.",
      "caption": "국립미술관(Museo Nacional de Bellas Artes)"
-    },
-    {
-     "photos": [
-      "IMG_6707.HEIC"
-     ],
-     "max": 6,
-     "dur": 5
     },
     {
      "photos": [
@@ -194,14 +183,6 @@
     },
     {
      "photos": [
-      "IMG_6715.HEIC",
-      "IMG_6716.HEIC"
-     ],
-     "max": 6.5,
-     "dur": 5
-    },
-    {
-     "photos": [
       "IMG_6708.HEIC",
       "IMG_6709.HEIC"
      ],
@@ -218,13 +199,6 @@
      "dur": 6,
      "narration": "그러다가 갑자기 분위기가 확 바뀌어. 코가 긴 아이들이 나와.",
      "caption": "만화처럼 생긴 그림들"
-    },
-    {
-     "photos": [
-      "IMG_6722.HEIC"
-     ],
-     "max": 6,
-     "dur": 4.5
     },
     {
      "photos": [
@@ -268,10 +242,27 @@
    "items": [
     {
      "file": "IMG_6730.MOV",
-     "start": 15.8,
-     "max": 9,
-     "dur": 7,
-     "narration": "여기는 광장. 야자수가 있으니까 도시인데 휴양지 같아.",
+     "start": 4.8,
+     "dur": 10,
+     "min": 10,
+     "max": 10,
+     "say": [
+      [
+       5.1,
+       7.1,
+       "어디인지 잘 모르겠다"
+      ],
+      [
+       7.1,
+       11.9,
+       ""
+      ],
+      [
+       11.9,
+       14.5,
+       "중앙공원 같은데?"
+      ]
+     ],
      "caption": "오후 7시 47분, 아르마스 광장(Plaza de Armas)"
     },
     {
@@ -289,13 +280,24 @@
      "dur": 6
     },
     {
-     "photos": [
-      "IMG_6729.HEIC"
+     "file": "IMG_6730.MOV",
+     "start": 81.5,
+     "dur": 8.5,
+     "min": 8.5,
+     "max": 8.5,
+     "say": [
+      [
+       81.9,
+       84.9,
+       "사람들이 다 더우니까 이렇게 나와서…"
+      ],
+      [
+       84.9,
+       90,
+       ""
+      ]
      ],
-     "max": 7,
-     "dur": 6,
-     "narration": "다들 더우니까 이렇게 나와서 쉬고 있네. 벤치에 앉아서, 아무것도 안 하고.",
-     "caption": "햇빛이 마지막으로 닿는 시간"
+     "nature": true
     },
     {
      "file": "IMG_6730.MOV",
@@ -315,38 +317,74 @@
      "start": 1.2,
      "max": 9,
      "dur": 6.5,
-     "narration": "해가 지니까 거리가 더 바빠져.",
      "caption": "오후 8시 4분, 강 쪽으로 걷는 길"
     },
     {
-     "clips": [
+     "file": "IMG_6732.MOV",
+     "start": 117.5,
+     "dur": 12,
+     "min": 12,
+     "max": 12,
+     "nature": true,
+     "say": [
       [
-       "IMG_6732.MOV",
-       87
+       118.7,
+       120.7,
+       "뭔가 짝퉁이 다 파는데"
       ],
       [
-       "IMG_6732.MOV",
-       136
+       121.3,
+       123.5,
+       ""
+      ],
+      [
+       126.4,
+       128.4,
+       "거기서 왔겠지, 중국에서"
       ]
      ],
-     "max": 10,
-     "dur": 6.5,
-     "narration": "바닥에 천을 깔고, 옷도 팔고 신발도 팔고. 없는 게 없어."
+     "caption": "길바닥에 펼쳐진 시장"
     },
     {
      "file": "IMG_6733.MOV",
-     "start": 64.5,
-     "max": 3.6,
-     "dur": 3.5,
-     "narration": "과일 봐. 엄청 싸.",
+     "start": 13.5,
+     "dur": 22.5,
+     "min": 22.5,
+     "max": 22.5,
+     "nature": true,
+     "say": [
+      [
+       14.2,
+       18.5,
+       "와, 싸!"
+      ],
+      [
+       18.5,
+       32.7,
+       ""
+      ],
+      [
+       32.7,
+       35.2,
+       "이거 뭐야?"
+      ]
+     ],
      "caption": "오후 8시 11분, 길가의 과일 가게"
     },
     {
      "file": "IMG_6733.MOV",
-     "start": 72.3,
-     "max": 3.7,
-     "dur": 3.5,
-     "narration": "체리가 산더미야."
+     "start": 44.8,
+     "dur": 4.5,
+     "min": 4.5,
+     "max": 4.5,
+     "nature": true,
+     "say": [
+      [
+       45.9,
+       48.7,
+       "엄청 싸네"
+      ]
+     ]
     },
     {
      "file": "IMG_6733.MOV",
@@ -551,5 +589,6 @@
    "Santiago sin plan... mmm Déjame andar",
    "계획 없는 산티아고… 그냥 걷게 해 줘"
   ]
- ]
+ ],
+ "nature_gain": 1.2
 }
