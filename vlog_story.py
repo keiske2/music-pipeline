@@ -560,9 +560,9 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                 if nd + lead + 0.6 > dur + 0.02:
                     print(f"    장면 늘림 {dur:.1f} → {nd + lead + 0.6:.1f}초 (나레이션 {nd:.1f}초)")
                     dur = nd + lead + 0.6
-                narr.append((t + lead, t + lead + nd, nw))
-                says += say_chunks(it["narration"], t + lead, t + lead + nd)
-                busy.append((t + lead, t + lead + nd))
+                pending_narr = (t + lead, t + lead + nd, nw)       # 영상 속 실제 말소리를 확인한 뒤에 넣는다(아래)
+            else:
+                pending_narr = None
             if it.get("caption"):                     # 이 장면의 장소·시간 자막 (오른쪽 위)
                 story.append((t + 0.4, t + min(dur - 0.3, float(plan.get("story_sec", 6.5))), f"{sec['chapter']}\n{it['caption']}"))
             try:
@@ -613,6 +613,15 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
             except RuntimeError as e:
                 print(f"⚠️ 건너뜀 {it}: {str(e)[:200]}")
                 continue
+            if pending_narr:                          # 실제 말소리(시장 상인 외침, 내 말 등)와 겹치면 나레이션을 빼서 현장 소리가 들리게
+                a, b, nw = pending_narr
+                clash = [(x, y) for x, y in speech if x < b and y > a and x >= t - 0.01]
+                if clash:
+                    print(f"    ⚠️ 나레이션 뺌(영상 속 말소리와 겹침 {', '.join(f'{x:.1f}~{y:.1f}' for x, y in clash)}): {it['narration'][:30]}")
+                else:
+                    narr.append(pending_narr)
+                    says += say_chunks(it["narration"], a, b)
+                    busy.append((a, b))
             label = it.get("file") or "+".join(it.get("photos") or [f for f, _ in it["clips"]])
             print(f"  [{sec['chapter'][:8]}] {dur:5.1f}s {label}")
             add(out, dur)
