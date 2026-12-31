@@ -587,14 +587,14 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                         drop(f)
                 else:
                     video_part(get(it["file"]), out, float(it.get("start", 0)), dur, rotate=it.get("rotate", ""))
-                    if not it.get("say") and plan.get("auto_voice", True):     # 말소리 자동 찾기 → 그 구간 음악 줄이기
+                    if plan.get("auto_voice", True):     # 말소리 자동 찾기 → 그 구간 음악 줄이기 (계획의 say 자막과 함께 씀)
                         try:
                             found = find_voice(get(it["file"]), float(it.get("start", 0)), dur)
                         except Exception as e:                  # 찾기 실패해도 장면은 절대 빼지 않는다
                             print(f"    (말소리 찾기 실패 {it['file']}: {str(e)[:80]})")
                             found = []
                         if found:
-                            it["say"] = [[a, b, ""] for a, b in found]
+                            it["say"] = [x for x in it.get("say", []) if x[2]] + [[a, b, ""] for a, b in found]
                             print(f"    말소리 자동 발견 {it['file']}: " + ", ".join(f"{a:.1f}~{b:.1f}" for a, b in found))
                     drop(it["file"])
                     nat = it.get("nature")                    # true = 이 장면 전체, 또는 [[시작, 끝], ...] (영상 기준 시각)
@@ -615,9 +615,19 @@ def build(name: str, plan_path: Path, privacy: str, upload: bool):
                 continue
             if pending_narr:                          # 실제 말소리(시장 상인 외침, 내 말 등)와 겹치면 나레이션을 빼서 현장 소리가 들리게
                 a, b, nw = pending_narr
-                clash = [(x, y) for x, y in speech if x < b and y > a and x >= t - 0.01]
+                mine = sorted((x, y) for x, y in speech if y > t and x < t + dur)
+                clash = [(x, y) for x, y in mine if x < b + 0.3 and y > a - 0.3]
+                if clash:                             # 말소리 사이 빈틈(앞뒤 0.3초 여유)에 옮겨 읽는다
+                    edges = [t + 0.2] + [y + 0.3 for _, y in mine]
+                    ends = [x - 0.3 for x, _ in mine] + [t + dur - 0.3]
+                    gap = next((g for g, e in zip(edges, ends) if e - g >= b - a), None)
+                    if gap is not None:
+                        print(f"    나레이션을 말소리 사이로 옮김 {a - t:.1f} → {gap - t:.1f}초: {it['narration'][:30]}")
+                        a, b = gap, gap + (b - a)
+                        pending_narr = (a, b, nw)
+                        clash = []
                 if clash:
-                    print(f"    ⚠️ 나레이션 뺌(영상 속 말소리와 겹침 {', '.join(f'{x:.1f}~{y:.1f}' for x, y in clash)}): {it['narration'][:30]}")
+                    print(f"    ⚠️ 나레이션 뺌(말소리 사이에 빈틈이 없음 {', '.join(f'{x:.1f}~{y:.1f}' for x, y in clash)}): {it['narration'][:30]}")
                 else:
                     narr.append(pending_narr)
                     says += say_chunks(it["narration"], a, b)
